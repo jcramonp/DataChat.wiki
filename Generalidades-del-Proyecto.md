@@ -1,4 +1,3 @@
-# Sección 1. Generalidades del Proyecto
 ## 1.1 Descripción del problema y su solución software
 ## 1.2 Personas y roles del proyecto
 ## 1.3 Público objetivo y contexto
