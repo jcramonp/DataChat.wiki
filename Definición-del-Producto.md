@@ -5,4 +5,6 @@
 ## 1.4 Descripción del proceso de interacción
 ## 1.5 Glosario de términos
 # Sección 2. Determinación de Necesidades
+## 2.1 Requisitos Funcionales
+## 2.2 Exploración de antecedentes
 # Sección 3. User Story Mapping y Backlog del Producto
