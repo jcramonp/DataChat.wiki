@@ -1,4 +1,4 @@
-# Wiki - Proyecto Integrador 2
+# Wiki - Proyecto 2
 # Sprint 0
 ## Índice
 1. [Definición del Producto](Definición-del-Producto)
