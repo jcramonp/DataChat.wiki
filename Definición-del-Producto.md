@@ -8,3 +8,6 @@
 ## 2.1 Requisitos Funcionales
 ## 2.2 Exploración de antecedentes
 # Sección 3. User Story Mapping y Backlog del Producto
+## 3.1 Story Mapping
+## 3.2 Backlog
+## 3.3 Sprint 1 Planning
