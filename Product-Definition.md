@@ -1,5 +1,5 @@
 # Section 1. Project Overview
-## 1.1 Descripción del problema y su solución software
+## 1.1 Problem description and its software solution
 The problem to be solved was proposed by the company SoftServe, which identified a common challenge within its internal operations: non-technical employees often need to retrieve information from the company's databases but lack the knowledge to write SQL queries or interact directly with database systems. This creates a dependency on technical staff and slows down workflows and decision-making.
 
 To address this need, we propose the development of an AI-powered conversational interface — a chat system that allows users to ask questions in natural language and receive accurate, real-time responses based on data stored in the company’s databases. For example, a user might ask: “How many people have both an email and a phone number associated, and are over 30 years old?” The system will interpret the intent behind the question, translate it into a valid SQL query, execute it, and return the results in a clear and friendly format.
