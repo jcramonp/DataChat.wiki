@@ -33,11 +33,11 @@ Una descripción textual o a través de un diagrama de flujo que demuestra cómo
 ## 2.1 Requisitos Funcionales
 Utilizar técnicas para la Elicitación de Requerimientos, para determinar los principales requisitos funcionales. Se debe documentar todo el proceso: técnicas usadas, quienes participaron, cuando se realizó; se debe adjuntar evidencias.
 ## 2.2 Background screening
-| **Application**             | **Description** |
-|-----------------------------|-----------------|
-| **Microsoft Power BI Q&A**  | Allows users to ask questions in natural language and receive answers as data visualizations or tables, without writing SQL queries. |
-| **ChatGPT with Database Plugins** | Uses a conversational interface to translate natural language questions into SQL queries and returns structured results from relational databases. |
-| **Tableau Ask Data**        | Enables users to type questions in natural language to explore and analyze data without knowing the database schema or query syntax. |
+| **Application**             | **URL**                                             | **Description** | **Difference from Our App** |
+|-----------------------------|----------------------------------------------------|-----------------|----------------------------|
+| **Microsoft Power BI Q&A**  | [https://powerbi.microsoft.com](https://powerbi.microsoft.com) | Allows users to ask questions in natural language and receive answers as data visualizations or tables, without writing SQL queries. | Focused on business intelligence and dashboards, not on direct conversational interaction with a relational database. |
+| **ChatGPT with Database Plugins** | [https://chat.openai.com](https://chat.openai.com) | Uses a conversational interface to translate natural language questions into SQL queries and returns structured results from relational databases. | Requires plugins or custom integrations; our app is built specifically for the company’s database with tailored permissions and context. |
+| **Tableau Ask Data**        | [https://www.tableau.com](https://www.tableau.com) | Enables users to type questions in natural language to explore and analyze data without knowing the database schema or query syntax. | Primarily for data analytics and visualization; our app focuses on simple query responses via chat, making it more accessible to non-technical staff. |
 
 # Sección 3. User Story Mapping y Backlog del Producto
 ## 3.1 Story Mapping
