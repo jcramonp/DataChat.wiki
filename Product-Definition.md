@@ -39,7 +39,7 @@ Utilizar técnicas para la Elicitación de Requerimientos, para determinar los p
 | **ChatGPT with Database Plugins** | [https://chat.openai.com](https://chat.openai.com) | Uses a conversational interface to translate natural language questions into SQL queries and returns structured results from relational databases. | Requires plugins or custom integrations; our app is built specifically for the company’s database with tailored permissions and context. |
 | **Tableau Ask Data**        | [https://www.tableau.com](https://www.tableau.com) | Enables users to type questions in natural language to explore and analyze data without knowing the database schema or query syntax. | Primarily for data analytics and visualization; our app focuses on simple query responses via chat, making it more accessible to non-technical staff. |
 
-# Sección 3. User Story Mapping y Backlog del Producto
+# Sección 3. User Story Mapping & Product Backlog
 ## 3.1 Story Mapping
 Realice el Story Mapping del sistema que se va a desarrollar. Se puede realizar en páginas externas como Canva o Miro.
 ## 3.2 Backlog
