@@ -1,6 +1,6 @@
-# Wiki - Proyecto 2
+# Wiki - Proyect 2
 # Sprint 0
-## Índice
+## Proyect Index
 1. [Definición del Producto](Definición-del-Producto)
 2. [Diseño de la Arquitectura](Diseño-de-la-Arquitectura)
 3. [Diseño de Interfaces](Diseño-de-Interfaces)
