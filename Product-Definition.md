@@ -13,9 +13,9 @@ This software solution makes data more accessible to all employees, regardless o
 | Esteban Jacob Romero Ríos | ejromeror@eafit.edu.co              | [Rol]                       |
 | Nicolás Saldarriaga Valencia | [nsaldarriv@eafit.edu.co]              | [Rol]                       |
 
-## 1.3 Público objetivo y contexto
+## 1.3 Target audience and context
 Listar y describir el tipo de personas que van a interactuar con el sistema que se va a desarrollar y describirlos. Así como los sistemas de software y hardware que van a interactuar con dicho sistema. RECOMENDACIÓN: Elaborar un diagrama de contexto.
-## 1.4 Descripción del proceso de interacción
+## 1.4 Description of the interaction process
 Una descripción textual o a través de un diagrama de flujo que demuestra cómo CADA TIPO DE USUARIO interactúa con el sistema.
 ## 1.5 Glossary of terms
 | **Term**                  | **Definition** |
