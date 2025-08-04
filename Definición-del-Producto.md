@@ -20,3 +20,4 @@ Realice el Story Mapping del sistema que se va a desarrollar. Se puede realizar 
 ## 3.2 Backlog
 Diligenciar el Backlog del producto en la plataforma de gestión de proyectos, y agregar un link en la wiki. Deben ser al menos 20 historias de usuario, reunidas en épicas.
 ## 3.3 Sprint 1 Planning
+Detalle las historias de usuario asignadas para el Sprint 1. Cada historia debe de incluir: • Lista de tareas que se deben de cumplir • Criterios de aceptación • Estimación de esfuerzo • Responsable
