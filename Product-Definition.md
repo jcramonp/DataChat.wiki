@@ -32,8 +32,13 @@ Una descripción textual o a través de un diagrama de flujo que demuestra cómo
 # Sección 2. Determinación de Necesidades
 ## 2.1 Requisitos Funcionales
 Utilizar técnicas para la Elicitación de Requerimientos, para determinar los principales requisitos funcionales. Se debe documentar todo el proceso: técnicas usadas, quienes participaron, cuando se realizó; se debe adjuntar evidencias.
-## 2.2 Exploración de antecedentes
-Identifique por lo menos 3 aplicaciones que tengan funcionalidades similares a las que se tiene planeado implementar en el proyecto. Por cada aplicación identificada, indique URL de acceso, agregue pantallas de la aplicación y también una breve descripción del factor que diferencia a esta aplicación versus la que se está construyendo.
+## 2.2 Background screening
+| **Application**             | **Description** |
+|-----------------------------|-----------------|
+| **Microsoft Power BI Q&A**  | Allows users to ask questions in natural language and receive answers as data visualizations or tables, without writing SQL queries. |
+| **ChatGPT with Database Plugins** | Uses a conversational interface to translate natural language questions into SQL queries and returns structured results from relational databases. |
+| **Tableau Ask Data**        | Enables users to type questions in natural language to explore and analyze data without knowing the database schema or query syntax. |
+
 # Sección 3. User Story Mapping y Backlog del Producto
 ## 3.1 Story Mapping
 Realice el Story Mapping del sistema que se va a desarrollar. Se puede realizar en páginas externas como Canva o Miro.
