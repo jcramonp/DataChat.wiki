@@ -1,8 +1,18 @@
 # Sección 1. Generalidades del Proyecto
 ## 1.1 Descripción del problema y su solución software
-Breve descripción del problema que intentan resolver, acorde a los retos planteados durante la clase, y un resumen del software que consideran da solución a la necesidad detectada.
+The problem to be solved was proposed by the company SoftServe, which identified a common challenge within its internal operations: non-technical employees often need to retrieve information from the company's databases but lack the knowledge to write SQL queries or interact directly with database systems. This creates a dependency on technical staff and slows down workflows and decision-making.
+
+To address this need, we propose the development of an AI-powered conversational interface — a chat system that allows users to ask questions in natural language and receive accurate, real-time responses based on data stored in the company’s databases. For example, a user might ask: “How many people have both an email and a phone number associated, and are over 30 years old?” The system will interpret the intent behind the question, translate it into a valid SQL query, execute it, and return the results in a clear and friendly format.
+
+This software solution makes data more accessible to all employees, regardless of their technical background, and reduces the burden on engineering teams for routine data requests. Ultimately, it empowers decision-making at all levels of the organization by simplifying how users interact with data.
 ## 1.2 Personas y roles del proyecto
-Una tabla que lista los integrantes del equipo, su correo institucional, y el rol que desempeña.
+| Name                       | Institutional Email                | Role                        |
+|----------------------------|-------------------------------------|-----------------------------|
+| Valentina Castro Pineda |      correo2@eafit.edu.co]            | [Rol]                       |
+| Juan Camilo Ramón Pérez] | [correo2@eafit.edu.co]              | [Rol]                       |
+| Esteban Jacob Romero Ríos | ejromeror@eafit.edu.co              | [Rol]                       |
+| Nicolás Saldarriaga Valencia | [correo4@eafit.edu.co]              | [Rol]                       |
+
 ## 1.3 Público objetivo y contexto
 Listar y describir el tipo de personas que van a interactuar con el sistema que se va a desarrollar y describirlos. Así como los sistemas de software y hardware que van a interactuar con dicho sistema. RECOMENDACIÓN: Elaborar un diagrama de contexto.
 ## 1.4 Descripción del proceso de interacción
