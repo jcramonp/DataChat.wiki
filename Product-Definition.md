@@ -37,7 +37,9 @@ Utilizar técnicas para la Elicitación de Requerimientos, para determinar los p
 |-----------------------------|----------------------------------------------------|-----------------|----------------------------|
 | **Microsoft Power BI Q&A**  | [https://powerbi.microsoft.com](https://powerbi.microsoft.com) | Allows users to ask questions in natural language and receive answers as data visualizations or tables, without writing SQL queries. | Focused on business intelligence and dashboards, not on direct conversational interaction with a relational database. |
 | **ChatGPT with Database Plugins** | [https://chat.openai.com](https://chat.openai.com) | Uses a conversational interface to translate natural language questions into SQL queries and returns structured results from relational databases. | Requires plugins or custom integrations; our app is built specifically for the company’s database with tailored permissions and context. |
-| **Tableau Ask Data**        | [https://www.tableau.com](https://www.tableau.com) | Enables users to type questions in natural language to explore and analyze data without knowing the database schema or query syntax. | Primarily for data analytics and visualization; our app focuses on simple query responses via chat, making it more accessible to non-technical staff. |
+| **Tableau Ask Data**        | [https://www.tableau.com](https://www.tableau.com) | Enables users to type questions in natural language to explore and analyze data without knowing the database schema or query syntax. | Primarily for data analytics and visualization; our app focuses on simple query responses via chat, making it more accessible to non-technical staff. | 
+<img width="293" height="136" alt="image" src="https://github.com/user-attachments/assets/66cdb3ce-0546-44ca-b6e2-96e1776ddc2b" />
+ |
 
 # Sección 3. User Story Mapping & Product Backlog
 ## 3.1 Story Mapping
