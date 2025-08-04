@@ -29,7 +29,7 @@ Una descripción textual o a través de un diagrama de flujo que demuestra cómo
 | **SELECT**                | An SQL statement used to retrieve data from one or more tables in a database. It is the most common command for reading data. |
 | **LLM (Large Language Model)** | An advanced AI model trained on vast amounts of text data that can understand and generate human-like language, useful for interpreting complex queries. |
 
-# Sección 2. Determinación de Necesidades
+# Section 2. Determination of Needs
 ## 2.1 Requisitos Funcionales
 Utilizar técnicas para la Elicitación de Requerimientos, para determinar los principales requisitos funcionales. Se debe documentar todo el proceso: técnicas usadas, quienes participaron, cuando se realizó; se debe adjuntar evidencias.
 ## 2.2 Background screening
