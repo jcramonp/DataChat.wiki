@@ -5,7 +5,7 @@ The problem to be solved was proposed by the company SoftServe, which identified
 To address this need, we propose the development of an AI-powered conversational interface — a chat system that allows users to ask questions in natural language and receive accurate, real-time responses based on data stored in the company’s databases. For example, a user might ask: “How many people have both an email and a phone number associated, and are over 30 years old?” The system will interpret the intent behind the question, translate it into a valid SQL query, execute it, and return the results in a clear and friendly format.
 
 This software solution makes data more accessible to all employees, regardless of their technical background, and reduces the burden on engineering teams for routine data requests. Ultimately, it empowers decision-making at all levels of the organization by simplifying how users interact with data.
-## 1.2 Personas y roles del proyecto
+## 1.2 People and their roles within the project
 | Name                       | Institutional Email                | Role                        |
 |----------------------------|-------------------------------------|-----------------------------|
 | Valentina Castro Pineda |      correo1@eafit.edu.co]            | [Rol]                       |
