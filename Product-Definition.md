@@ -8,10 +8,10 @@ This software solution makes data more accessible to all employees, regardless o
 ## 1.2 People and their roles within the project
 | Name                       | Institutional Email                | Role                        |
 |----------------------------|-------------------------------------|-----------------------------|
-| Valentina Castro Pineda |      correo1@eafit.edu.co]            | [Rol]                       |
-| Juan Camilo Ramón Pérez] | [correo2@eafit.edu.co]              | [Rol]                       |
+| Valentina Castro Pineda |      [correo1@eafit.edu.co]            | [Rol]                       |
+| Juan Camilo Ramón Pérez | [correo2@eafit.edu.co]              | [Rol]                       |
 | Esteban Jacob Romero Ríos | ejromeror@eafit.edu.co              | [Rol]                       |
-| Nicolás Saldarriaga Valencia | [nsaldarriv@eafit.edu.co]              | [Rol]                       |
+| Nicolás Saldarriaga Valencia | nsaldarriv@eafit.edu.co              | [Rol]                       |
 
 ## 1.3 Target audience and context
 Listar y describir el tipo de personas que van a interactuar con el sistema que se va a desarrollar y describirlos. Así como los sistemas de software y hardware que van a interactuar con dicho sistema. RECOMENDACIÓN: Elaborar un diagrama de contexto.
@@ -30,7 +30,7 @@ Una descripción textual o a través de un diagrama de flujo que demuestra cómo
 | **LLM (Large Language Model)** | An advanced AI model trained on vast amounts of text data that can understand and generate human-like language, useful for interpreting complex queries. |
 
 # Section 2. Determination of Needs
-## 2.1 Requisitos Funcionales
+## 2.1 Functional Requirements
 Utilizar técnicas para la Elicitación de Requerimientos, para determinar los principales requisitos funcionales. Se debe documentar todo el proceso: técnicas usadas, quienes participaron, cuando se realizó; se debe adjuntar evidencias.
 ## 2.2 Background screening
 ### 1. Microsoft Power BI Q&A
