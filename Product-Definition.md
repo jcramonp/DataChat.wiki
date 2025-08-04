@@ -33,11 +33,31 @@ Una descripción textual o a través de un diagrama de flujo que demuestra cómo
 ## 2.1 Requisitos Funcionales
 Utilizar técnicas para la Elicitación de Requerimientos, para determinar los principales requisitos funcionales. Se debe documentar todo el proceso: técnicas usadas, quienes participaron, cuando se realizó; se debe adjuntar evidencias.
 ## 2.2 Background screening
-| **Application**             | **URL**                                             | **Description** | **Difference from Our App** | **App Image** |
-|-----------------------------|--------------------------------|-----------------|------------------|--------------------------|
-| **Microsoft Power BI Q&A**  | [https://powerbi.microsoft.com](https://powerbi.microsoft.com) | Allows users to ask questions in natural language and receive answers as data visualizations or tables, without writing SQL queries. | Focused on business intelligence and dashboards, not on direct conversational interaction with a relational database. |
-| **ChatGPT with Database Plugins** | [https://chat.openai.com](https://chat.openai.com) | Uses a conversational interface to translate natural language questions into SQL queries and returns structured results from relational databases. | Requires plugins or custom integrations; our app is built specifically for the company’s database with tailored permissions and context. |
-| **Tableau Ask Data**        | [https://www.tableau.com](https://www.tableau.com) | Enables users to type questions in natural language to explore and analyze data without knowing the database schema or query syntax. | Primarily for data analytics and visualization; our app focuses on simple query responses via chat, making it more accessible to non-technical staff. | <img width="545" height="288" alt="image" src="https://github.com/user-attachments/assets/5e93ddbd-f872-4bd6-ba42-8a2597678b0b" /> |
+### 1. Microsoft Power BI Q&A
+- **URL:** [https://powerbi.microsoft.com](https://powerbi.microsoft.com)  
+- **Description:** Allows users to ask questions in natural language and receive answers as data visualizations or tables, without writing SQL queries.  
+- **Difference from Our App:** Focused on business intelligence and dashboards, not on direct conversational interaction with a relational database.  
+- **Image:**  
+  ![Power BI Q&A](URL_DE_LA_IMAGEN)
+
+---
+
+### 2. ChatGPT with Database Plugins
+- **URL:** [https://chat.openai.com](https://chat.openai.com)  
+- **Description:** Uses a conversational interface to translate natural language questions into SQL queries and returns structured results from relational databases.  
+- **Difference from Our App:** Requires plugins or custom integrations; our app is built specifically for the company’s database with tailored permissions and context.  
+- **Image:**  
+  ![ChatGPT Database Plugins](URL_DE_LA_IMAGEN)
+
+---
+
+### 3. Tableau Ask Data
+- **URL:** [https://www.tableau.com](https://www.tableau.com)  
+- **Description:** Enables users to type questions in natural language to explore and analyze data without knowing the database schema or query syntax.  
+- **Difference from Our App:** Primarily for data analytics and visualization; our app focuses on simple query responses via chat, making it more accessible to non-technical staff.  
+- **Image:**  
+  ![Tableau Ask Data](URL_DE_LA_IMAGEN)
+
 
 
 # Sección 3. User Story Mapping & Product Backlog
