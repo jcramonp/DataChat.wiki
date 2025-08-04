@@ -1,4 +1,4 @@
-# Sección 1. Generalidades del Proyecto
+# Section 1. Project Overview
 ## 1.1 Descripción del problema y su solución software
 The problem to be solved was proposed by the company SoftServe, which identified a common challenge within its internal operations: non-technical employees often need to retrieve information from the company's databases but lack the knowledge to write SQL queries or interact directly with database systems. This creates a dependency on technical staff and slows down workflows and decision-making.
 
