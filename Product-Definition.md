@@ -18,7 +18,17 @@ Listar y describir el tipo de personas que van a interactuar con el sistema que 
 ## 1.4 Descripción del proceso de interacción
 Una descripción textual o a través de un diagrama de flujo que demuestra cómo CADA TIPO DE USUARIO interactúa con el sistema.
 ## 1.5 Glosario de términos
-Identifique e incluya una definición de los conceptos, términos o expresiones particulares al problema.
+| **Term**                  | **Definition** |
+|---------------------------|---------------|
+| **Relational Database (RDBMS)** | A database system that organizes data into tables with rows and columns, allowing relationships between them using primary and foreign keys. |
+| **Query**                 | A request made to a database to retrieve or manipulate data. It can be written in SQL or expressed in natural language. |
+| **Chatbot**               | A conversational interface that allows users to interact with a system using natural language, often powered by AI or predefined rules. |
+| **NLP (Natural Language Processing)** | A field of artificial intelligence that enables systems to understand, interpret, and generate human language, crucial for converting natural language queries into SQL statements. |
+| **API (Application Programming Interface)** | A set of functions and protocols that allow different systems or components to communicate with each other, e.g., between the chatbot and the query engine. |
+| **Query Engine**          | The component that interprets and processes queries, converting natural language into SQL commands to interact with the database. |
+| **SELECT**                | An SQL statement used to retrieve data from one or more tables in a database. It is the most common command for reading data. |
+| **LLM (Large Language Model)** | An advanced AI model trained on vast amounts of text data that can understand and generate human-like language, useful for interpreting complex queries. |
+
 # Sección 2. Determinación de Necesidades
 ## 2.1 Requisitos Funcionales
 Utilizar técnicas para la Elicitación de Requerimientos, para determinar los principales requisitos funcionales. Se debe documentar todo el proceso: técnicas usadas, quienes participaron, cuando se realizó; se debe adjuntar evidencias.
