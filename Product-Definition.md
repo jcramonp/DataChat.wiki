@@ -56,7 +56,7 @@ Utilizar técnicas para la Elicitación de Requerimientos, para determinar los p
 - **Description:** Enables users to type questions in natural language to explore and analyze data without knowing the database schema or query syntax.  
 - **Difference from Our App:** Primarily for data analytics and visualization; our app focuses on simple query responses via chat, making it more accessible to non-technical staff.  
 - **Image:**  
-  ![Tableau Ask Data]<img width="545" height="288" alt="image" src="https://github.com/user-attachments/assets/3ff854d8-c849-4abb-9905-2652148eb6cc" />
+  <img width="545" height="288" alt="image" src="https://github.com/user-attachments/assets/3ff854d8-c849-4abb-9905-2652148eb6cc" />
 
 
 
