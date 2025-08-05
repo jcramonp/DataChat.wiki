@@ -46,7 +46,46 @@ These requirements define the operational scope of the system in its first versi
 
 
 ## 1.3 Modelado del dominio
+Main Entities
+### User
+A person who interacts with the chatbot through the interface. No technical knowledge is required.
+Attributes:
+* ID
+* Name 
+* Query history 
 
+### Natural Language Query (Question)
+A question asked by the user in natural language.
+Attributes:
+* Query text
+* Timestamp
+* Associated user (if applicable)
+
+### Interpretation Engine (NLP Engine)
+Component that converts the user's question into a structured query.
+Attributes:
+* Takes a Question as input and generates a Structured Query.
+
+### Structured Query
+SQL query or Excel logic automatically generated from the user's question.
+Attributes:
+* Query text (SQL or Excel)
+* Associated data source
+
+### Data Source
+Excel file or MySQL database uploaded by the user or administrator.
+Attributes:
+* Source type (Excel, MySQL)
+* Name
+* Location or connection string
+* Schema (tables, fields, etc.)
+
+### Response
+The result delivered to the user after executing the query.
+Attributes:
+* Text/table result
+* Timestamp
+* Associated structured query
 
 ## 1.4 Descripción de los componentes
 
