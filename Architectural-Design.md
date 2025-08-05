@@ -50,7 +50,7 @@ Main Entities
 ### User
 A person who interacts with the chatbot through the interface. No technical knowledge is required.
 
-Attributes:
+#### Attributes:
 * ID
 * Name 
 * Query history 
