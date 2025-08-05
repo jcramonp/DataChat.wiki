@@ -93,7 +93,100 @@ The result delivered to the user after executing the query.
 * Timestamp
 * Associated structured query
 
+### Entity Relationships
+* A User submits many Questions.
+* A Question is transformed into a single Structured Query.
+* A Structured Query is executed on a Data Source.
+* A Structured Query produces a Response.
+* A Data Source can be associated with multiple Structured Queries.
+
 ## 1.4 Descripción de los componentes
 
+### Frontend (Web Interface)
+The graphical interface where users interact with the chatbot by typing their natural language questions.
+#### Responsibilities:
+* Display the chat interface.
+* Send user questions to the backend API.
+* * Display answers (tables or formatted responses).
+
+#### Technologies:
+* React.js (or Vue.js, depending on your stack)
+* HTML/CSS, JavaScript
+* Axios or Fetch for API requests
+
+### Chatbot Controller (Frontend-Backend Middleware)
+Handles the interaction between the user and the NLP processing backend.
+#### Responsibilities:
+* Receive the user’s message from the frontend.
+* Send it to the NLP engine.
+* Manage conversation context (if necessary).
+
+#### Technologies:
+* Node.js, FastAPI or Flask (as backend framework)
+* Express.js (if Node is used)
+
+### NLP Engine
+Natural Language Processing module that interprets the user’s question and converts it into a structured query (SQL or Excel logic).
+#### Responsibilities:
+* Detect user intent.
+* Extract keywords or semantic meaning.
+* Generate a structured query.
+
+#### Technologies:
+* OpenAI GPT API (e.g., gpt-4 or gpt-3.5-turbo)
+* LangChain (optional, for orchestration)
+* Custom rules/templates for basic logic
+
+### Query Translator
+Converts the interpreted intent into a valid SQL query (for MySQL) or logic applicable to Excel files.
+#### Responsibilities:
+* Map entities and fields.
+* Validate query structure.
+* Handle different data source types (SQL vs Excel).
+
+#### Technologies:
+Python or Node.js logic layer
+SQLAlchemy (for dynamic SQL generation)
+Pandas (for Excel operations)
+
+### Data Connector
+Interfaces with external data sources (MySQL databases or Excel files).
+#### Responsibilities:
+* Establish database connections.
+* Load Excel files into memory.
+* Execute structured queries and retrieve results.
+
+#### Technologies:
+* MySQL Connector, SQLAlchemy
+* Pandas (for reading .xlsx or .csv files)
+
+### Response Formatter
+Takes the raw query result and formats it for user-friendly display (e.g., tables, summaries).
+#### Responsibilities:
+* Transform data into HTML tables or readable text.
+* Handle errors or no-result scenarios gracefully.
+
+#### Technologies:
+* Python or JavaScript module
+* JSON-to-HTML converters
+
+### Storage Layer (Optional for MVP)
+Persists previous queries, chat history, or uploaded data sources.
+#### Responsibilities:
+Store query logs.
+Save uploaded Excel files.
+Maintain session context if needed.
+
+#### Technologies:
+SQLite or PostgreSQL (for chat logs or config)
+local filesystem (for Excel file storage)
+
+### Component Interaction Flow (Simplified)
+* User enters question → Frontend
+* Sends request → Chatbot Controller
+* NLP Engine interprets → Query Translator builds query
+* Query executes → Data Connector
+* Result formats → Response Formatter
+* Answer is displayed → Frontend
 
 ## 1.5 Diagrama de componentes del sistema
