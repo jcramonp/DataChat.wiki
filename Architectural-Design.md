@@ -18,9 +18,12 @@ In terms of performance, the system is expected to respond to each query in an a
 
 - Availability and Reliability: Since this is an MVP, high-availability schemes will not be implemented, but an uptime of over 95% will be targeted during tests and demonstrations.
 
-These dimensions and requirements define the operational scope of the system in its first version, focusing on delivering a functional, reliable, and accessible experience to validate the core concept of natural language interaction with structured data.## 1.3 Modelado del dominio
-Enumerar y describir las principales entidades que componen el dominio del negocio y la solución planteada. Incluir algún diagrama que muestre cómo se relacionan estas entidades. Por ejemplo: diagrama de clases, diagrama entidad relación, diagrama de contextos acotados, etc.
+These dimensions and requirements define the operational scope of the system in its first version, focusing on delivering a functional, reliable, and accessible experience to validate the core concept of natural language interaction with structured data.
+
+## 1.3 Modelado del dominio
+
+
 ## 1.4 Descripción de los componentes
-Enumerar y describir los componentes y subsistemas de la arquitectura del proyecto. Especificar las tecnologías que se van a utilizar para implementar dicho componente. Un componente es una parte modular, que desempeña una función específica dentro de un sistema y puede interactuar con otros componentes a través de interfaces.
+
+
 ## 1.5 Diagrama de componentes del sistema
-Diagrama que muestre la solución arquitectónica del sistema. Justifique el diseño propuesto, acorde al tipo de aplicación y los requisitos no funcionales prioritarios
