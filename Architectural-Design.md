@@ -49,7 +49,6 @@ These requirements define the operational scope of the system in its first versi
 Main Entities
 ### User
 A person who interacts with the chatbot through the interface. No technical knowledge is required.
-
 #### Attributes:
 * ID
 * Name 
@@ -57,7 +56,6 @@ A person who interacts with the chatbot through the interface. No technical know
 
 ### Natural Language Query (Question)
 A question asked by the user in natural language.
-
 #### Attributes:
 * Query text
 * Timestamp
@@ -65,20 +63,17 @@ A question asked by the user in natural language.
 
 ### Interpretation Engine (NLP Engine)
 Component that converts the user's question into a structured query.
-
 #### Attributes:
 * Takes a Question as input and generates a Structured Query.
 
 ### Structured Query
 SQL query or Excel logic automatically generated from the user's question.
-
 #### Attributes:
 * Query text (SQL or Excel)
 * Associated data source
 
 ### Data Source
 Excel file or MySQL database uploaded by the user or administrator.
-
 #### Attributes:
 * Source type (Excel, MySQL)
 * Name
@@ -87,7 +82,6 @@ Excel file or MySQL database uploaded by the user or administrator.
 
 ### Response
 The result delivered to the user after executing the query.
-
 #### Attributes:
 * Text/table result
 * Timestamp
@@ -108,7 +102,6 @@ The graphical interface where users interact with the chatbot by typing their na
 * Display the chat interface.
 * Send user questions to the backend API.
 * * Display answers (tables or formatted responses).
-
 #### Technologies:
 * React.js (or Vue.js, depending on your stack)
 * HTML/CSS, JavaScript
@@ -120,7 +113,6 @@ Handles the interaction between the user and the NLP processing backend.
 * Receive the user’s message from the frontend.
 * Send it to the NLP engine.
 * Manage conversation context (if necessary).
-
 #### Technologies:
 * Node.js, FastAPI or Flask (as backend framework)
 * Express.js (if Node is used)
@@ -131,7 +123,6 @@ Natural Language Processing module that interprets the user’s question and con
 * Detect user intent.
 * Extract keywords or semantic meaning.
 * Generate a structured query.
-
 #### Technologies:
 * OpenAI GPT API (e.g., gpt-4 or gpt-3.5-turbo)
 * LangChain (optional, for orchestration)
@@ -143,7 +134,6 @@ Converts the interpreted intent into a valid SQL query (for MySQL) or logic appl
 * Map entities and fields.
 * Validate query structure.
 * Handle different data source types (SQL vs Excel).
-
 #### Technologies:
 Python or Node.js logic layer
 SQLAlchemy (for dynamic SQL generation)
@@ -155,7 +145,6 @@ Interfaces with external data sources (MySQL databases or Excel files).
 * Establish database connections.
 * Load Excel files into memory.
 * Execute structured queries and retrieve results.
-
 #### Technologies:
 * MySQL Connector, SQLAlchemy
 * Pandas (for reading .xlsx or .csv files)
@@ -165,7 +154,6 @@ Takes the raw query result and formats it for user-friendly display (e.g., table
 #### Responsibilities:
 * Transform data into HTML tables or readable text.
 * Handle errors or no-result scenarios gracefully.
-
 #### Technologies:
 * Python or JavaScript module
 * JSON-to-HTML converters
@@ -176,7 +164,6 @@ Persists previous queries, chat history, or uploaded data sources.
 Store query logs.
 Save uploaded Excel files.
 Maintain session context if needed.
-
 #### Technologies:
 SQLite or PostgreSQL (for chat logs or config)
 local filesystem (for Excel file storage)
