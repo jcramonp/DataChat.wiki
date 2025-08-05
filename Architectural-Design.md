@@ -49,6 +49,7 @@ These requirements define the operational scope of the system in its first versi
 Main Entities
 ### User
 A person who interacts with the chatbot through the interface. No technical knowledge is required.
+
 Attributes:
 * ID
 * Name 
