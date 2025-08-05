@@ -1,8 +1,8 @@
 ## 1.1 Scope
-The MVP of the project will consist of a web application that allows non-technical users to interact with a structured database (such as MySQL or Excel) through a chatbot capable of interpreting natural language questions. Its main goal is to demonstrate that it is possible to retrieve relevant information without needing to understand SQL or the internal structure of the database. To achieve this, the system will include a simple interface where users can ask questions, a backend that transforms those questions into structured queries (using basic rules or a language model like GPT), and a data connection layer that retrieves and formats the responses. The MVP will focus exclusively on data reading with simple queries (such as filters, counts, and listings), leaving out more complex features like multiple user authentication, advanced visualizations, or complex analytics. This initial version aims to validate the usefulness and technical feasibility of the approach, as well as gather real user feedback on the experience of querying data in a natural and intuitive way.
+DataChat will consist of a web application that allows non-technical users to interact with a structured database (such as MySQL or Excel) through a chatbot capable of interpreting natural language questions. It's main goal is to demonstrate that it is possible to retrieve relevant information without needing to understand SQL or the internal structure of the database. To achieve this, the system will include a simple interface where users can ask questions, a backend that transforms those questions into structured queries (using basic rules or a language model like GPT), and a data connection layer that retrieves and formats the responses. DataChat will focus exclusively on data reading with queries such as filters, counts, and listings. This initial version aims to validate the usefulness and technical feasibility of the approach, as well as gather real user feedback on the experience of querying data in a natural and intuitive way.
 
 ## 1.2 Dimensiones del sistema y Requisitos no funcionales
-The system is designed, initially, for use in business support environments, where users without technical knowledge need to access information stored in structured databases, but in the future it could be used for educational and academical purposes due to it's simple and intuitive interface. In it's MVP version, the system is expected to be used by a small number of concurrent users (local usage in companies and business), with a moderate request volume estimated at approximately 1 to 2 queries per second during peak hours. In the future, the system could scale to support more demanding scenarios, but at this stage, simplicity and service stability are the top priorities.
+DataChat is designed, initially, for use in business support environments, where users without technical knowledge need to access information stored in structured databases, due to it's simple and intuitive interface. In it's MVP version, DataChat is expected to be used by a small number of concurrent users (local usage in companies and business), with a moderate request volume estimated at approximately 1 to 2 queries per second during peak hours. In the future, the system could scale to support more demanding scenarios, but at this stage, simplicity and service stability are the top priorities.
 
 In terms of performance, the system is expected to respond to each query in an average time of 1 to 3 seconds, including natural language processing, transformation into a structured query (SQL or logic over Excel), execution of that query, and presentation of the response.
 
@@ -12,31 +12,21 @@ These requirements define the operational scope of the system in its first versi
 * Intuitive interface: The interface must be clear and easy to use without prior training.
 * * Acceptance criterion: A user with no prior experience can make a query without external help.
 * Natural language support: The system must accept queries in natural language and return readable responses.
-* * Acceptance criterion: The system successfully handles a typical natural language query.
+* * Acceptance criterion: The system does the queries asked with no mistakes in 99% of the messages.
 
 ### Accessibility
 * Access through modern browsers: The system must work on modern desktop and mobile browsers.
 * * Acceptance criterion: The system loads and accepts queries on Chrome, Firefox, Edge, and mobile browsers.
 
 ### Security
-* Input validation: The system must validate input data to avoid errors and malicious queries.
-* * Acceptance criterion: Malformed or malicious inputs (e.g., SQL injection) are rejected safely.
-* Query sanitization: All queries must be sanitized before being executed on the database.
-* * Acceptance criterion: Security tests show that SQL injection attempts are neutralized.
-* Basic access control (if networked): If accessed over a network, the system must use HTTPS and require basic authentication.
+* Input validation: The system must validate input data to avoid errors and modification queries.
+* * Acceptance criterion: Malformed or modification queries inputs (e.g., SQL injection) are rejected 99% of the times.
+* Basic access control: The system must use HTTPS and require basic authentication.
 * * Acceptance criterion: Remote access requires credentials and is secured via HTTPS.
-
-### Maintainability and Scalability
-* Modular architecture: The system must allow components (e.g., NLP engine or database) to be replaced independently.
-* * Acceptance criterion: Replacing the NLP module does not require major changes to the rest of the system.
-* Scalable design: The architecture should support an increase in users or request volume with minimal infrastructure changes.
-* * Acceptance criterion: The system continues to perform correctly when user load doubles.
 
 ### Availability and Reliability
 * 95% uptime in tests: The system should maintain over 95% uptime during tests and demonstrations.
 * * Acceptance criterion: Test logs confirm system uptime ≥ 95%.
-* No high availability for MVP: High-availability schemes are not implemented in this version.
-* * Acceptance criterion: The system runs in a single instance environment without redundancy and remains functional.
 
 ### Performance
 * 1 to 3 seconds response time: The system must process and respond to queries within 1 to 3 seconds, including NLP, query generation, and result rendering.
