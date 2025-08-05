@@ -57,25 +57,29 @@ A person who interacts with the chatbot through the interface. No technical know
 
 ### Natural Language Query (Question)
 A question asked by the user in natural language.
-Attributes:
+
+#### Attributes:
 * Query text
 * Timestamp
 * Associated user (if applicable)
 
 ### Interpretation Engine (NLP Engine)
 Component that converts the user's question into a structured query.
-Attributes:
+
+#### Attributes:
 * Takes a Question as input and generates a Structured Query.
 
 ### Structured Query
 SQL query or Excel logic automatically generated from the user's question.
-Attributes:
+
+#### Attributes:
 * Query text (SQL or Excel)
 * Associated data source
 
 ### Data Source
 Excel file or MySQL database uploaded by the user or administrator.
-Attributes:
+
+#### Attributes:
 * Source type (Excel, MySQL)
 * Name
 * Location or connection string
@@ -83,7 +87,8 @@ Attributes:
 
 ### Response
 The result delivered to the user after executing the query.
-Attributes:
+
+#### Attributes:
 * Text/table result
 * Timestamp
 * Associated structured query
