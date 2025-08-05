@@ -1,24 +1,49 @@
 ## 1.1 Scope
-The MVP of the project will consist of a web application that allows non-technical users to interact with a structured database (such as MySQL or Excel) through a chatbot capable of interpreting natural language questions. Its main goal is to demonstrate that it is possible to retrieve relevant information without needing to understand SQL or the internal structure of the database. To achieve this, the system will include a simple interface where users can ask questions, a backend that transforms those questions into structured queries (using basic rules or a language model like GPT), and a data connection layer that retrieves and formats the responses. The MVP will focus exclusively on data reading with simple queries (such as filters, counts, and listings), leaving out more complex features like multiple database support, record editing or writing, user authentication, advanced visualizations, or complex analytics. This initial version aims to validate the usefulness and technical feasibility of the approach, as well as gather real user feedback on the experience of querying data in a natural and intuitive way.
+The MVP of the project will consist of a web application that allows non-technical users to interact with a structured database (such as MySQL or Excel) through a chatbot capable of interpreting natural language questions. Its main goal is to demonstrate that it is possible to retrieve relevant information without needing to understand SQL or the internal structure of the database. To achieve this, the system will include a simple interface where users can ask questions, a backend that transforms those questions into structured queries (using basic rules or a language model like GPT), and a data connection layer that retrieves and formats the responses. The MVP will focus exclusively on data reading with simple queries (such as filters, counts, and listings), leaving out more complex features like multiple user authentication, advanced visualizations, or complex analytics. This initial version aims to validate the usefulness and technical feasibility of the approach, as well as gather real user feedback on the experience of querying data in a natural and intuitive way.
 
 ## 1.2 Dimensiones del sistema y Requisitos no funcionales
-The system is designed for use in educational, academic, or business support environments, where users without technical knowledge need to access information stored in structured databases. In its MVP version, the system is expected to be used by a small number of concurrent users (between 5 and 20), with a moderate request volume estimated at approximately 1 to 2 queries per second during peak hours. In the future, the system could scale to support more demanding scenarios, but at this stage, simplicity and service stability are the top priorities.
+The system is designed, initially, for use in business support environments, where users without technical knowledge need to access information stored in structured databases, but in the future it could be used for educational and academical purposes due to it's simple and intuitive interface. In it's MVP version, the system is expected to be used by a small number of concurrent users (local usage in companies and business), with a moderate request volume estimated at approximately 1 to 2 queries per second during peak hours. In the future, the system could scale to support more demanding scenarios, but at this stage, simplicity and service stability are the top priorities.
 
-In terms of performance, the system is expected to respond to each query in an average time of 1 to 3 seconds, including natural language processing, transformation into a structured query (SQL or logic over Excel), execution of that query, and presentation of the response. The backend will be designed to efficiently handle this workload and will be modular to allow for future enhancements or horizontal scaling if needed.
+In terms of performance, the system is expected to respond to each query in an average time of 1 to 3 seconds, including natural language processing, transformation into a structured query (SQL or logic over Excel), execution of that query, and presentation of the response.
 
-. From a non-functional requirements perspective, the following aspects will be taken into account:
+These requirements define the operational scope of the system in its first version, focusing on delivering a functional, reliable, and accessible experience:
 
-- Usability: The interface will be simple, clear, and intuitive, allowing any user to interact with the system without prior training. Natural language usage and readable responses will be prioritized.
+### Usability
+* Intuitive interface: The interface must be clear and easy to use without prior training.
+* * Acceptance criterion: A user with no prior experience can make a query without external help.
+* Natural language support: The system must accept queries in natural language and return readable responses.
+* * Acceptance criterion: The system successfully handles a typical natural language query.
 
-.x Accessibility: The system will be accessible through modern web browsers, both on desktop and mobile devices. Compatibility with assistive technologies will be considered in future versions.
+### Accessibility
+* Access through modern browsers: The system must work on modern desktop and mobile browsers.
+* * Acceptance criterion: The system loads and accepts queries on Chrome, Firefox, Edge, and mobile browsers.
 
-- Security: Although the MVP will not handle sensitive data, basic measures will be implemented such as input validation, query sanitization, and protection against SQL injection. If the system is exposed over a network, HTTPS and basic access control will be considered.
+### Security
+* Input validation: The system must validate input data to avoid errors and malicious queries.
+* * Acceptance criterion: Malformed or malicious inputs (e.g., SQL injection) are rejected safely.
+* Query sanitization: All queries must be sanitized before being executed on the database.
+* * Acceptance criterion: Security tests show that SQL injection attempts are neutralized.
+* Basic access control (if networked): If accessed over a network, the system must use HTTPS and require basic authentication.
+* * Acceptance criterion: Remote access requires credentials and is secured via HTTPS.
 
-. Maintainability and Scalability: The system’s architecture will be modular, allowing components like the NLP engine or the database to be replaced or  upgraded without affecting the rest of the system. The design will also support scaling the number of users or requests with minimal infrastructure adjustments.
+### Maintainability and Scalability
+* Modular architecture: The system must allow components (e.g., NLP engine or database) to be replaced independently.
+* * Acceptance criterion: Replacing the NLP module does not require major changes to the rest of the system.
+* Scalable design: The architecture should support an increase in users or request volume with minimal infrastructure changes.
+* * Acceptance criterion: The system continues to perform correctly when user load doubles.
 
-- Availability and Reliability: Since this is an MVP, high-availability schemes will not be implemented, but an uptime of over 95% will be targeted during tests and demonstrations.
+### Availability and Reliability
+* 95% uptime in tests: The system should maintain over 95% uptime during tests and demonstrations.
+* * Acceptance criterion: Test logs confirm system uptime ≥ 95%.
+* No high availability for MVP: High-availability schemes are not implemented in this version.
+* * Acceptance criterion: The system runs in a single instance environment without redundancy and remains functional.
 
-These dimensions and requirements define the operational scope of the system in its first version, focusing on delivering a functional, reliable, and accessible experience to validate the core concept of natural language interaction with structured data.
+### Performance
+* 1 to 3 seconds response time: The system must process and respond to queries within 1 to 3 seconds, including NLP, query generation, and result rendering.
+* * Acceptance criterion: 95% of queries return results in ≤ 3 seconds under test conditions.
+* 1–2 queries per second load: The system must handle this volume during peak hours.
+* * Acceptance criterion: The system processes 1–2 queries/second without failure during simulated load.
+
 
 ## 1.3 Modelado del dominio
 
