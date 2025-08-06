@@ -91,9 +91,9 @@ The graphical interface where users interact with the chatbot by typing their na
 #### Responsibilities:
 * Display the chat interface.
 * Send user questions to the backend API.
-* * Display answers (tables or formatted responses).
+* Display answers (tables or formatted responses).
 #### Technologies:
-* HTML/CSS, JavaScript
+* Django, HTML/CSS, JavaScript
 * Axios or Fetch for API requests (cgpt)
 
 ### Chatbot Controller (Frontend-Backend Middleware)
