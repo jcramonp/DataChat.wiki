@@ -101,10 +101,9 @@ The following functional requirements were defined by the team based on the user
 [Project Backlog](https://github.com/users/jcramonp/projects/6/views/2?sliceBy%5BcolumnId%5D=Labels)
 
 ## 3.3 Sprint 1 Planning
-Detalle las historias de usuario asignadas para el Sprint 1. Cada historia debe de incluir: • Lista de tareas que se deben de cumplir • Criterios de aceptación • Estimación de esfuerzo • Responsable
 # Sprint 1 – Core Functionality: Natural Language Querying
 
-This sprint focuses on implementing the core functionality of the system: querying databases using natural language, without requiring user authentication.
+This sprint focuses on implementing the core functionality of the system: querying databases using natural language, without requiring user authentication. User stories related to other sprints have their description and acceptance criteria in the project’s backlog. 
 
 ---
 
