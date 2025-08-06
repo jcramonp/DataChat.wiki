@@ -9,8 +9,6 @@
 | US02-CP2 | The administrator connects a new database. | 1. Log in as an administrator.<br>2. Go to the "Database Connections" section.<br>3. Enter valid credentials and connection URI.<br>4. Click 'Connect'. | The database is successfully connected and saved. | [Record result] | Pending | |
 | US04-CP1 | The user registers with a valid email and password. | 1. Go to the registration screen.<br>2. Enter a valid email and password.<br>3. Click on 'Register'. | The user is registered and a success message is shown. | [Record result] | Pending | |
 | US05-CP1 | The user views connected data sheets. | 1. Log in as a user.<br>2. Go to the 'Explore Data' section. | Available sheets are displayed in table format. | [Record result] | Pending | |
-| Test Case ID | Scenario | Test Steps | Expected Result | Obtained Result | Status | Comments |
-|--------------|----------|------------|------------------|------------------|--------|----------|
 | US06-CP1 | The user searches using natural language. | 1. Log in as a user.<br>2. Go to the search bar.<br>3. Type a question in natural language (e.g., “Show me sales for July”).<br>4. Press enter or click search. | The system interprets the intent and returns correct data. | [Record result] | Pending | |
 | US07-CP1 | The system transforms natural language into SQL. | 1. Perform a natural language search.<br>2. Inspect the backend process (admin/dev mode). | The system generates the SQL in the background without exposing it to the user. | [Record result] | Pending | |
 | US08-CP1 | The system shows query results in a table. | 1. Perform a search.<br>2. Wait for results to be displayed. | The results appear in a clear, organized table. | [Record result] | Pending | |
