@@ -47,7 +47,7 @@ Utilizar técnicas para la Elicitación de Requerimientos, para determinar los p
 - **Description:** Uses a conversational interface to translate natural language questions into SQL queries and returns structured results from relational databases.  
 - **Difference from Our App:** Requires plugins or custom integrations; our app is built specifically for the company’s database with tailored permissions and context.  
 - **Image:**  
-  ![ChatGPT Database Plugins](URL_DE_LA_IMAGEN)
+   <img width="921" height="410" alt="image" src="https://github.com/user-attachments/assets/99a62bd2-b517-4403-8db8-119e53df256e" />
 
 ---
 
