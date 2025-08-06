@@ -95,6 +95,7 @@ The following functional requirements were defined by the team based on the user
 # Sección 3. User Story Mapping & Product Backlog
 ## 3.1 User Story Mapping
 <img width="1801" height="616" alt="USR_DataChat drawio (1)" src="https://github.com/user-attachments/assets/07cd5f03-8abb-4ff9-8f9a-afd636261aa9" />
+
 ## 3.2 Backlog
 [Project Backlog](https://github.com/users/jcramonp/projects/6/views/2?sliceBy%5BcolumnId%5D=Labels)
 
