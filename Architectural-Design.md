@@ -1,7 +1,7 @@
 ## 1.1 Scope
 DataChat will consist of a web application that allows non-technical users to interact with a structured database (such as MySQL or Excel) through a chatbot capable of interpreting natural language questions. It's main goal is to demonstrate that it is possible to retrieve relevant information without needing to understand SQL or the internal structure of the database. To achieve this, the system will include a simple interface where users can ask questions, a backend that transforms those questions into structured queries (using basic rules or a language model like GPT), and a data connection layer that retrieves and formats the responses. DataChat will focus exclusively on data reading with queries such as filters, counts, and listings. This initial version aims to validate the usefulness and technical feasibility of the approach, as well as gather real user feedback on the experience of querying data in a natural and intuitive way.
 
-## 1.2 Dimensiones del sistema y Requisitos no funcionales
+## 1.2 System dimensions and non-functional requirements
 DataChat is designed, initially, for use in business support environments, where users without technical knowledge need to access information stored in structured databases, due to it's simple and intuitive interface. In it's MVP version, DataChat is expected to be used by a small number of concurrent users (local usage in companies and business), with a moderate request volume estimated at approximately 1 to 2 queries per second during peak hours. In the future, the system could scale to support more demanding scenarios, but at this stage, simplicity and service stability are the top priorities.
 
 In terms of performance, the system is expected to respond to each query in an average time of 1 to 3 seconds, including natural language processing, transformation into a structured query (SQL or logic over Excel), execution of that query, and presentation of the response.
@@ -87,7 +87,7 @@ The result delivered to the user after executing the query.
 ### Classes diagram
 <img width="697" height="449" alt="diagramaClasesDataChat drawio (1)" src="https://github.com/user-attachments/assets/0b556a40-a83d-4ce8-866a-9a8d2cd067a1" />
 
-## 1.4 Descripción de los componentes
+## 1.4 Component description
 
 ### Frontend (Web Interface)
 The graphical interface where users interact with the chatbot by typing their natural language questions.
@@ -168,4 +168,4 @@ local filesystem (for Excel file storage) (cgpt)
 * Result formats → Response Formatter
 * Answer is displayed → Frontend
 
-## 1.5 Diagrama de componentes del sistema
+## 1.5 System components diagram
