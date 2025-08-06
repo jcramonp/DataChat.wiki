@@ -146,7 +146,7 @@ Takes the raw query result and formats it for user-friendly display (e.g., table
 * Python.
 * Langchain.
 
-### Storage Layer (Optional for MVP)
+### Storage Layer (Extra from the MVP)
 Persists previous queries, chat history, or uploaded data sources.
 #### Responsibilities:
 Store query logs.
@@ -154,7 +154,7 @@ Save uploaded Excel files.
 Maintain session context if needed.
 #### Technologies:
 PostgreSQL
-local filesystem (for Excel file storage) (cgpt)
+local filesystem (for Excel file storage)
 
 ### Component Interaction Flow 
 * User enters question → Frontend
@@ -165,3 +165,5 @@ local filesystem (for Excel file storage) (cgpt)
 * Answer is displayed → Frontend
 
 ## 1.5 Diagrama de componentes del sistema
+
+<img width="670" height="494" alt="image" src="https://github.com/user-attachments/assets/57d7076d-b39c-475c-9874-6437df50f70c" />
