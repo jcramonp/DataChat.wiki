@@ -68,7 +68,7 @@ The following functional requirements were defined by the team based on the user
 ### 1. Microsoft Power BI Q&A
 - **URL:** [https://powerbi.microsoft.com](https://powerbi.microsoft.com)  
 - **Description:** Allows users to ask questions in natural language and receive answers as data visualizations or tables, without writing SQL queries.  
-- **Difference from Our App:** Focused on business intelligence and dashboards, not on direct conversational interaction with a relational database.  
+- **Difference from Our App:** Focused on business intelligence and dashboards, not on direct conversational interaction with a relational database or excel.  
 - **Image:**  
   <img width="1082" height="410" alt="image" src="https://github.com/user-attachments/assets/dded2de6-9c5d-4e34-b38d-f3065223fe36" />
 
@@ -77,7 +77,7 @@ The following functional requirements were defined by the team based on the user
 ### 2. ChatGPT with Database Plugins
 - **URL:** [https://chat.openai.com](https://chat.openai.com)  
 - **Description:** Uses a conversational interface to translate natural language questions into SQL queries and returns structured results from relational databases.  
-- **Difference from Our App:** Requires plugins or custom integrations; our app is built specifically for the company’s database with tailored permissions and context.  
+- **Difference from Our App:** Requires plugins or custom integrations; our app is built specifically for the company’s excel sheets such as xlsx and databases with tailored permissions and context.  
 - **Image:**  
    <img width="921" height="410" alt="image" src="https://github.com/user-attachments/assets/99a62bd2-b517-4403-8db8-119e53df256e" />
 
