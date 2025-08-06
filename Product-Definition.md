@@ -1,10 +1,12 @@
 # Section 1. Project Overview
 ## 1.1 Problem description and its software solution
-The problem to be solved was proposed by the company SoftServe, which identified a common challenge within its internal operations: non-technical employees often need to retrieve information from the company's databases but lack the knowledge to write SQL queries or interact directly with database systems. This creates a dependency on technical staff and slows down workflows and decision-making.
 
-To address this need, we propose the development of an AI-powered conversational interface — a chat system that allows users to ask questions in natural language and receive accurate, real-time responses based on data stored in the company’s databases. For example, a user might ask: “How many people have both an email and a phone number associated, and are over 30 years old?” The system will interpret the intent behind the question, translate it into a valid SQL query, execute it, and return the results in a clear and friendly format.
+The problem to be solved was proposed by the company SoftServe, which identified a common challenge within its internal operations: non-technical employees often need to retrieve information from the company’s data sources but lack the knowledge to write SQL queries or interact directly with database systems. This creates a dependency on technical staff and slows down workflows and decision-making.
 
-This software solution makes data more accessible to all employees, regardless of their technical background, and reduces the burden on engineering teams for routine data requests. Ultimately, it empowers decision-making at all levels of the organization by simplifying how users interact with data.
+To address this need, we propose the development of an AI-powered conversational interface, a chat system that allows users to ask questions in natural language and receive accurate, real-time responses based on data stored in the company’s databases or in spreadsheets uploaded by the user. For example, a user might ask: “How many people have both an email and a phone number associated, and are over 30 years old?” The system will interpret the intent behind the question, translate it into a valid SQL query (or process the spreadsheet accordingly), execute it, and return the results in a clear and friendly format.
+
+This software solution makes data more accessible to all employees, regardless of their technical background, and reduces the burden on engineering teams for routine data requests. Ultimately, it empowers decision-making at all levels of the organization by simplifying how users interact with data, whether from structured databases or external files.
+
 ## 1.2 People and their roles within the project
 | Name                       | Institutional Email                | Role                        |
 |----------------------------|-------------------------------------|-----------------------------|
