@@ -1,9 +1,7 @@
 ## 1.1 Prototype
-[mockup](https://www.figma.com/proto/HyIKyoaXYgNiqHfuC59Uev/Untitled?node-id=9-385&t=Xg6lQOq0djEXlNWI-1)
-<img width="1920" height="1080" alt="21" src="https://github.com/user-attachments/assets/6badb63d-47fe-4e0f-9b31-7eaea0ca2bb7" />
-<img width="1920" height="1080" alt="22" src="https://github.com/user-attachments/assets/792b4d5b-1237-4fb9-9742-61e27228382c" />
-<img width="1920" height="1080" alt="23" src="https://github.com/user-attachments/assets/765e4f40-aad0-469b-886a-4c03d076d03b" />
-[Software Classification.pdf](https://github.com/user-attachments/files/21632130/Software.Classification.pdf)
+[Initial Mockup](https://www.figma.com/proto/HyIKyoaXYgNiqHfuC59Uev/Untitled?node-id=9-385&t=Xg6lQOq0djEXlNWI-1)
+[Final Mockup](https://github.com/user-attachments/files/21632130/Software.Classification.pdf)
+
 ## 1.2 Prototype Testing
 | Test Case ID | Scenario | Test Steps | Expected Result | Obtained Result | Status | Comments |
 |--------------|----------|------------|------------------|------------------|--------|----------|
