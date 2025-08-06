@@ -8,10 +8,11 @@ This software solution makes data more accessible to all employees, regardless o
 ## 1.2 People and their roles within the project
 | Name                       | Institutional Email                | Role                        |
 |----------------------------|-------------------------------------|-----------------------------|
-| Valentina Castro Pineda |      [correo1@eafit.edu.co]            | [Rol]                       |
+| Valentina Castro Pineda |      [correo1@eafit.edu.co]            |Scrum Master                    |
 | Juan Camilo Ramón Pérez | [correo2@eafit.edu.co]              | [Rol]                       |
 | Esteban Jacob Romero Ríos | ejromeror@eafit.edu.co              | [Rol]                       |
 | Nicolás Saldarriaga Valencia | nsaldarriv@eafit.edu.co              | [Rol]                       |
+| León Jaramillo | ljaram@softserveinc.com              | Product Owner                    |
 
 ## 1.3 Target audience and context
 Listar y describir el tipo de personas que van a interactuar con el sistema que se va a desarrollar y describirlos. Así como los sistemas de software y hardware que van a interactuar con dicho sistema. RECOMENDACIÓN: Elaborar un diagrama de contexto.
