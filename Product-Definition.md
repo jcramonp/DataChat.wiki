@@ -17,9 +17,13 @@ This software solution makes data more accessible to all employees, regardless o
 | León Jaramillo | ljaram@softserveinc.com              | Product Owner                    |
 
 ## 1.3 Target audience and context
-Listar y describir el tipo de personas que van a interactuar con el sistema que se va a desarrollar y describirlos. Así como los sistemas de software y hardware que van a interactuar con dicho sistema. RECOMENDACIÓN: Elaborar un diagrama de contexto.
+
+<img width="791" height="411" alt="diagrama_de_contexto drawio" src="https://github.com/user-attachments/assets/eff493eb-7bf1-4ed2-91d8-ac0d7f9aa987" />
+
 ## 1.4 Description of the interaction process
-Una descripción textual o a través de un diagrama de flujo que demuestra cómo CADA TIPO DE USUARIO interactúa con el sistema.
+
+<img width="1081" height="1011" alt="diagrama_de_flujo drawio (1)" src="https://github.com/user-attachments/assets/57570724-01cc-4333-9d3f-5ec5078096c3" />
+
 ## 1.5 Glossary of terms
 | **Term**                  | **Definition** |
 |---------------------------|---------------|
