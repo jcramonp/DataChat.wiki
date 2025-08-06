@@ -38,7 +38,7 @@ Utilizar técnicas para la Elicitación de Requerimientos, para determinar los p
 - **Description:** Allows users to ask questions in natural language and receive answers as data visualizations or tables, without writing SQL queries.  
 - **Difference from Our App:** Focused on business intelligence and dashboards, not on direct conversational interaction with a relational database.  
 - **Image:**  
-  ![Power BI Q&A](URL_DE_LA_IMAGEN)
+  <img width="411" height="404" alt="image" src="https://github.com/user-attachments/assets/c39fe98e-6122-44d2-8a72-04678aa5d014" />
 
 ---
 
