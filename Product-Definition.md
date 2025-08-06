@@ -39,6 +39,28 @@ This software solution makes data more accessible to all employees, regardless o
 # Section 2. Determination of Needs
 ## 2.1 Functional Requirements
 The following functional requirements were defined by the team based on the user stories created in response to the product owner's requests. These requirements were developed between June 5th and 6th, with the participation of all team members.
+* **FR01**: Administrator Registration
+* **FR02**: Administrator View
+* **FR03**: Database Connections
+* **FR04**: User Registrarion and Login
+* **FR05**: Explore Connected Datasheets
+* **FR06**: Natural Language Search
+* **FR07**: Natural Language to SQL Transformation
+* **FR08**: Tabular Results Display
+* **FR09**: Graphical Results Visualization
+* **FR10**: Export Results
+* **FR11**: Query History
+* **FR12**: Apply Filters to Results
+* **FR13**: AI Assistance Chat
+* **FR14**: Error Handling and Feedback
+* **FR15**: User Session Management
+* **FR16**: Basic Data Security
+* **FR17**: Display Customization
+* **FR18**: Integration with External Sources
+* **FR19**: Accesibility
+* **FR20**: System Activity Logging
+
+### Evidence of meeting
 <img width="1280" height="890" alt="image" src="https://github.com/user-attachments/assets/74825a1b-b7df-42e2-b803-22d3393291ae" />
 
 
