@@ -39,6 +39,8 @@ This software solution makes data more accessible to all employees, regardless o
 # Section 2. Determination of Needs
 ## 2.1 Functional Requirements
 The following functional requirements were defined by the team based on the user stories created in response to the product owner's requests. These requirements were developed between June 5th and 6th, with the participation of all team members.
+<img width="1280" height="890" alt="image" src="https://github.com/user-attachments/assets/74825a1b-b7df-42e2-b803-22d3393291ae" />
+
 
 ## 2.2 Background screening
 ### 1. Microsoft Power BI Q&A
