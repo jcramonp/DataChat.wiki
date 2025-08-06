@@ -101,3 +101,165 @@ The following functional requirements were defined by the team based on the user
 
 ## 3.3 Sprint 1 Planning
 Detalle las historias de usuario asignadas para el Sprint 1. Cada historia debe de incluir: • Lista de tareas que se deben de cumplir • Criterios de aceptación • Estimación de esfuerzo • Responsable
+# Sprint 1 – Core Functionality: Natural Language Querying
+
+This sprint focuses on implementing the core functionality of the system: querying databases using natural language, without requiring user authentication.
+
+---
+
+## US02: Administrator View
+
+**Description:**  
+The administrator should have access to a view where they can manage database connections and monitor system activity (no authentication required for now).
+
+**Tasks:**
+- Create a web view accessible to the administrator.
+- Display a list of connected databases.
+- Include buttons to connect new databases.
+- Add a placeholder for activity logs.
+
+**Acceptance Criteria:**
+- The admin can directly access the view.
+- They can see a UI for connecting databases.
+- A section exists to view activity (can be simulated for now).
+
+**Effort Estimate:** 3 points  
+**Assignee:** Esteban
+
+---
+
+## US03: Database Connections
+
+**Description:**  
+Allow the administrator to connect new databases (PostgreSQL, MySQL, SQLite, etc.).
+
+**Tasks:**
+- Create a form to enter connection URI and credentials.
+- Validate the connection.
+- Store the connection in a temporary or persistent list.
+- Handle connection errors and display appropriate messages.
+
+**Acceptance Criteria:**
+- The system accepts URI and credentials.
+- Connection is validated in real-time.
+- If the connection fails, a clear message is shown.
+- Valid connections are saved for use.
+
+**Effort Estimate:** 5 points  
+**Assignee:** Nicolás
+
+---
+
+## US05: Explore Connected Data Sheets
+
+**Description:**  
+Allow users to view the available data sheets (tables) in a tabular format.
+
+**Tasks:**
+- Query the connected database for available tables.
+- List them in a menu or table.
+- Render the selected table data in an HTML view.
+- Paginate results if necessary.
+
+**Acceptance Criteria:**
+- User can see the available tables.
+- They can select a table and view its data.
+- Data is displayed in a clear, well-organized table.
+
+**Effort Estimate:** 5 points  
+**Assignee:** Valentina
+
+---
+
+## US06: Natural Language Search
+
+**Description:**  
+The user can write in natural language to search for specific information.
+
+**Tasks:**
+- Create an input box for natural language queries.
+- Integrate a parser or model to interpret user intent.
+- Process the query and forward it to the transformation module.
+
+**Acceptance Criteria:**
+- User can type questions like: "How many customers are in Bogotá?"
+- The system interprets the intent correctly.
+- The query is converted appropriately.
+
+**Effort Estimate:** 8 points  
+**Assignee:** Ramón
+
+---
+
+## US07: Natural Language to SQL Transformation
+
+**Description:**  
+When necessary, the system transforms natural language into SQL queries.
+
+**Tasks:**
+- Design or integrate a NL → SQL transformation module.
+- Execute the resulting SQL query on the connected database.
+- Handle execution errors gracefully.
+
+**Acceptance Criteria:**
+- The user never sees raw SQL.
+- The system correctly transforms common intents.
+- The query is executed, and results are returned.
+
+**Effort Estimate:** 8 points  
+**Assignee:** Ramón
+
+---
+
+## US08: Tabular Results Display
+
+**Description:**  
+Display the search or query results in a table format.
+
+**Tasks:**
+- Design an HTML table to display query results.
+- Bind this table to the SQL query result.
+- Implement pagination or scrolling if necessary.
+
+**Acceptance Criteria:**
+- Results are clearly displayed in a table.
+- Pagination is available for large results.
+- No SQL or technical details are shown to the user.
+
+**Effort Estimate:** 3 points  
+**Assignee:** Valentina
+
+---
+
+## US14: Error Handling and Feedback
+
+**Description:**  
+Show user-friendly messages when an error occurs or after completing an action.
+
+**Tasks:**
+- Add a message system (Django messages or similar).
+- Provide feedback for connection errors, invalid queries, etc.
+- Display visual confirmations for successful actions.
+
+**Acceptance Criteria:**
+- The user sees clear error messages.
+- Successful actions show confirmation messages.
+- No raw technical errors (e.g. stack traces) are shown.
+
+**Effort Estimate:** 3 points  
+**Assignee:** Nicolás
+
+---
+
+## Sprint 1 Summary
+
+| User Story | Effort Estimate | Assignee |
+|------------|-----------------|----------|
+| US02 – Administrator View | 3 points | Esteban |
+| US03 – Database Connections | 5 points | Nicolás |
+| US05 – Explore Connected Data Sheets | 5 points | Valentina |
+| US06 – Natural Language Search | 8 points | Ramón |
+| US07 – Natural Language to SQL Transformation | 8 points | Ramón |
+| US08 – Tabular Results Display | 3 points | Valentina |
+| US14 – Error Handling and Feedback | 3 points | Nicolás |
+| **Total Effort** | **35 points** | — |
