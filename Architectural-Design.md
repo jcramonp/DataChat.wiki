@@ -1,7 +1,7 @@
 ## 1.1 Scope
 DataChat will consist of a web application that allows non-technical users to interact with a structured database (such as MySQL or Excel) through a chatbot capable of interpreting natural language questions. It's main goal is to demonstrate that it is possible to retrieve relevant information without needing to understand SQL or the internal structure of the database. To achieve this, the system will include a simple interface where users can ask questions, a backend that transforms those questions into structured queries (using basic rules or a language model like GPT), and a data connection layer that retrieves and formats the responses. DataChat will focus exclusively on data reading with queries such as filters, counts, and listings. This initial version aims to validate the usefulness and technical feasibility of the approach, as well as gather real user feedback on the experience of querying data in a natural and intuitive way.
 
-## 1.2 System dimensions and non-functional requirements
+## 1.2 Dimensiones del sistema y Requisitos no funcionales
 DataChat is designed, initially, for use in business support environments, where users without technical knowledge need to access information stored in structured databases, due to it's simple and intuitive interface. In it's MVP version, DataChat is expected to be used by a small number of concurrent users (local usage in companies and business), with a moderate request volume estimated at approximately 1 to 2 queries per second during peak hours. In the future, the system could scale to support more demanding scenarios, but at this stage, simplicity and service stability are the top priorities.
 
 In terms of performance, the system is expected to respond to each query in an average time of 1 to 3 seconds, including natural language processing, transformation into a structured query (SQL or logic over Excel), execution of that query, and presentation of the response.
@@ -87,7 +87,7 @@ The result delivered to the user after executing the query.
 ### Classes diagram
 <img width="697" height="449" alt="diagramaClasesDataChat drawio (1)" src="https://github.com/user-attachments/assets/0b556a40-a83d-4ce8-866a-9a8d2cd067a1" />
 
-## 1.4 Component description
+## 1.4 Descripción de los componentes
 
 ### Frontend (Web Interface)
 The graphical interface where users interact with the chatbot by typing their natural language questions.
@@ -96,8 +96,9 @@ The graphical interface where users interact with the chatbot by typing their na
 * Send user questions to the backend API.
 * Display answers (tables or formatted responses).
 #### Technologies:
-* Django, HTML/CSS, JavaScript
-* Axios or Fetch for API requests (cgpt)
+* HTML/CSS, JavaScript.
+* React.
+* Axios for API requests.
 
 ### Chatbot Controller (Frontend-Backend Middleware)
 Handles the interaction between the user and the NLP processing backend.
@@ -106,8 +107,8 @@ Handles the interaction between the user and the NLP processing backend.
 * Send it to the NLP engine.
 * Manage conversation context.
 #### Technologies:
-* Node.js, FastAPI, Django, Flask (cgpt)
-* Express.js (cgpt)
+* FastAPI.
+* JWT. 
 
 ### NLP Engine
 Natural Language Processing module that interprets the user’s question and converts it into a structured query (SQL or Excel logic).
@@ -116,20 +117,15 @@ Natural Language Processing module that interprets the user’s question and con
 * Extract keywords or semantic meaning.
 * Generate a structured query.
 #### Technologies:
-* OpenAI GPT API (e.g., gpt-4 or gpt-3.5-turbo)
-* LangChain (optional, for orchestration)
-* Custom rules/templates for basic logic  (cgpt)
+* LangChain
 
 ### Query Translator
 Converts the interpreted intent into a valid SQL query (for MySQL) or logic applicable to Excel files.
 #### Responsibilities:
-* Map entities and fields.
 * Validate query structure.
 * Handle different data source types (SQL vs Excel).
 #### Technologies:
-Python or Node.js logic layer
-SQLAlchemy (for dynamic SQL generation)
-Pandas (for Excel operations) (cgpt)
+* LangChain
 
 ### Data Connector
 Interfaces with external data sources (MySQL databases or Excel files).
@@ -138,8 +134,8 @@ Interfaces with external data sources (MySQL databases or Excel files).
 * Load Excel files into memory.
 * Execute structured queries and retrieve results.
 #### Technologies:
-* MySQL Connector, SQLAlchemy
-* Pandas (for reading .xlsx or .csv files) (cgpt)
+* SQLAlchemy
+* Pandas (for reading .xlsx or .csv files)
 
 ### Response Formatter
 Takes the raw query result and formats it for user-friendly display (e.g., tables, summaries).
@@ -147,8 +143,8 @@ Takes the raw query result and formats it for user-friendly display (e.g., table
 * Transform data into HTML tables or readable text.
 * Handle errors or no-result scenarios gracefully.
 #### Technologies:
-* Python or JavaScript module
-* JSON-to-HTML converters
+* Python.
+* Langchain.
 
 ### Storage Layer (Optional for MVP)
 Persists previous queries, chat history, or uploaded data sources.
@@ -157,7 +153,7 @@ Store query logs.
 Save uploaded Excel files.
 Maintain session context if needed.
 #### Technologies:
-SQLite or PostgreSQL (for chat logs or config)
+PostgreSQL
 local filesystem (for Excel file storage) (cgpt)
 
 ### Component Interaction Flow 
@@ -168,4 +164,4 @@ local filesystem (for Excel file storage) (cgpt)
 * Result formats → Response Formatter
 * Answer is displayed → Frontend
 
-## 1.5 System components diagram
+## 1.5 Diagrama de componentes del sistema
