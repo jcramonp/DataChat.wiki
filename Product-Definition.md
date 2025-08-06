@@ -38,7 +38,8 @@ This software solution makes data more accessible to all employees, regardless o
 
 # Section 2. Determination of Needs
 ## 2.1 Functional Requirements
-Utilizar técnicas para la Elicitación de Requerimientos, para determinar los principales requisitos funcionales. Se debe documentar todo el proceso: técnicas usadas, quienes participaron, cuando se realizó; se debe adjuntar evidencias.
+The following functional requirements were defined by the team based on the user stories created in response to the product owner's requests. These requirements were developed between June 5th and 6th, with the participation of all team members.
+
 ## 2.2 Background screening
 ### 1. Microsoft Power BI Q&A
 - **URL:** [https://powerbi.microsoft.com](https://powerbi.microsoft.com)  
