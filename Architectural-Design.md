@@ -35,7 +35,7 @@ These requirements define the operational scope of the system in its first versi
 * * Acceptance criterion: The system processes 1–2 queries/second without failure during simulated load.
 
 
-## 1.3 Modelado del dominio
+## 1.3 Domain Modeling
 
 ### User
 A person who interacts with the chatbot through the interface. No technical knowledge is required.
@@ -83,6 +83,9 @@ The result delivered to the user after executing the query.
 * A Structured Query is executed on a Data Source.
 * A Structured Query produces a Response.
 * A Data Source can be associated with multiple Structured Queries.
+
+### Classes diagram
+<img width="697" height="449" alt="diagramaClasesDataChat drawio (1)" src="https://github.com/user-attachments/assets/0b556a40-a83d-4ce8-866a-9a8d2cd067a1" />
 
 ## 1.4 Descripción de los componentes
 
