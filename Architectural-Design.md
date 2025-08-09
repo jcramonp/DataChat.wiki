@@ -87,7 +87,7 @@ The result delivered to the user after executing the query.
 ### Classes diagram
 <img width="697" height="449" alt="diagramaClasesDataChat drawio (1)" src="https://github.com/user-attachments/assets/0b556a40-a83d-4ce8-866a-9a8d2cd067a1" />
 
-## 1.4 Descripción de los componentes
+## 1.4 Components description
 
 ### Frontend (Web Interface)
 The graphical interface where users interact with the chatbot by typing their natural language questions.
@@ -164,6 +164,6 @@ local filesystem (for Excel file storage)
 * Result formats → Response Formatter
 * Answer is displayed → Frontend
 
-## 1.5 Diagrama de componentes del sistema
+## 1.5 Components of the system diagram
 
 <img width="670" height="494" alt="image" src="https://github.com/user-attachments/assets/57d7076d-b39c-475c-9874-6437df50f70c" />
