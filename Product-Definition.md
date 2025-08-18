@@ -107,70 +107,6 @@ This sprint focuses on implementing the core functionality of the system: queryi
 
 ---
 
-## US02: Administrator View
-
-**Description:**  
-The administrator should have access to a view where they can manage database connections and monitor system activity (no authentication required for now).
-
-**Tasks:**
-- Create a web view accessible to the administrator.
-- Display a list of connected databases.
-- Include buttons to connect new databases.
-- Add a placeholder for activity logs.
-
-**Acceptance Criteria:**
-- The admin can directly access the view.
-- They can see a UI for connecting databases.
-- A section exists to view activity (can be simulated for now).
-
-**Effort Estimate:** 3 points  
-**Assignee:** Esteban
-
----
-
-## US03: Database Connections
-
-**Description:**  
-Allow the administrator to connect new databases (PostgreSQL, MySQL, SQLite, etc.).
-
-**Tasks:**
-- Create a form to enter connection URI and credentials.
-- Validate the connection.
-- Store the connection in a temporary or persistent list.
-- Handle connection errors and display appropriate messages.
-
-**Acceptance Criteria:**
-- The system accepts URI and credentials.
-- Connection is validated in real-time.
-- If the connection fails, a clear message is shown.
-- Valid connections are saved for use.
-
-**Effort Estimate:** 5 points  
-**Assignee:** Nicolás
-
----
-
-## US05: Explore Connected Data Sheets
-
-**Description:**  
-Allow users to view the available data sheets (tables) in a tabular format.
-
-**Tasks:**
-- Query the connected database for available tables.
-- List them in a menu or table.
-- Render the selected table data in an HTML view.
-- Paginate results if necessary.
-
-**Acceptance Criteria:**
-- User can see the available tables.
-- They can select a table and view its data.
-- Data is displayed in a clear, well-organized table.
-
-**Effort Estimate:** 5 points  
-**Assignee:** Valentina
-
----
-
 ## US06: Natural Language Search
 
 **Description:**  
@@ -191,23 +127,20 @@ The user can write in natural language to search for specific information.
 
 ---
 
-## US07: Natural Language to SQL Transformation
+## US07: Natural Language to SQL/Excel Transformation
 
 **Description:**  
-When necessary, the system transforms natural language into SQL queries.
+The system shows the translation from natural language to SQL query or Excel command.
 
 **Tasks:**
 - Design or integrate a NL → SQL transformation module.
 - Execute the resulting SQL query on the connected database.
-- Handle execution errors gracefully.
 
 **Acceptance Criteria:**
-- The user never sees raw SQL.
-- The system correctly transforms common intents.
-- The query is executed, and results are returned.
+- The final user only sees the SQL query/Excel command, once the answer is been given.
 
 **Effort Estimate:** 8 points  
-**Assignee:** Ramón
+**Assignee:** Esteban
 
 ---
 
@@ -231,23 +164,59 @@ Display the search or query results in a table format.
 
 ---
 
-## US14: Error Handling and Feedback
+## US09: Results display
 
 **Description:**  
-Show user-friendly messages when an error occurs or after completing an action.
+The system will translante from SQL/Excel results to natural language based on the user question.
 
 **Tasks:**
-- Add a message system (Django messages or similar).
-- Provide feedback for connection errors, invalid queries, etc.
-- Display visual confirmations for successful actions.
+- Create a function to transform SQL/Excel query results into natural language sentences.
+- Ensure the generated answer is clear and aligned with the user’s original question.
+- Test with different query outputs to validate readability and correctness.
 
 **Acceptance Criteria:**
-- The user sees clear error messages.
-- Successful actions show confirmation messages.
-- No raw technical errors (e.g. stack traces) are shown.
+- The answer given by the system in a way that helps the user to understand the result from the SQL query/Excel command.
 
 **Effort Estimate:** 3 points  
 **Assignee:** Nicolás
+
+---
+
+## US13: Random starting Prompts
+
+**Description:**  
+When the system is used, there are some prompts at the top of the chat that can guide the user with some of the options it can ask to the chatbot related to databases information.
+
+**Tasks:**
+- Create a set of predefined prompt suggestions related to database queries.
+- Implement randomization logic so prompts change each time the user enters the system.
+- Add functionality for prompts to be clickable and automatically sent to the main chat.
+
+**Acceptance Criteria:**
+- The prompts randomize every time the user enters the system.
+- It can guide the user in navigating the system.
+- When the user click them, they execute in the main chat.
+
+**Effort Estimate:** 6 points  
+**Assignee:** Nicolás
+
+---
+
+## US18: Delete/add chat
+
+**Description:**  
+The system will have a delete button in the top that deletes the current chat.
+
+**Tasks:**
+- Add a delete button in the top navigation bar.
+- Implement functionality to remove the current chat and reset the interface.
+- Test that a new chat session is created after deletion.
+
+**Acceptance Criteria:**
+- The system will allow the user to delete the current chat at any time and create a new one.
+
+**Effort Estimate:** 4 points  
+**Assignee:** Valentina
 
 ---
 
@@ -255,11 +224,10 @@ Show user-friendly messages when an error occurs or after completing an action.
 
 | User Story | Effort Estimate | Assignee |
 |------------|-----------------|----------|
-| US02 – Administrator View | 3 points | Esteban |
-| US03 – Database Connections | 5 points | Nicolás |
-| US05 – Explore Connected Data Sheets | 5 points | Valentina |
-| US06 – Natural Language Search | 8 points | Ramón |
-| US07 – Natural Language to SQL Transformation | 8 points | Ramón |
-| US08 – Tabular Results Display | 3 points | Valentina |
-| US14 – Error Handling and Feedback | 3 points | Nicolás |
-| **Total Effort** | **35 points** | — |
+| US06 – Natural Language Search | 8 points | Ramón|
+| US07 – Natural Language to SQL/Excel Transformation | 8 points | Esteban|
+| US08 – Tabular Results Display | 3 points | Valentina|
+| US09 – Results display | 3 points | Nicolás|
+| US13 – Random starting Prompts | 6 points | Nicolás|
+| US18 – Delete/add chat | 4 points | Valentina|
+| **Total Effort** | **32 points** | — |
