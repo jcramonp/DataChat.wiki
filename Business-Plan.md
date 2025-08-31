@@ -19,6 +19,6 @@
 ## 4.2 Value Proposal
 ## 4.3 Product Life Cycle
 # Section 5. Implementation
-## 4.1 Schedule
-## 4.2 Key Milestones
-## 4.3 Required Resources
+## 5.1 Schedule
+## 5.2 Key Milestones
+## 5.3 Required Resources
