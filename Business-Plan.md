@@ -202,11 +202,45 @@ IT administrators or technical staff who benefit indirectly by reducing routine 
 | **ChatGPT with Database Plugins** | - Natural language interface<br>- Flexible queries across databases<br>- Can provide explanations for results | - Requires technical setup for database plugins<br>- Limited security controls for organizational data<br>- Not tailored for Excel integration or enterprise workflows | Our solution is **secure by design**, allows administrators to control uploads, supports Excel natively, and is packaged for enterprise use without complex setup. |
 | **Microsoft Power BI Q&A** | - Natural language querying within Power BI dashboards<br>- Integrates with Microsoft ecosystem<br>- Supports basic AI-assisted insights | - Limited to Power BI environment<br>- Users need knowledge of Power BI reports<br>- Less flexible with Excel-only datasets outside Power BI | Our platform works **independently of BI tools**, can query both SQL and Excel directly, and provides a **guided chat experience** with example questions for non-technical users. |
 
-
 # Section 4. Product or service
 ## 4.1 Product/Service Description
-## 4.2 Value Proposal
-## 4.3 Product Life Cycle
+
+Our product is an AI-powered conversational platform designed to simplify data access for non-technical users. Key features include:
+
+* Natural Language to SQL & Excel translation: Users can type questions in plain English, and the system converts them into SQL queries or Excel operations.
+
+* User-friendly conversational interface: No technical knowledge is required; example questions are provided at the start of each chat to guide users.
+
+* Multi-source support: Queries can access both internal SQL databases and externally uploaded Excel spreadsheets.
+
+* Secure access controls: Only administrators can upload data, and standard users are restricted to read-only queries, ensuring data integrity.
+
+* Clear, real-time responses: Results are presented in a digestible format, optimized for decision-making.
+
+* Scalable and adaptable: The platform can integrate with multiple datasets and adapt to growing organizational needs.
+
+Customer benefits:
+
+* Reduced dependency on technical teams for routine queries.
+
+* Faster access to information, improving decision-making speed.
+
+* Increased confidence for non-technical users, as they can explore data safely.
+
+* Streamlined workflows for small, medium, and large organizations.
+
+## 4.2 Value Proposition
+
+* Democratize data access: Empower employees to retrieve and analyze data independently.
+
+* Bridge systems: Seamlessly work with both SQL databases and Excel spreadsheets.
+
+* Enhance usability and security: Intuitive chat interface with guided example questions, while maintaining read-only access for standard users.
+
+* Save time and resources: Reduce the operational burden on technical teams and accelerate business processes.
+
+## 4.3 Product Lifecycle
+
 # Section 5. Implementation
 ## 5.1 Schedule
 ## 5.2 Key Milestones
