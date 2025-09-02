@@ -243,5 +243,34 @@ Customer benefits:
 
 # Section 5. Implementation
 ## 5.1 Schedule
+| Week | Focus / Milestones |
+|------|------------------|
+| Week 1 | . |
+| Week 2 | . |
+| Week 3 | . |
+| Week 4 | . |
+| Week 5 | . |
+| Week 6 | . |
+| Week 7 | . |
+| Week 8 | . |
+| Week 9 | Continue **Epic 4**: US18 (Delete/Add Chat), US13 (Random Starting Prompts), basic UI fixes for chat. |
+| Week 10 | Finish **Epic 4**: US19 (Voice Integration), US9 (Results Display). Initial testing of chat. |
+| Week 11 | Start **Epic 5**: US11 (Query History). Begin **Epic 6**: US14 (Error Handling & Feedback). |
+| Week 12 | Continue **Epic 6**: US17 (Display Customization), US12 (FAQ Page). Iterative testing of UX improvements. |
+| Week 13 | Start **Epic 1**: US1 (Admin Registration), US4 (User Registration/Login), US15 (User Session Management). |
+| Week 14 | Continue **Epic 1 & 2**: US16 (Basic Data Security), US2 (Admin View), US3 (Database Connections). |
+| Week 15 | Finish **Epic 2**: US20 (System Activity Logging). Begin **Epic 3**: US5 (Explore Connected Data Sheets). |
+| Week 16 | Continue **Epic 3**: US10 (Export Results). Full system integration and testing. |
+| Week 17 | Final testing, bug fixing, documentation, and deployment/demo preparation. |
+
+
 ## 5.2 Key Milestones
+| Milestone | User Story(s) | Epic | Description |
+|-----------|---------------|------|-------------|
+| Core Chat Features | US18, US19, US13, US9 | Epic 4 | Delete/Add chat, voice integration, random starting prompts, results display. |
+| Query History | US11 | Epic 5 | Log and retrieve user queries for reference. |
+| UI/UX & Error Handling | US14, US17, US12 | Epic 6 | Error handling, display customization, FAQ page. |
+| Admin/User & Security | US1, US4, US15, US16, US2, US3, US20 | Epics 1 & 2 | Admin/user registration, session management, basic security, admin view, database connections, system activity logging. |
+| Data Exploration & Export | US5, US10 | Epic 3 | Explore connected data sheets and export results. |
+
 ## 5.3 Required Resources
