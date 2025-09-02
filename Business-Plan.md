@@ -151,8 +151,64 @@ The growing reliance on data across all organizational levels has created a sign
 As a result, there is a high dependence on technical teams to generate even simple reports, creating bottlenecks that hinder timely decision-making. This issue is compounded by the fact that 41% of data and IT teams are currently understaffed, while 70% of data analysts feel overwhelmed by data volume and complexity. Additionally, 89% of organizations acknowledge missing business opportunities due to limited data access, and 79% believe that failing to leverage big data could threaten their survival. The barriers to adopting BI and analytics tools—such as lack of proper training (50%), lack of trustworthy data (41%), budget constraints (36%), and poor ease of use (33%)—highlight the need for a more intuitive, user-friendly solution. These insights underscore a critical market demand for AI-powered tools that simplify data access and empower non-technical users to interact with data effortlessly. Our proposed solution—a conversational AI platform that translates natural language into SQL and Excel operations—directly addresses these pain points by democratizing data access, enhancing efficiency, and reducing the burden on overextended technical teams.
 
 ## 3.2 Market Segmentation
+
+The potential market can be segmented as follows:
+
+**Small businesses:**
+
+* Primarily use Excel and small databases.
+
+* Need cost-effective solutions to allow employees to query data without technical staff.
+
+**Medium-sized enterprises:**
+
+* Have a mix of SQL databases and spreadsheets.
+
+* Require tools that integrate multiple data sources and simplify reporting.
+
+**Large enterprises:**
+
+* Operate complex data systems and BI tools.
+
+* Need to reduce dependency on technical teams and speed up internal reporting.
+
+**Segmentation criteria:**
+
+1. Organization size (small, medium, large)
+2. Type of data management system (Excel, SQL, mixed)
+3. Employee technical skills (non-technical users, technical support dependency)
+
 ## 3.3 Target Customers
+
+Our primary clients are **employees who need access to data but lack technical skills**. Insights about this group include:
+
+* Behavior: They rely on technical teams for reports and queries; often wait hours or days for responses.
+
+* Preferences: Prefer intuitive tools that allow natural language queries, clear outputs, and guidance such as example questions.
+
+* Pain points: Difficulty accessing timely data, complexity of SQL/BI tools, and fear of making mistakes when manipulating spreadsheets.
+
+* Needs: Secure, fast, and easy access to information without compromising data integrity.
+
+**Secondary clients:**
+
+IT administrators or technical staff who benefit indirectly by reducing routine query requests.
+
 ## 3.4 Competitor Analysis
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Competitor | Strengths | Weaknesses | Comparison / Differentiation
+-- | -- | -- | --
+Tableau | - Powerful data visualization and dashboards- Handles large datasets- Integrates with multiple databases | - Steep learning curve for non-technical users- High licensing costs- Limited natural language querying; mostly requires technical knowledge | Our platform offers intuitive natural language queries, supports both SQL and Excel, and provides example questions to guide non-technical users. It’s more accessible and faster for everyday queries.
+ChatGPT with Database Plugins | - Natural language interface- Flexible queries across databases- Can provide explanations for results | - Requires technical setup for database plugins- Limited security controls for organizational data- Not tailored for Excel integration or enterprise workflows | Our solution is secure by design, allows administrators to control uploads, supports Excel natively, and is packaged for enterprise use without complex setup.
+Microsoft Power BI Q&A | - Natural language querying within Power BI dashboards- Integrates with Microsoft ecosystem- Supports basic AI-assisted insights | - Limited to Power BI environment- Users need knowledge of Power BI reports- Less flexible with Excel-only datasets outside Power BI | Our platform works independently of BI tools, can query both SQL and Excel directly, and provides a guided chat experience with example questions for non-technical users.
+
+</body></html><!--EndFragment-->
+</body>
+</html>
+
 # Section 4. Product or service
 ## 4.1 Product/Service Description
 ## 4.2 Value Proposal
