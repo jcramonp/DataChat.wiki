@@ -113,8 +113,37 @@ In summary, while BI tools and query assistants dominate the market, they either
 
 # Section 2. Business Description
 ## 2.1 History and Background
-## 2.2 Mission and Vision
+origins of the problem:
+* When did you first notice that non-technical employees were struggling to access data?
+* How has this challenge affected workflow efficiency or decision-making in the past?
+current practices:
+* How do non-technical employees currently obtain the information they need?
+previous attempts to solve the problem:
+* Have you tried any solutions before (manual dashboards, BI tools, query assistants)?
+* Are there lessons learned from these past efforts that we should consider in our solution?
+data management: 
+Have there been significant changes in how your company manages data over the years?
+impact:
+* Why is it important for non-technical staff to have direct access to data?
+
+* How would an AI conversational solution change daily operations or decision-making?
+
+* Are there any metrics or KPIs that illustrate the cost of the current problem (time wasted, delayed decisions, errors)?
+## 2.2.1 Mission
+To empower non-technical users to access and analyze data effortlessly by providing a secure, intuitive AI-driven conversational platform that translates natural language into SQL queries and Excel operations.
+## 2.2.2 Vision
+To become a widely used tool for democratized data access in organizations of all sizes, enabling employees to make faster, informed decisions and fostering a culture of data-driven autonomy.
 ## 2.3 Values
+* **Accessibility:** Make data understandable and usable for all employees, regardless of technical background.
+
+* **Security:** Ensure that data integrity is protected by restricting uploads to administrators and enforcing read-only access for users.
+
+* **Usability:** Provide a simple, intuitive interface guided by example questions and clear feedback.
+
+* **Innovation:** Continuously improve natural language processing, query accuracy, and system functionality.
+
+* **Reliability:** Deliver accurate, real-time responses that users can trust for decision-making.
+
 # Section 3. Market Analysis
 ## 3.1 Market Research
 ## 3.2 Market Segmentation
