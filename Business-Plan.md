@@ -196,18 +196,12 @@ IT administrators or technical staff who benefit indirectly by reducing routine 
 
 ## 3.4 Competitor Analysis
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Competitor | Strengths | Weaknesses | Comparison / Differentiation
--- | -- | -- | --
-Tableau | - Powerful data visualization and dashboards- Handles large datasets- Integrates with multiple databases | - Steep learning curve for non-technical users- High licensing costs- Limited natural language querying; mostly requires technical knowledge | Our platform offers intuitive natural language queries, supports both SQL and Excel, and provides example questions to guide non-technical users. It’s more accessible and faster for everyday queries.
-ChatGPT with Database Plugins | - Natural language interface- Flexible queries across databases- Can provide explanations for results | - Requires technical setup for database plugins- Limited security controls for organizational data- Not tailored for Excel integration or enterprise workflows | Our solution is secure by design, allows administrators to control uploads, supports Excel natively, and is packaged for enterprise use without complex setup.
-Microsoft Power BI Q&A | - Natural language querying within Power BI dashboards- Integrates with Microsoft ecosystem- Supports basic AI-assisted insights | - Limited to Power BI environment- Users need knowledge of Power BI reports- Less flexible with Excel-only datasets outside Power BI | Our platform works independently of BI tools, can query both SQL and Excel directly, and provides a guided chat experience with example questions for non-technical users.
+| Competitor | Strengths | Weaknesses | Comparison / Differentiation |
+|------------|-----------|------------|-----------------------------|
+| **Tableau** | - Powerful data visualization and dashboards<br>- Handles large datasets<br>- Integrates with multiple databases | - Steep learning curve for non-technical users<br>- High licensing costs<br>- Limited natural language querying; mostly requires technical knowledge | Our platform offers **intuitive natural language queries**, supports both SQL and Excel, and provides example questions to guide non-technical users. It’s more accessible and faster for everyday queries. |
+| **ChatGPT with Database Plugins** | - Natural language interface<br>- Flexible queries across databases<br>- Can provide explanations for results | - Requires technical setup for database plugins<br>- Limited security controls for organizational data<br>- Not tailored for Excel integration or enterprise workflows | Our solution is **secure by design**, allows administrators to control uploads, supports Excel natively, and is packaged for enterprise use without complex setup. |
+| **Microsoft Power BI Q&A** | - Natural language querying within Power BI dashboards<br>- Integrates with Microsoft ecosystem<br>- Supports basic AI-assisted insights | - Limited to Power BI environment<br>- Users need knowledge of Power BI reports<br>- Less flexible with Excel-only datasets outside Power BI | Our platform works **independently of BI tools**, can query both SQL and Excel directly, and provides a **guided chat experience** with example questions for non-technical users. |
 
-</body></html><!--EndFragment-->
-</body>
-</html>
 
 # Section 4. Product or service
 ## 4.1 Product/Service Description
