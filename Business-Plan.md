@@ -1,10 +1,116 @@
 # Section 1. Executive Summary
 ## 1.1 Business Description
+
+Many organizations face a common challenge: non-technical employees often need to access and analyze information stored in company databases or spreadsheets but lack the knowledge of SQL or the ability to manipulate data directly. This creates dependency on technical staff and slows down workflows and decision-making.
+
+Our proposed solution is an AI-powered conversational platform that allows employees to query data in natural language and receive accurate, real-time responses. The system automatically translates natural language into SQL queries for databases and into corresponding operations for Excel spreadsheets uploaded by an administrator.
+
+The value proposition lies in democratizing data access, improving efficiency, and reducing the operational load on technical teams. By making data interaction intuitive and accessible, the solution empowers employees at all levels to make data-driven decisions independently.
+
 ## 1.2 Founders / Management Team
 ## 1.3 Products / Services
+
+Our main product is an AI-driven conversational platform for data access and analysis, designed to eliminate technical barriers when interacting with organizational data.
+
+Key differentiators include:
+
+* **Natural Language to SQL & Excel translation:** users can ask questions in plain English, and the system converts them into SQL queries for databases or structured operations for Excel spreadsheets.
+
+* **User-friendly conversational interface:** no coding or technical expertise required.
+
+* **Example questions to guide users:** at the start of each chat session, the system suggests sample queries, helping users understand what kinds of questions they can ask.
+
+* **Secure by design:** only administrators can upload or connect databases/spreadsheets, and standard users are restricted to read-only queries. This ensures that data remains intact and protected against unauthorized changes.
+
+* **Clear, real-time responses:** results are delivered in a concise and understandable format, optimized for decision-making.
+
+* **Scalable and adaptable:** designed to integrate with multiple data sources and evolve with organizational needs.
+
 ## 1.4 Target Market
+
+Our platform is designed for organizations of all sizes that handle structured data but struggle to make it easily accessible to non-technical employees.
+
+**The primary target groups are:**
+
+* Small businesses that rely heavily on spreadsheets (Excel) for daily operations and reporting, but lack the resources for dedicated technical teams.
+
+* Medium and large enterprises, particularly in non-technical departments such as finance, marketing, human resources, and operations, that need quick access to information without SQL or advanced Excel knowledge.
+
+* Data-driven organizations of any size that want to foster autonomy and efficiency by enabling employees to securely explore and use data.
+
+**Comparative strengths and limitations in the market include:**
+
+* Accessibility across business sizes: suitable for both small businesses (Excel-based) and large enterprises (SQL-based).
+
+* Lower learning curve: natural language queries and built-in example questions guide users intuitively.
+
+* Flexibility: integrates SQL databases and Excel spreadsheets in one platform, while many competitors specialize in only one.
+
+* Enhanced security: unlike some BI tools where permissions can be complex, this system has a clear separation — administrators manage uploads, and users are limited to read-only queries.
+
+* Visualization limitations: BI platforms like Power BI or Tableau offer advanced dashboards and visual reports, while our solution initially focuses on text-based answers.
+
+* Brand recognition and ecosystem: established BI tools have strong reputations and integrations with other enterprise systems, while our product is emerging and will need time to build trust and partnerships.
+
+* Customization depth: some enterprise-grade platforms allow highly tailored analytics pipelines, whereas our system prioritizes simplicity and may not cover very advanced analytical use cases in the early stages.
+
 ## 1.5 Competition
+
+The data access and analytics market already offers several alternatives, mainly in the form of Business Intelligence (BI) tools and query assistants. However, each of these comes with trade-offs compared to our solution.
+
+Main competitor categories:
+
+Business Intelligence Tools (Power BI, Tableau, Qlik)
+
+Strengths: powerful data visualization, integration with multiple enterprise systems, strong market presence.
+
+Weaknesses vs. our platform: steep learning curve for non-technical users, high implementation and licensing costs, require specialized staff for setup and maintenance.
+
+SQL Query Assistants and Low-Code Tools
+
+Strengths: help technical staff generate queries faster, integrate directly with SQL environments.
+
+Weaknesses vs. our platform: still require a technical baseline; not accessible to employees with no SQL knowledge; limited or no support for Excel data.
+
+Spreadsheet Tools with Built-in Query Features (Excel Power Query, Google Sheets)
+
+Strengths: widely available, familiar to many users, simple for small datasets.
+
+Weaknesses vs. our platform: limited scalability, no natural language interface, less secure data governance, and often require manual configurations.
+
+**Our Differentiation**
+Compared to these alternatives, our platform offers a unique value proposition:
+
+* Natural language interface that lowers the entry barrier for all employees.
+
+* Dual compatibility with both SQL databases and Excel spreadsheets, bridging the gap between enterprise-scale systems and small-business workflows.
+
+* Security by design, with administrators controlling data uploads and users restricted to read-only queries.
+
+* Guided onboarding through suggested example questions, which helps users explore data confidently without prior training.
+
+In summary, while BI tools and query assistants dominate the market, they either exclude non-technical users or lack flexibility with Excel. Our solution positions itself in a strategic niche: simple, secure, and accessible to organizations of any size.
+
 ## 1.6 Short-Term and Long-Term Objectives
+
+**Short-Term Goals**
+* Develop a functional prototype that translates natural language into SQL queries and Excel operations.
+
+* Implement the conversational interface with suggested example questions at the start of the chat.
+
+* Ensure basic security by limiting data uploads to administrators and restricting users to read-only queries.
+
+* Test the system with small datasets and gather feedback from non-technical users to validate usability.
+
+* Deliver full documentation (system architecture, design decisions, and test results) as part of the academic project.
+
+**Long-Term Goals**
+* Optimize performance to reduce response time for database and Excel queries.
+
+* Improve error handling so the system provides clear feedback when a query cannot be processed.
+
+* Simplify onboarding by improving example questions and user guidance at the start of the chat.
+
 # Section 2. Business Description
 ## 2.1 History and Background
 ## 2.2 Mission and Vision
