@@ -146,6 +146,10 @@ To become a widely used tool for democratized data access in organizations of al
 
 # Section 3. Market Analysis
 ## 3.1 Market Research
+The growing reliance on data across all organizational levels has created a significant gap between data availability and usability, especially for non-technical employees. Research shows that **75% of data and analytics decision-makers are relying more on data**, yet **57% of surveyed employees report having no or only basic Excel skills**, and **38% of heavy Excel users have never received formal training**. 
+<img width="736" height="457" alt="image" src="https://github.com/user-attachments/assets/6137a1de-cf51-4f69-aa33-c71033fcbd1b" />
+As a result, there is a high dependence on technical teams to generate even simple reports, creating bottlenecks that hinder timely decision-making. This issue is compounded by the fact that 41% of data and IT teams are currently understaffed, while 70% of data analysts feel overwhelmed by data volume and complexity. Additionally, 89% of organizations acknowledge missing business opportunities due to limited data access, and 79% believe that failing to leverage big data could threaten their survival. The barriers to adopting BI and analytics tools—such as lack of proper training (50%), lack of trustworthy data (41%), budget constraints (36%), and poor ease of use (33%)—highlight the need for a more intuitive, user-friendly solution. These insights underscore a critical market demand for AI-powered tools that simplify data access and empower non-technical users to interact with data effortlessly. Our proposed solution—a conversational AI platform that translates natural language into SQL and Excel operations—directly addresses these pain points by democratizing data access, enhancing efficiency, and reducing the burden on overextended technical teams.
+
 ## 3.2 Market Segmentation
 ## 3.3 Target Customers
 ## 3.4 Competitor Analysis
