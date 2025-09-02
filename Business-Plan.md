@@ -245,14 +245,14 @@ Customer benefits:
 ## 5.1 Schedule
 | Week | Focus / Milestones |
 |------|------------------|
-| Week 1 | . |
-| Week 2 | . |
-| Week 3 | . |
-| Week 4 | . |
+| Week 1 |  |
+| Week 2 |  |
+| Week 3 | First meeting with client and Stablished product Definition |
+| Week 4 | Presented the project |
 | Week 5 | . |
 | Week 6 | . |
-| Week 7 | . |
-| Week 8 | . |
+| Week 7 | Started **Epic 4**:   |
+| Week 8 | Designed Business Plan |
 | Week 9 | Continue **Epic 4**: US18 (Delete/Add Chat), US13 (Random Starting Prompts), basic UI fixes for chat. |
 | Week 10 | Finish **Epic 4**: US19 (Voice Integration), US9 (Results Display). Initial testing of chat. |
 | Week 11 | Start **Epic 5**: US11 (Query History). Begin **Epic 6**: US14 (Error Handling & Feedback). |
