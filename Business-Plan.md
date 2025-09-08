@@ -252,6 +252,36 @@ Customer benefits:
 
 ## 4.3 Product Lifecycle
 
+#### 1. Introduction Phase (Current – Academic Project)  
+**Objective:** Demonstrate feasibility and validate concept within the academic framework.  
+
+**Strategies:**  
+- Build a **functional prototype** that translates natural language into SQL/Excel operations.  
+- Test with small datasets provided by product owner, professors or classmates.  
+- Document system architecture, design, and test results thoroughly.  
+- Focus on **usability testing** with non-technical users to prove accessibility.  
+
+---
+
+#### 2. Growth Phase (Extended University / Post-Project)  
+**Objective:** Expand functionality and collect real-world feedback.  
+
+**Strategies:**  
+- Add improvements: better error handling, more example questions, and small visualization features.  
+- Pilot with small organizations.  
+- Collect feedback from users outside the team to refine features.
+
+---
+
+#### 3. Maturity Phase (Potential Future if Continued Beyond University)  
+**Objective:** Transition from academic prototype to pre-commercial tool.  
+
+**Strategies:**  
+- Strengthen security and scalability for larger datasets.  
+- Explore integrations with collaboration tools if relevant.  
+
+
+
 # Section 5. Implementation
 ## 5.1 Schedule
 | Week | Focus / Milestones |
