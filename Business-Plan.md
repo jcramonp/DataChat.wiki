@@ -8,6 +8,17 @@ Our proposed solution is an AI-powered conversational platform that allows emplo
 The value proposition lies in democratizing data access, improving efficiency, and reducing the operational load on technical teams. By making data interaction intuitive and accessible, the solution empowers employees at all levels to make data-driven decisions independently.
 
 ## 1.2 Founders / Management Team
+
+The founding team combines diverse and complementary experience in software development, security, and system design.
+
+**Estaban Romero** – Specialist in frontend development, focused on building intuitive and functional user interfaces. He also contributes with skills in UI/UX design, enhancing usability and user-centered solutions.
+
+**Nicolas Saldarriaga** - Fullstack developer, experienced in integrating frontend and backend technologies for complete solutions. He also brings knowledge in software testing, ensuring functionality and reliability.
+
+**Juan Camilo Ramón** - Skilled in databases, software architecture, integration with AI APIs, and backend development, providing technical robustness and scalability.
+
+**Valentina Castro** - Specialist in web security and fullstack development, strengthening application protection and versatility. She also contributes with project documentation skills, ensuring clarity and traceability throughout the development process.
+
 ## 1.3 Products / Services
 
 Our main product is an AI-driven conversational platform for data access and analysis, designed to eliminate technical barriers when interacting with organizational data.
