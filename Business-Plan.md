@@ -124,22 +124,16 @@ In summary, while BI tools and query assistants dominate the market, they either
 
 # Section 2. Business Description
 ## 2.1 History and Background
-origins of the problem:
-* When did you first notice that non-technical employees were struggling to access data?
-* How has this challenge affected workflow efficiency or decision-making in the past?
-current practices:
-* How do non-technical employees currently obtain the information they need?
-previous attempts to solve the problem:
-* Have you tried any solutions before (manual dashboards, BI tools, query assistants)?
-* Are there lessons learned from these past efforts that we should consider in our solution?
-data management: 
-Have there been significant changes in how your company manages data over the years?
-impact:
-* Why is it important for non-technical staff to have direct access to data?
 
-* How would an AI conversational solution change daily operations or decision-making?
+This project originated from discussions with our product owner, an employee at SoftServe, who highlighted a persistent challenge faced by organizations: despite the increasing adoption of large language models (LLMs) as productivity tools, non-technical employees still struggle to access and analyze organizational data effectively.
 
-* Are there any metrics or KPIs that illustrate the cost of the current problem (time wasted, delayed decisions, errors)?
+From this conversation, it became evident that time is the most critical metric impacted by this challenge. Non-technical staff frequently depend on technical teams to generate reports or execute queries, creating bottlenecks that slow down workflows and decision-making.
+
+Although tools such as Power BI and other Business Intelligence platforms attempt to address these needs, they often require specialized skills to configure, manage, and interpret. As a result, their full potential is not always accessible to employees without technical expertise.
+
+This context revealed a clear opportunity: to design a solution that combines the power of conversational AI with a user-friendly interface, reducing technical barriers and enabling employees to interact with data more independently and efficiently.
+
+
 ## 2.2.1 Mission
 To empower non-technical users to access and analyze data effortlessly by providing a secure, intuitive AI-driven conversational platform that translates natural language into SQL queries and Excel operations.
 ## 2.2.2 Vision
