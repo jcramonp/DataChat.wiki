@@ -15,3 +15,5 @@
 ### Meeting 6 (September 9):
 
 ### Agreement:
+[Acuerdo 4inp2 softserve-firmado-leon 2.pdf](https://github.com/user-attachments/files/22218085/Acuerdo.4inp2.softserve-firmado-leon.2.pdf)
+
