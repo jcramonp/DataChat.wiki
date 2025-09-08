@@ -8,7 +8,7 @@
 <img width="1366" height="768" alt="image (1)" src="https://github.com/user-attachments/assets/7e374616-6d29-48d7-ad6f-c711f43f87ba" />
 
 ### Meeting 4 (August 19):
-<img width="1366" height="768" alt="image (1)" src="https://github.com/user-attachments/assets/e463d9dc-a7e4-441d-bafb-2df962ba28b2" />
+<img width="1366" height="768" alt="image (2)" src="https://github.com/user-attachments/assets/abf8c0ec-3ea9-4f38-8792-04e6ab39387d" />
 
 ### Meeting 5 (September 2):
 
