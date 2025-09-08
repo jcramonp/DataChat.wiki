@@ -315,3 +315,37 @@ Customer benefits:
 | Data Exploration & Export | US5, US10 | Epic 3 | Explore connected data sheets and export results. |
 
 ## 5.3 Required Resources
+
+### 1. Development Infrastructure
+- **Frontend**: React + Vite environment (requires Node.js and a package manager such as npm or yarn).  
+  *Justification*: Provides a fast and responsive interface for users to interact with the data assistant.  
+- **Backend**: FastAPI in Python with dependencies (SQLAlchemy, Pandas, LangChain, JWT, etc.).  
+  *Justification*: Handles the translation of natural language queries into SQL/Pandas and executes them against data sources.
+
+### 2. Data
+- **MySQL/PostgreSQL/SQLite Database** (test or production).  
+  *Justification*: Needed to execute SQL queries and validate the "Ask Your Data" feature on relational sources.  
+- **Excel/CSV Files** (e.g., `employees.xlsx` / `employees.csv`).  
+  *Justification*: Enables testing of file-based connections and replicates real user scenarios.
+
+### 3. AI Services
+- **OpenAI API**.  
+  *Justification*: Essential for converting natural language questions into SQL or Pandas expressions automatically.
+
+### 4. Security and Authentication
+- **JWT (JSON Web Tokens)** for user authentication.  
+  *Justification*: Protects the backend and prevents unauthorized access.  
+- **CORS configuration in FastAPI**.  
+  *Justification*: Ensures that frontend and backend can communicate across environments.
+
+### 5. User Interface and Experience
+- **Custom UI components (Logo, NavBar, Cards, DataTable)**.  
+  *Justification*: Improves clarity, aesthetics, and usability (e.g., tables with clear headers, gradient-styled connection cards).  
+- **Custom CSS styles and design libraries**.  
+  *Justification*: Provides an intuitive and attractive look without adding complexity to the logic.
+
+### 6. Deployment Environment
+- **Server or containerization (Docker)**.  
+  *Justification*: Simplifies packaging backend and frontend for testing or production.  
+- **Basic hosting**.  
+  *Justification*: Required to make the system accessible to end users.
