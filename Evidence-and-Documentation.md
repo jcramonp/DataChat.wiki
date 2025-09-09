@@ -13,8 +13,9 @@
 ### Meeting 5 (September 2):
 <img width="921" height="440" alt="imageu" src="https://github.com/user-attachments/assets/d2462913-2259-478d-aa08-9b52cd87a04b" />
 
-
 ### Meeting 6 (September 9):
+<img width="921" height="434" alt="image (3)" src="https://github.com/user-attachments/assets/7c6e6b13-5d0e-46d3-a9d2-74aab1145ae3" />
+
 
 ### Agreement:
 [Acuerdo 4inp2 softserve-firmado-leon 2.pdf](https://github.com/user-attachments/files/22218085/Acuerdo.4inp2.softserve-firmado-leon.2.pdf)
