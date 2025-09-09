@@ -1,3 +1,291 @@
 # Test Cases
+## US06 — Natural language interpretation
+
+**Description:** The user can write in natural language to search for specific information.  
+
+### Acceptance Criteria (Established)
+1. **Semantic understanding**  
+   *Given* a dataset schema, *when* the user asks a valid question in natural language, *then* the system identifies the intent and maps it to the dataset fields.  
+
+2. **Disambiguation**  
+   *Given* an ambiguous question, *when* multiple fields could match, *then* the system prompts the user to clarify before executing.  
+
+3. **Tolerance to variations**  
+   *Given* synonyms or minor spelling errors, *when* the query is processed, *then* the system interprets the intent correctly with high accuracy.  
+
+---
+
+### Test Cases
+
+#### CP-06-01 — Semantic understanding
+- **Objective:** Map NL question to dataset fields.  
+- **Preconditions:** Dataset schema loaded (`employees`).  
+- **Test data:** `Show employees hired in 2025`  
+- **Expected:** Intent detected, fields mapped (`employees.name`, `employees.joined_at`), filter `YEAR(joined_at)=2025`.  
+
+---
+
+#### CP-06-02 — Disambiguation prompt
+- **Objective:** Ask for clarification when multiple fields match.  
+- **Preconditions:** Schema with ambiguous fields (`region_code`, `region_name`).  
+- **Test data:** `Sales by region`  
+- **Expected:** System prompts with clarification options, no query executed until user selects.  
+
+---
+
+#### CP-06-03 — Synonyms/typos
+- **Objective:** Interpret intent despite variations.  
+- **Test data:** `List staff hired in 2025`, `emplados 2025`  
+- **Expected:** Normalization → `employees`; same mapping as CP-06-01.  
+
+---
+
+#### CP-06-04 — Invalid query
+- **Objective:** Handle non-mappable queries gracefully.  
+- **Test data:** `List the bosses of bosses in a transfinite graph`  
+- **Expected:** No crash, friendly error, WARN log.  
+
+## US07 — Natural Language to SQL/Excel Transformation
+
+**Description:** The system shows the translation from natural language to SQL query or Excel command.  
+
+---
+
+### Acceptance Criteria (Established)
+1. **Query/command shown**  
+   *Given* a valid natural language request, *when* the system processes it, *then* the user only sees the generated SQL query or Excel command.  
+
+2. **No raw intermediate output**  
+   *Given* the translation process, *when* the result is returned, *then* the user does not see raw logs, prompts, or intermediate model steps.  
+
+---
+
+### Test Cases
+
+#### CP-07-01 — Show SQL query after NL request
+- **Objective:** Verify SQL query is displayed correctly.  
+- **Preconditions:** Dataset schema loaded with table `employees`.  
+- **Test data:** `List all employee names who joined in 2025`  
+- **Expected (AC: Query/command shown):** User sees a valid SQL query like:  
+  ```sql
+  SELECT name FROM employees WHERE strftime('%Y', joined_at) = '2025';
+
+---
+
+#### CP-07-02 — Show Excel command after NL request
+
+- **Objective:** Verify Excel command is displayed correctly.  
+- **Preconditions:** Excel export enabled.  
+- **Test data:** `Sum the sales column by region`  
+- **Expected (AC: Query/command shown):** User sees an Excel formula/command such as:  
+  ```excel
+  =SUMIFS(Sales, Region, <region_name>)
+
+---
+
+#### CP-07-03 — No raw intermediate results shown
+
+- **Objective:** Ensure user only sees the final query/command.  
+- **Preconditions:** System running normally.  
+- **Test data:** `Show employees by department`  
+- **Expected (AC: No raw intermediate output):** On UI, only the SQL/Excel command is visible. No debug logs, tokens, or backend steps are shown.
+
+---
+
+## US08 — Tabular Results Display
+
+**Description:** Show the search or query results in table format.  
+
+---
+
+### Acceptance Criteria (Established)
+1. **Clear and organized display**  
+   *Given* a valid query result, *when* data is shown, *then* the system presents it in a table with proper headers, rows, and columns.  
+
+2. **Pagination available**  
+   *Given* a query with many rows, *when* results are shown, *then* the system provides pagination controls to navigate through the data.  
+
+---
+
+### Test Cases
+
+#### CP-08-01 — Display results in table format
+- **Objective:** Verify results are shown as a table.  
+- **Preconditions:** Dataset schema loaded with table `employees`.  
+- **Test data:** `List all employees with their department`  
+- **Expected (AC: Clear and organized display):** A table is shown with headers (`name`, `department`) and rows with the corresponding values.  
+
+---
+
+#### CP-08-02 — Pagination with many results
+- **Objective:** Verify pagination is enabled when results exceed page limit.  
+- **Preconditions:** More than 50 records in dataset.  
+- **Test data:** `List all employees`  
+- **Expected (AC: Pagination available):** Results are shown in pages (e.g., 50 per page) with navigation controls (Next, Previous, Page numbers).  
+
+---
+
+#### CP-08-03 — Table readability
+- **Objective:** Ensure table is formatted for readability.  
+- **Preconditions:** Dataset with mixed data types.  
+- **Test data:** `Show all products with price and stock`  
+- **Expected (AC: Clear and organized display):** Columns are properly aligned, numeric values are right-aligned, and table does not overflow the screen.  
+
+---
+
+## US09 — Results Display
+
+**Description:** The system will translate from SQL/Excel results to natural language based on the user question.  
+
+---
+
+### Acceptance Criteria (Established)
+1. **Readable answer**  
+   *Given* the result of a SQL/Excel query, *when* the system presents the answer, *then* it is written in natural language that is easy to understand.  
+
+2. **Consistency with user question**  
+   *Given* a user’s natural language question, *when* results are returned, *then* the natural language answer directly corresponds to the original question’s intent.  
+
+---
+
+### Test Cases
+
+#### CP-09-01 — Translate SQL result into natural language
+- **Objective:** Verify results are shown in plain language.  
+- **Preconditions:** Dataset `employees` with data available.  
+- **Test data:** `How many employees joined in 2025?`  
+- **Expected (AC: Readable answer):** System responds with: *“10 employees joined in 2025.”*  
+
+---
+
+#### CP-09-02 — Ensure consistency with the question
+- **Objective:** Verify answer matches user’s query intent.  
+- **Preconditions:** Dataset `sales` with data.  
+- **Test data:** `What is the total sales amount in 2024?`  
+- **Expected (AC: Consistency with user question):** System responds with: *“The total sales amount in 2024 is $250,000.”*  
+
+---
+
+#### CP-09-03 — Handle empty results
+- **Objective:** Ensure natural language output is clear when there are no matching rows.  
+- **Preconditions:** Query expected to return zero records.  
+- **Test data:** `Show employees hired in 1990`  
+- **Expected (AC: Readable answer):** System responds with: *“No employees were hired in 1990.”*  
+
+---
+
+## US13 — Random Starting Prompts
+
+**Description:** When the system is used, there are some prompts at the top of the chat that can guide the user with options related to database information.  
+
+---
+
+### Acceptance Criteria (Established)
+1. **Randomization**  
+   *Given* a user enters the system, *when* the chat loads, *then* the prompts shown are randomized each time.  
+
+2. **Guidance**  
+   *Given* prompts are visible, *when* the user reads them, *then* they help guide the user on what can be asked to the chatbot.  
+
+3. **Execution on click**  
+   *Given* a user clicks on a prompt, *when* the action is triggered, *then* the prompt is executed in the main chat as if the user had typed it.  
+
+---
+
+### Test Cases
+
+#### CP-13-01 — Prompts are randomized on load
+- **Objective:** Verify that prompts change each time the system is accessed.  
+- **Preconditions:** System restarted or user re-enters.  
+- **Test data:** Open the chat 3 times.  
+- **Expected (AC: Randomization):** Different prompts appear on each load (e.g., set A, set B, set C).  
+
+---
+
+#### CP-13-02 — Prompts guide the user
+- **Objective:** Verify prompts provide relevant guidance.  
+- **Preconditions:** Prompts visible at the top of chat.  
+- **Test data:** Review prompt text such as *“Show me all employees hired this year”*.  
+- **Expected (AC: Guidance):** Prompts are clear, relevant, and aligned with possible queries the system can handle.  
+
+---
+
+#### CP-13-03 — Prompt execution on click
+- **Objective:** Verify that clicking a prompt executes it in chat.  
+- **Preconditions:** Prompts displayed.  
+- **Test data:** Click a prompt *“List total sales by region”*.  
+- **Expected (AC: Execution on click):** The system sends the prompt text to the main chat input, executes the query, and displays results as if the user typed it.  
+
+---
+
+## US18 — Delete/Add Chat
+
+**Description:** The system will have a delete button in the top that deletes the current chat.  
+
+---
+
+### Acceptance Criteria (Established)
+1. **Delete current chat**  
+   *Given* a user is in a chat session, *when* they click the delete button, *then* the current chat history is removed.  
+
+2. **Start new chat**  
+   *Given* the current chat is deleted, *when* the system refreshes, *then* a new empty chat session is started automatically.  
+
+3. **Accessible anytime**  
+   *Given* a user is in any state of the chat, *when* they click delete, *then* the action is always available without restrictions.  
+
+---
+
+### Test Cases
+
+#### CP-18-01 — Delete chat history
+- **Objective:** Verify delete button clears current chat.  
+- **Preconditions:** Active chat with at least 3 messages.  
+- **Test data:** Click the delete button.  
+- **Expected (AC: Delete current chat):** All messages disappear, leaving an empty chat window.  
+
+---
+
+#### CP-18-02 — Start new chat after deletion
+- **Objective:** Verify a new chat is created after deletion.  
+- **Preconditions:** Chat deleted.  
+- **Test data:** After deleting, type a new query.  
+- **Expected (AC: Start new chat):** New conversation starts from scratch, without references to previous messages.  
+
+---
+
+#### CP-18-03 — Delete available anytime
+- **Objective:** Verify delete button works in different states.  
+- **Preconditions:** User may be mid-conversation or idle.  
+- **Test data:** Press delete during a conversation.  
+- **Expected (AC: Accessible anytime):** Current chat is removed and a new session starts immediately.  
+
+---
+
 # Testing and troubleshooting
+
+---
+
 # HU-CP Connection Errors
+
+| HU   | Acceptance Criteria              | CP        | Result | Bug ID |
+|------|----------------------------------|-----------|--------|--------|
+| US06 | Semantic understanding           | CP-06-01  | ⬜      | —      |
+| US06 | Disambiguation                   | CP-06-02  | ⬜      | —      |
+| US06 | Tolerance to variations          | CP-06-03  | ⬜      | —      |
+| US06 | Error handling (invalid)         | CP-06-04  | ⬜      | —      |
+| US07 | Query/command shown (SQL)        | CP-07-01  | ⬜      | —      |
+| US07 | Query/command shown (Excel)      | CP-07-02  | ⬜      | —      |
+| US07 | No raw intermediate output       | CP-07-03  | ⬜      | —      |
+| US08 | Clear and organized display      | CP-08-01  | ⬜      | —      |
+| US08 | Pagination available             | CP-08-02  | ⬜      | —      |
+| US08 | Table readability                | CP-08-03  | ⬜      | —      |
+| US09 | Readable answer                  | CP-09-01  | ⬜      | —      |
+| US09 | Consistency with user question   | CP-09-02  | ⬜      | —      |
+| US09 | Handle empty results             | CP-09-03  | ⬜      | —      |
+| US13 | Prompts randomized on load       | CP-13-01  | ⬜      | —      |
+| US13 | Prompts guide the user           | CP-13-02  | ⬜      | —      |
+| US13 | Prompt execution on click        | CP-13-03  | ⬜      | —      |
+| US18 | Delete current chat              | CP-18-01  | ⬜      | —      |
+| US18 | Start new chat after deletion    | CP-18-02  | ⬜      | —      |
+| US18 | Delete available anytime         | CP-18-03  | ⬜      | —      |
