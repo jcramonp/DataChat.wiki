@@ -11,6 +11,8 @@
 <img width="1366" height="768" alt="image (2)" src="https://github.com/user-attachments/assets/abf8c0ec-3ea9-4f38-8792-04e6ab39387d" />
 
 ### Meeting 5 (September 2):
+<img width="921" height="440" alt="imageu" src="https://github.com/user-attachments/assets/d2462913-2259-478d-aa08-9b52cd87a04b" />
+
 
 ### Meeting 6 (September 9):
 
