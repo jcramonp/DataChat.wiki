@@ -280,12 +280,12 @@ Customer benefits:
 ## 5.1 Schedule
 | Week | Focus / Milestones |
 |------|------------------|
-| Week 1 |  |
-| Week 2 |  |
+| Week 1 | Built the DataChat project team |
+| Week 2 | Stablished the project objectives/goals  |
 | Week 3 | First meeting with client and Stablished product Definition |
 | Week 4 | Presented the project |
-| Week 5 | . |
-| Week 6 | . |
+| Week 5 | Building arquitechture definiton |
+| Week 6 | First week of develop |
 | Week 7 | Started **Epic 4**:   |
 | Week 8 | Designed Business Plan |
 | Week 9 | Continue **Epic 4**: US18 (Delete/Add Chat), US13 (Random Starting Prompts), basic UI fixes for chat. |
