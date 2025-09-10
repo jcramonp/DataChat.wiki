@@ -516,22 +516,22 @@ NL answer shown: The average salary in the IT department is 7,456.50.
 
 | HU   | Acceptance Criteria              | CP        | Result | Bug ID |
 |------|----------------------------------|-----------|--------|--------|
-| US06 | Semantic understanding           | CP-06-01  | ⬜      | —      |
-| US06 | Disambiguation                   | CP-06-02  | ⬜      | —      |
-| US06 | Tolerance to variations          | CP-06-03  | ⬜      | —      |
-| US06 | Error handling (invalid)         | CP-06-04  | ⬜      | —      |
+| US06 | Semantic understanding           | CP-06-01  | PASS      | —      |
+| US06 | Disambiguation                   | CP-06-02  | PASS      | —      |
+| US06 | Tolerance to variations          | CP-06-03  | PASS      | —      |
+| US06 | Error handling (invalid)         | CP-06-04  | PASS      | —      |
 | US07 | Query/command shown (SQL)        | CP-07-01  | FAIL    | #26    |
-| US07 | Query/command shown (Excel)      | CP-07-02  | ⬜      | —      |
-| US07 | No raw intermediate output       | CP-07-03  | ⬜      | —      |
-| US08 | Clear and organized display      | CP-08-01  | ⬜      | —      |
-| US08 | Pagination available             | CP-08-02  | ⬜      | —      |
-| US08 | Table readability                | CP-08-03  | ⬜      | —      |
-| US09 | Readable answer                  | CP-09-01  | ⬜      | —      |
-| US09 | Consistency with user question   | CP-09-02  | ⬜      | —      |
-| US09 | Handle empty results             | CP-09-03  | ⬜      | —      |
-| US13 | Prompts randomized on load       | CP-13-01  | ⬜      | —      |
-| US13 | Prompts guide the user           | CP-13-02  | ⬜      | —      |
-| US13 | Prompt execution on click        | CP-13-03  | ⬜      | —      |
-| US18 | Delete current chat              | CP-18-01  | ⬜      | —      |
-| US18 | Start new chat after deletion    | CP-18-02  | ⬜      | —      |
-| US18 | Delete available anytime         | CP-18-03  | ⬜      | —      |
+| US07 | Query/command shown (Excel)      | CP-07-02  | PASS      | —      |
+| US07 | No raw intermediate output       | CP-07-03  | PASS      | —      |
+| US08 | Clear and organized display      | CP-08-01  | PASS      | —      |
+| US08 | Pagination available             | CP-08-02  | PASS      | —      |
+| US08 | Table readability                | CP-08-03  | PASS      | —      |
+| US09 | Readable answer                  | CP-09-01  | PASS      | —      |
+| US09 | Consistency with user question   | CP-09-02  | PASS      | —      |
+| US09 | Handle empty results             | CP-09-03  | PASS      | —      |
+| US13 | Prompts randomized on load       | CP-13-01  | PASS      | —      |
+| US13 | Prompts guide the user           | CP-13-02  | PASS      | —      |
+| US13 | Prompt execution on click        | CP-13-03  | PASS      | —      |
+| US18 | Delete current chat              | CP-18-01  | PASS      | —      |
+| US18 | Start new chat after deletion    | CP-18-02  | PASS      | —      |
+| US18 | Delete available anytime         | CP-18-03  | PASS      | —      |
