@@ -87,19 +87,19 @@ The project follows a GitHub Flow-based branching strategy, adapted to the acade
 
 #### Main branch
 
-`main`
+* `main`
 
-Contains the stable version of the code.
+* Contains the stable version of the code.
 
-Only receives changes through Pull Requests (PRs).
+* Only receives changes through Pull Requests (PRs).
 
-It is protected: direct pushes are not allowed.
+* It is protected: direct pushes are not allowed.
 
 #### Feature development branches
 
-Branches are created from main for each user story or feature.
+* Branches are created from main for each user story or feature.
 
-Naming conventions:
+* Naming conventions:
 
 `feat/HU-XX-description` → development of a new user story.
 
