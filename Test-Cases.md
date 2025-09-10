@@ -282,10 +282,10 @@ NL answer shown: The average salary in the IT department is 7,456.50.
 - **Test data:** `Show employees hired in 2025`  
 - **Expected:** Intent “filter employees by year of hire”; mapping → table `empleados`, fields `nombre`, `fecha_ingreso`; filter `YEAR(fecha_ingreso)=2025` (no join required).
 - **Prueba:**
-<img width="1919" height="1047" alt="image" src="https://github.com/user-attachments/assets/dd797855-b960-46b2-8ed6-37610c0dbc5f" />
+<img width="1919" height="600" alt="image" src="https://github.com/user-attachments/assets/dd797855-b960-46b2-8ed6-37610c0dbc5f" />
 
 - **Resultado:** 
-<img width="1919" height="1049" alt="image" src="https://github.com/user-attachments/assets/3976a810-5ea5-4a85-b8d5-22a06b3b439a" />
+<img width="1919" height="600" alt="image" src="https://github.com/user-attachments/assets/3976a810-5ea5-4a85-b8d5-22a06b3b439a" />
 
 ---
 
@@ -295,8 +295,10 @@ NL answer shown: The average salary in the IT department is 7,456.50.
 - **Test data:** `Show employees by location`  
 - **Expected:** System prompts to choose between **`sedes.nombre`** and **`departamentos.nombre`** before executing any query.
 - **Prueba:**
+<img width="1919" height="600" alt="image" src="https://github.com/user-attachments/assets/e4575860-9e9c-4c58-ae20-5c7d4f78f83d" />
 
 - **Resultado:** 
+<img width="1919" height="600" alt="image" src="https://github.com/user-attachments/assets/468a7d2e-c744-4aba-8d50-1f079ef7c20d" />
 
 ---
 
@@ -307,8 +309,10 @@ NL answer shown: The average salary in the IT department is 7,456.50.
 - **Expected:** Normalize “staff/emplados” → `empleados`, map “IT/Ventas” → `departamentos.nombre`; produce mapping consistent with:
   - `... JOIN departamentos d ON d.id = e.departamento_id WHERE d.nombre='IT'` (or `'Ventas'`).
 - **Prueba:**
+<img width="1919" height="600" alt="image" src="https://github.com/user-attachments/assets/39dd71cd-0998-4309-931b-8bf38d90fb04" />
 
 - **Resultado:** 
+<img width="1919" height="600" alt="image" src="https://github.com/user-attachments/assets/fbcd2740-d51e-4fe9-82e2-4b1b17f9f1a9" />
 
 ---
 
@@ -317,8 +321,10 @@ NL answer shown: The average salary in the IT department is 7,456.50.
 - **Test data:** `Compute graph centrality of employees`  
 - **Expected:** No 5xx/crash; friendly guidance message suggesting valid fields (e.g., `nombre`, `salario`, `fecha_ingreso`, `sedes`, `departamentos`).
 - **Prueba:**
+<img width="1919" height="600" alt="image" src="https://github.com/user-attachments/assets/15861737-41e0-4947-9cfc-1a74733906ef" />
 
 - **Resultado:** 
+<img width="1919" height="600" alt="image" src="https://github.com/user-attachments/assets/6931fb95-d551-4176-b3d1-ddaa157ea0f7" />
 
 ---
 
@@ -334,8 +340,10 @@ NL answer shown: The average salary in the IT department is 7,456.50.
   JOIN sedes s ON s.id = e.sede_id
   WHERE d.nombre = 'Ventas' AND s.nombre = 'Sede 1';
 - **Prueba:**
+<img width="1919" height="600" alt="image" src="https://github.com/user-attachments/assets/2b94555a-2951-42d0-b09e-6c3b9bbd4611" />
 
 - **Resultado:** 
+<img width="1919" height="600" alt="image" src="https://github.com/user-attachments/assets/9cf3c02d-b25a-4419-8859-90b871796042" />
 
 ---
 
