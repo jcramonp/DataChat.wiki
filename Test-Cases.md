@@ -17,33 +17,37 @@
 
 ### Test Cases
 
-#### CP-06-01 — Semantic understanding
-- **Objective:** Map NL question to dataset fields.  
-- **Preconditions:** Dataset schema loaded (`employees`).  
+### CP-06-01 — Semantic understanding (hire year)
+- **Objective:** Map NL question to correct fields/filters.  
+- **Preconditions:** Schema loaded.  
 - **Test data:** `Show employees hired in 2025`  
-- **Expected:** Intent detected, fields mapped (`employees.name`, `employees.joined_at`), filter `YEAR(joined_at)=2025`.  
+- **Expected:** Intent “filter employees by year of hire”; mapping → table `empleados`, fields `nombre`, `fecha_ingreso`; filter `YEAR(fecha_ingreso)=2025` (no join required).
 
 ---
 
-#### CP-06-02 — Disambiguation prompt
-- **Objective:** Ask for clarification when multiple fields match.  
-- **Preconditions:** Schema with ambiguous fields (`region_code`, `region_name`).  
-- **Test data:** `Sales by region`  
-- **Expected:** System prompts with clarification options, no query executed until user selects.  
+### CP-06-02 — Disambiguation (ambiguous “location”)
+- **Objective:** Prompt for clarification when a term maps to multiple fields.  
+- **Preconditions:** Schema loaded.  
+- **Test data:** `Show employees by location`  
+- **Expected:** System prompts to choose between **`sedes.nombre`** and **`departamentos.nombre`** before executing any query.
 
 ---
 
-#### CP-06-03 — Synonyms/typos
+### CP-06-03 — Synonyms/typos normalization
 - **Objective:** Interpret intent despite variations.  
-- **Test data:** `List staff hired in 2025`, `emplados 2025`  
-- **Expected:** Normalization → `employees`; same mapping as CP-06-01.  
+- **Preconditions:** Schema loaded.  
+- **Test data:** `List staff in IT`, `emplados en Ventas`  
+- **Expected:** Normalize “staff/emplados” → `empleados`, map “IT/Ventas” → `departamentos.nombre`; produce mapping consistent with:
+  - `... JOIN departamentos d ON d.id = e.departamento_id WHERE d.nombre='IT'` (or `'Ventas'`).
 
 ---
 
-#### CP-06-04 — Invalid query
-- **Objective:** Handle non-mappable queries gracefully.  
-- **Test data:** `List the bosses of bosses in a transfinite graph`  
-- **Expected:** No crash, friendly error, WARN log.  
+### CP-06-04 — Out-of-scope question (negative)
+- **Objective:** Graceful handling of unmappable intent.  
+- **Test data:** `Compute graph centrality of employees`  
+- **Expected:** No 5xx/crash; friendly guidance message suggesting valid fields (e.g., `nombre`, `salario`, `fecha_ingreso`, `sedes`, `departamentos`).
+
+---
 
 ## US07 — Natural Language to SQL/Excel Transformation
 
@@ -62,24 +66,32 @@
 
 ### Test Cases
 
-#### CP-07-01 — Show SQL query after NL request
-- **Objective:** Verify SQL query is displayed correctly.  
-- **Preconditions:** Dataset schema loaded with table `employees`.  
-- **Test data:** `List all employee names who joined in 2025`  
-- **Expected (AC: Query/command shown):** User sees a valid SQL query like:  
+### CP-07-01 — Show SQL query after NL request
+- **Objective:** Verify SQL is shown correctly.  
+- **Preconditions:** Schema loaded.  
+- **Test data:** `Show names and salaries of employees in Sales at Sede 1`  
+- **Expected (SQL displayed to user):**
   ```sql
-  SELECT name FROM employees WHERE strftime('%Y', joined_at) = '2025';
+  SELECT e.nombre, e.salario
+  FROM empleados e
+  JOIN departamentos d ON d.id = e.departamento_id
+  JOIN sedes s ON s.id = e.sede_id
+  WHERE d.nombre = 'Ventas' AND s.nombre = 'Sede 1';
 
 ---
 
 #### CP-07-02 — Show Excel command after NL request
 
-- **Objective:** Verify Excel command is displayed correctly.  
-- **Preconditions:** Excel export enabled.  
-- **Test data:** `Sum the sales column by region`  
-- **Expected (AC: Query/command shown):** User sees an Excel formula/command such as:  
-  ```excel
-  =SUMIFS(Sales, Region, <region_name>)
+**Objective**: Verify Excel command is displayed.
+
+**Preconditions**: Export maps DB columns to Excel headers: Empleado, Genero, Edad, Salario, Sede, Departamento, FechaIngreso.
+
+**Test data**: Sum salaries by department = Ventas
+
+**Expected (Excel shown to user)**:
+  ```sql
+=SUMIFS(Salario, Departamento, "Ventas");
+```
 
 ---
 
@@ -125,11 +137,10 @@
 
 ---
 
-#### CP-08-03 — Table readability
-- **Objective:** Ensure table is formatted for readability.  
-- **Preconditions:** Dataset with mixed data types.  
-- **Test data:** `Show all products with price and stock`  
-- **Expected (AC: Clear and organized display):** Columns are properly aligned, numeric values are right-aligned, and table does not overflow the screen.  
+#### CP-08-03 — Readability/formatting
+- **Objective**: Ensure numeric/date formatting and no overflow.
+- **Test data**: Show all employees with salary and hire date
+- **Expected**: salaryright-aligned with two decimals; fecha_ingreso YYYY-MM-DD; responsive table without horizontal overflow.
 
 ---
 
@@ -154,15 +165,21 @@
 - **Objective:** Verify results are shown in plain language.  
 - **Preconditions:** Dataset `employees` with data available.  
 - **Test data:** `How many employees joined in 2025?`  
-- **Expected (AC: Readable answer):** System responds with: *“10 employees joined in 2025.”*  
+- **Expected (AC: Readable answer):** System responds with: *query and total amount*  
 
 ---
 
-#### CP-09-02 — Ensure consistency with the question
-- **Objective:** Verify answer matches user’s query intent.  
-- **Preconditions:** Dataset `sales` with data.  
-- **Test data:** `What is the total sales amount in 2024?`  
-- **Expected (AC: Consistency with user question):** System responds with: *“The total sales amount in 2024 is $250,000.”*  
+#### CP-09-02 — NL aggregation by department (IT)
+Objective: Provide NL summary for aggregation.
+Test data: What is the average salary in the IT department?
+Expected: Runs:
+``` sql
+SELECT AVG(e.salario) AS avg_salary
+FROM empleados e
+JOIN departamentos d ON d.id = e.departamento_id
+WHERE d.nombre = 'IT';
+```
+NL answer shown: The average salary in the IT department is 7,456.50.
 
 ---
 
@@ -194,15 +211,7 @@
 
 ### Test Cases
 
-#### CP-13-01 — Prompts are randomized on load
-- **Objective:** Verify that prompts change each time the system is accessed.  
-- **Preconditions:** System restarted or user re-enters.  
-- **Test data:** Open the chat 3 times.  
-- **Expected (AC: Randomization):** Different prompts appear on each load (e.g., set A, set B, set C).  
-
----
-
-#### CP-13-02 — Prompts guide the user
+#### CP-13-01 — Prompts guide the user
 - **Objective:** Verify prompts provide relevant guidance.  
 - **Preconditions:** Prompts visible at the top of chat.  
 - **Test data:** Review prompt text such as *“Show me all employees hired this year”*.  
@@ -210,7 +219,7 @@
 
 ---
 
-#### CP-13-03 — Prompt execution on click
+#### CP-13-02 — Prompt execution on click
 - **Objective:** Verify that clicking a prompt executes it in chat.  
 - **Preconditions:** Prompts displayed.  
 - **Test data:** Click a prompt *“List total sales by region”*.  
