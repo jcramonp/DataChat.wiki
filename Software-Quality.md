@@ -78,9 +78,12 @@
 📖 Reference: [Prettier Documentation](https://prettier.io/)  
 
 # Branching Strategy
-<img width="1917" height="1075" alt="image" src="https://github.com/user-attachments/assets/bf3a0922-309e-4741-a5d1-9d721a7d9bef" />
-### GitHub Flow:
+
+## GitHub Flow:
+
 The project follows a GitHub Flow-based branching strategy, adapted to the academic context and the need to work on user stories (HU) in parallel.
+
+<img width="1917" height="1075" alt="image" src="https://github.com/user-attachments/assets/bf3a0922-309e-4741-a5d1-9d721a7d9bef" />
 
 #### Main branch
 
