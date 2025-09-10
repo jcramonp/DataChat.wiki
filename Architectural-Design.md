@@ -87,111 +87,112 @@ The result delivered to the user after executing the query.
 ### Classes diagram
 <img width="697" height="449" alt="diagramaClasesDataChat drawio (1)" src="https://github.com/user-attachments/assets/0b556a40-a83d-4ce8-866a-9a8d2cd067a1" />
 
-### 1.4 Components Description (actualizado)
+## 1.4 Components Description
+* * * * *
 
-## **Frontend (Web Interface)**
-La interfaz gráfica donde los usuarios interactúan con el chatbot escribiendo preguntas en lenguaje natural.
+### **Frontend (Web Interface)**
+The graphical interface where users interact with the chatbot by typing natural language questions.
 -   **Responsibilities**:
-    -   Mostrar la landing page, conexión y chat.
-    -   Enviar preguntas y parámetros de conexión al backend (`/chat`).
-    -   Renderizar las respuestas en texto y tablas paginadas.
+    -   Display the landing page, connection panel, and chat.
+    -   Send questions and connection parameters to the backend (`/chat`).
+    -   Render answers in text and paginated tables.
 
 -   **Technologies**:
     -   React + TypeScript (Vite).
-    -   HTML/CSS, componentes personalizados (`DataTable`, `NavBar`, etc.).
-    -   `fetch` para consumir el backend (`api.ts`/`api.js`).
+    -   HTML/CSS, custom components (`DataTable`, `NavBar`, etc.).
+    -   `fetch` for backend consumption (`api.ts`/`api.js`).
 
 * * * * *
 
-## **Chatbot Controller (Backend API)**
-Capa intermedia que recibe la pregunta desde el frontend y la envía al motor NLP para generar una consulta.
+**Chatbot Controller (Backend API)**
+Intermediate layer that receives the question from the frontend and sends it to the NLP engine to generate a query.
 -   **Responsibilities**:
-    -   Exponer el endpoint `/chat` protegido con JWT.
-    -   Validar y enrutar la petición al módulo correcto (MySQL o Excel).
-    -   Manejar opciones (idioma, número máximo de filas).
+    -   Expose the `/chat` endpoint secured with JWT.
+    -   Validate and route the request to the correct module (MySQL or Excel).
+    -   Handle options (language, maximum number of rows).
 
 -   **Technologies**:
     -   FastAPI (`app_min.py`).
-    -   JWT con `pyjwt`.
-    -   Pydantic para validación de requests/responses.
+    -   JWT with `pyjwt`.
+    -   Pydantic for request/response validation.
 
 * * * * *
 
 ### **NLP Engine**
-Módulo que interpreta la pregunta en lenguaje natural y la convierte en un plan estructurado (operación, columnas, filtros).
+Module that interprets the natural language question and converts it into a structured plan (operation, columns, filters).
 -   **Responsibilities**:
-    -   Detectar la intención (conteo, promedio, suma, etc.).
-    -   Identificar columnas relevantes y posibles filtros.
-    -   Construir un plan JSON válido (con fallback a reglas manuales).
+    -   Detect intent (count, average, sum, etc.).
+    -   Identify relevant columns and possible filters.
+    -   Build a valid JSON plan (with fallback to rule-based logic).
 
 -   **Technologies**:
     -   LangChain + `ChatOpenAI`.
-    -   Few-shot prompting + reglas deterministas.
+    -   Few-shot prompting + deterministic rules.
 
 * * * * *
 
 ### **Query Translator**
-Convierte el plan estructurado en una consulta ejecutable.
+Converts the structured plan into an executable query.
 -   **Responsibilities**:
-    -   Para **MySQL**: generar SQL válido con `SELECT`, añadir `LIMIT`, bloquear operaciones peligrosas.
-    -   Para **Excel/CSV**: generar expresiones Pandas (o fallback directo del LLM).
+    -   For **MySQL**: generate valid SQL with `SELECT`, add `LIMIT`, block dangerous operations.
+    -   For **Excel/CSV**: generate Pandas expressions (or fallback directly from the LLM).
 
 -   **Technologies**:
-    -   LangChain (prompts SQL y Pandas).
-    -   Sanitización con expresiones regulares.
-    -   Funciones propias (`build_pandas_expr`, `sanitize_sql`).
+    -   LangChain (SQL and Pandas prompts).
+    -   Regex-based sanitization.
+    -   Custom functions (`build_pandas_expr`, `sanitize_sql`).
 
 * * * * *
 
 ### **Data Connector**
-Ejecuta las consultas en la fuente de datos correspondiente.
+Executes queries against the corresponding data source.
 -   **Responsibilities**:
-    -   Conectarse a MySQL con `SQLAlchemy` y ejecutar la query.
-    -   Leer archivos Excel/CSV con Pandas y aplicar expresiones.
-    -   Extraer esquemas y tipos de columnas para dar contexto al LLM.
+    -   Connect to MySQL with `SQLAlchemy` and run queries.
+    -   Read Excel/CSV files with Pandas and apply expressions.
+    -   Extract schemas and column types to provide context to the LLM.
 
 -   **Technologies**:
     -   SQLAlchemy (MySQL).
     -   Pandas (Excel/CSV).
-    -   Inspección de esquemas (`inspect`, `read_excel`, `read_csv`).
+    -   Schema inspection (`inspect`, `read_excel`, `read_csv`).
 
 * * * * *
 
 ### **Response Formatter**
-Transforma los resultados en una respuesta amigable para el usuario.
+Transforms raw results into user-friendly responses.
 -   **Responsibilities**:
-    -   Empaquetar filas y columnas en objetos `ChatResponse`.
-    -   Generar texto breve en español/inglés: "Mostrando X filas".
-    -   Gestionar casos de error (SQL inválido, columna inexistente, etc.).
+    -   Package rows and columns into `ChatResponse` objects.
+    -   Generate short text in Spanish/English: *"Showing X rows"*.
+    -   Handle errors gracefully (invalid SQL, missing columns, etc.).
 
 -   **Technologies**:
     -   FastAPI + Pydantic (`ChatResponse`, `TableData`).
-    -   DataFrames de Pandas → JSON.
+    -   Pandas DataFrames → JSON.
 
 * * * * *
 
-### **Storage Layer (futuro, no en MVP)**
-Actualmente no se guarda historial ni datasets en el servidor.
--   **Responsibilities (futuras)**:
-    -   Persistir queries y logs.
-    -   Almacenar archivos Excel subidos.
-    -   Mantener sesiones de chat.
+### **Storage Layer (future, not in MVP)**
+Currently, no history or datasets are stored on the server.
+-   **Future Responsibilities**:
+    -   Persist queries and logs.
+    -   Store uploaded Excel files.
+    -   Maintain chat session context.
 
 -   **Technologies**:
-    -   PostgreSQL.
-    -   File system / S3 para ficheros.
+    -   Docker Desktop
+    -   File system for Excel files.
 
 * * * * *
 
-## **Component Interaction Flow**
+**Component Interaction Flow**
 
-1.  Usuario ingresa pregunta → **Frontend React**.
-2.  Frontend envía request `POST /chat` con JWT + datasource + options → **FastAPI Controller**.
-3.  Backend llama al **NLP Engine (LangChain/LLM)** para generar un plan.
-4.  **Query Translator** produce SQL o Pandas code.
-5.  **Data Connector** ejecuta sobre MySQL (SQLAlchemy) o Excel (Pandas).
-6.  **Response Formatter** empaqueta la tabla y el código generado.
-7.  Respuesta en JSON → **Frontend**, que muestra texto + tabla en **DataTable**.
+1.  User enters a question → **Frontend React**.
+2.  Frontend sends a `POST /chat` request with JWT + datasource + options → **FastAPI Controller**.
+3.  Backend calls the **NLP Engine (LangChain/LLM)** to generate a plan.
+4.  **Query Translator** produces SQL or Pandas code.
+5.  **Data Connector** executes against MySQL (SQLAlchemy) or Excel (Pandas).
+6.  **Response Formatter** packages the table and the generated code.
+7.  JSON response → **Frontend**, which displays text + table in **DataTable**.
 
 ## 1.5 Components of the system diagram
 
