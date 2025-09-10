@@ -274,11 +274,208 @@ NL answer shown: The average salary in the IT department is 7,456.50.
 # Testing and troubleshooting
 ### Test Cases
 
+---
+
 ### CP-06-01 — Semantic understanding (hire year)
 - **Objective:** Map NL question to correct fields/filters.  
 - **Preconditions:** Schema loaded.  
 - **Test data:** `Show employees hired in 2025`  
 - **Expected:** Intent “filter employees by year of hire”; mapping → table `empleados`, fields `nombre`, `fecha_ingreso`; filter `YEAR(fecha_ingreso)=2025` (no join required).
+- **Prueba:**
+
+- **Resultado:** 
+
+---
+
+### CP-06-02 — Disambiguation (ambiguous “location”)
+- **Objective:** Prompt for clarification when a term maps to multiple fields.  
+- **Preconditions:** Schema loaded.  
+- **Test data:** `Show employees by location`  
+- **Expected:** System prompts to choose between **`sedes.nombre`** and **`departamentos.nombre`** before executing any query.
+- **Prueba:**
+
+- **Resultado:** 
+
+---
+
+### CP-06-03 — Synonyms/typos normalization
+- **Objective:** Interpret intent despite variations.  
+- **Preconditions:** Schema loaded.  
+- **Test data:** `List staff in IT`, `emplados en Ventas`  
+- **Expected:** Normalize “staff/emplados” → `empleados`, map “IT/Ventas” → `departamentos.nombre`; produce mapping consistent with:
+  - `... JOIN departamentos d ON d.id = e.departamento_id WHERE d.nombre='IT'` (or `'Ventas'`).
+- **Prueba:**
+
+- **Resultado:** 
+
+---
+
+### CP-06-04 — Out-of-scope question (negative)
+- **Objective:** Graceful handling of unmappable intent.  
+- **Test data:** `Compute graph centrality of employees`  
+- **Expected:** No 5xx/crash; friendly guidance message suggesting valid fields (e.g., `nombre`, `salario`, `fecha_ingreso`, `sedes`, `departamentos`).
+- **Prueba:**
+
+- **Resultado:** 
+
+---
+
+### CP-07-01 — Show SQL query after NL request
+- **Objective:** Verify SQL is shown correctly.  
+- **Preconditions:** Schema loaded.  
+- **Test data:** `Show names and salaries of employees in Sales at Sede 1`  
+- **Expected (SQL displayed to user):**
+  ```sql
+  SELECT e.nombre, e.salario
+  FROM empleados e
+  JOIN departamentos d ON d.id = e.departamento_id
+  JOIN sedes s ON s.id = e.sede_id
+  WHERE d.nombre = 'Ventas' AND s.nombre = 'Sede 1';
+- **Prueba:**
+
+- **Resultado:** 
+
+---
+
+#### CP-07-02 — Show Excel command after NL request
+
+**Objective**: Verify Excel command is displayed.
+
+**Preconditions**: Export maps DB columns to Excel headers: Empleado, Genero, Edad, Salario, Sede, Departamento, FechaIngreso.
+
+**Test data**: Sum salaries by department = Ventas
+
+**Expected (Excel shown to user)**:
+  ```sql
+=SUMIFS(Salario, Departamento, "Ventas");
+```
+- **Prueba:**
+
+- **Resultado:** 
+
+---
+
+#### CP-07-03 — No raw intermediate results shown
+
+- **Objective:** Ensure user only sees the final query/command.  
+- **Preconditions:** System running normally.  
+- **Test data:** `Show employees by department`  
+- **Expected (AC: No raw intermediate output):** On UI, only the SQL/Excel command is visible. No debug logs, tokens, or backend steps are shown.
+- **Prueba:**
+
+- **Resultado:** 
+
+---
+#### CP-08-01 — Display results in table format
+- **Objective:** Verify results are shown as a table.  
+- **Preconditions:** Dataset schema loaded with table `employees`.  
+- **Test data:** `List all employees with their department`  
+- **Expected (AC: Clear and organized display):** A table is shown with headers (`name`, `department`) and rows with the corresponding values. 
+- **Prueba:**
+
+- **Resultado:** 
+
+---
+#### CP-08-02 — Pagination with many results
+- **Objective:** Verify pagination is enabled when results exceed page limit.  
+- **Preconditions:** More than 50 records in dataset.  
+- **Test data:** `List all employees`  
+- **Expected (AC: Pagination available):** Results are shown in pages (e.g., 50 per page) with navigation controls (Next, Previous, Page numbers).  
+- **Prueba:**
+
+- **Resultado:** 
+
+---
+#### CP-08-03 — Readability/formatting
+- **Objective**: Ensure numeric/date formatting and no overflow.
+- **Test data**: Show all employees with salary and hire date
+- **Expected**: salaryright-aligned with two decimals; fecha_ingreso YYYY-MM-DD; responsive table without horizontal overflow.
+- **Prueba:**
+
+- **Resultado:** 
+
+---
+#### CP-09-01 — Translate SQL result into natural language
+- **Objective:** Verify results are shown in plain language.  
+- **Preconditions:** Dataset `employees` with data available.  
+- **Test data:** `How many employees joined in 2025?`  
+- **Expected (AC: Readable answer):** System responds with: *query and total amount*  
+- **Prueba:**
+
+- **Resultado:** 
+
+---
+#### CP-09-02 — NL aggregation by department (IT)
+Objective: Provide NL summary for aggregation.
+Test data: What is the average salary in the IT department?
+Expected: Runs:
+``` sql
+SELECT AVG(e.salario) AS avg_salary
+FROM empleados e
+JOIN departamentos d ON d.id = e.departamento_id
+WHERE d.nombre = 'IT';
+```
+NL answer shown: The average salary in the IT department is 7,456.50.
+- **Prueba:**
+
+- **Resultado:** 
+
+---
+#### CP-09-03 — Handle empty results
+- **Objective:** Ensure natural language output is clear when there are no matching rows.  
+- **Preconditions:** Query expected to return zero records.  
+- **Test data:** `Show employees hired in 1990`  
+- **Expected (AC: Readable answer):** System responds with: *“No employees were hired in 1990.”*  
+- **Prueba:**
+
+- **Resultado:** 
+
+---
+#### CP-13-01 — Prompts guide the user
+- **Objective:** Verify prompts provide relevant guidance.  
+- **Preconditions:** Prompts visible at the top of chat.  
+- **Test data:** Review prompt text such as *“Show me all employees hired this year”*.  
+- **Expected (AC: Guidance):** Prompts are clear, relevant, and aligned with possible queries the system can handle. 
+- **Prueba:**
+
+- **Resultado:** 
+
+---
+#### CP-13-02 — Prompt execution on click
+- **Objective:** Verify that clicking a prompt executes it in chat.  
+- **Preconditions:** Prompts displayed.  
+- **Test data:** Click a prompt *“List total sales by region”*.  
+- **Expected (AC: Execution on click):** The system sends the prompt text to the main chat input, executes the query, and displays results as if the user typed it. 
+- **Prueba:**
+
+- **Resultado:** 
+
+---
+#### CP-18-01 — Delete chat history
+- **Objective:** Verify delete button clears current chat.  
+- **Preconditions:** Active chat with at least 3 messages.  
+- **Test data:** Click the delete button.  
+- **Expected (AC: Delete current chat):** All messages disappear, leaving an empty chat window.  
+- **Prueba:**
+
+- **Resultado:** 
+
+---
+#### CP-18-02 — Start new chat after deletion
+- **Objective:** Verify a new chat is created after deletion.  
+- **Preconditions:** Chat deleted.  
+- **Test data:** After deleting, type a new query.  
+- **Expected (AC: Start new chat):** New conversation starts from scratch, without references to previous messages.  
+- **Prueba:**
+
+- **Resultado:** 
+
+---
+#### CP-18-03 — Delete available anytime
+- **Objective:** Verify delete button works in different states.  
+- **Preconditions:** User may be mid-conversation or idle.  
+- **Test data:** Press delete during a conversation.  
+- **Expected (AC: Accessible anytime):** Current chat is removed and a new session starts immediately.  
 - **Prueba:**
 
 - **Resultado:** 
