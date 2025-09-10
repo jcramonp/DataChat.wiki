@@ -520,7 +520,7 @@ NL answer shown: The average salary in the IT department is 7,456.50.
 | US06 | Disambiguation                   | CP-06-02  | ⬜      | —      |
 | US06 | Tolerance to variations          | CP-06-03  | ⬜      | —      |
 | US06 | Error handling (invalid)         | CP-06-04  | ⬜      | —      |
-| US07 | Query/command shown (SQL)        | CP-07-01  | ⬜      | —      |
+| US07 | Query/command shown (SQL)        | CP-07-01  | FAIL    | #26    |
 | US07 | Query/command shown (Excel)      | CP-07-02  | ⬜      | —      |
 | US07 | No raw intermediate output       | CP-07-03  | ⬜      | —      |
 | US08 | Clear and organized display      | CP-08-01  | ⬜      | —      |
