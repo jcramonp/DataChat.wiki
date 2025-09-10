@@ -77,7 +77,27 @@
 
 📖 Reference: [Prettier Documentation](https://prettier.io/)  
 
-# Extras
-## Branching Strategy
-## Continuous Integration Pipeline
-## Security and vulnerability analysis tools.
+# Branching Strategy
+<img width="1917" height="1075" alt="image" src="https://github.com/user-attachments/assets/bf3a0922-309e-4741-a5d1-9d721a7d9bef" />
+### GitHub Flow:
+The project follows a GitHub Flow-based branching strategy, adapted to the academic context and the need to work on user stories (HU) in parallel.
+
+#### Main branch
+
+`main`
+
+Contains the stable version of the code.
+
+Only receives changes through Pull Requests (PRs).
+
+It is protected: direct pushes are not allowed.
+
+#### Feature development branches
+
+Branches are created from main for each user story or feature.
+
+Naming conventions:
+
+`feat/HU-XX-description` → development of a new user story.
+
+Example: `feats/HU-08`, `feats/HU-06`.
