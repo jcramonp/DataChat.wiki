@@ -197,3 +197,5 @@ Currently, no history or datasets are stored on the server.
 ## 1.5 Components of the system diagram
 
 <img width="670" height="494" alt="image" src="https://github.com/user-attachments/assets/57d7076d-b39c-475c-9874-6437df50f70c" />
+<img width="3840" height="1898" alt="Untitled diagram _ Mermaid Chart-2025-09-10-191940" src="https://github.com/user-attachments/assets/9fbf71bb-1353-48f1-baf6-7099dc985074" />
+
