@@ -197,5 +197,7 @@ Currently, no history or datasets are stored on the server.
 ## 1.5 Components of the system diagram
 
 <img width="670" height="494" alt="image" src="https://github.com/user-attachments/assets/57d7076d-b39c-475c-9874-6437df50f70c" />
-<img width="1920" height="1080" alt="arq" src="https://github.com/user-attachments/assets/7bd53ba7-5cc5-4550-af12-89c688ba5c78" />
+
+<img width="909" height="439" alt="image" src="https://github.com/user-attachments/assets/1190a24f-433d-4e37-a005-5fd284c69799" />
+
 
