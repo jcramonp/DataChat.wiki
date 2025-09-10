@@ -353,15 +353,17 @@ NL answer shown: The average salary in the IT department is 7,456.50.
 
 **Preconditions**: Export maps DB columns to Excel headers: Empleado, Genero, Edad, Salario, Sede, Departamento, FechaIngreso.
 
-**Test data**: Sum salaries by department = Ventas
+**Test data**: show sum of all salaries by departments
 
 **Expected (Excel shown to user)**:
   ```sql
 =SUMIFS(Salario, Departamento, "Ventas");
 ```
 - **Prueba:**
+<img width="1919" height="600" alt="image" src="https://github.com/user-attachments/assets/b75d0c36-f977-48d8-ad72-68db70f9f985" />
 
 - **Resultado:** 
+<img width="1919" height="600" alt="image" src="https://github.com/user-attachments/assets/78a43695-bc6a-4c0b-99f6-24287c7b2da0" />
 
 ---
 
@@ -372,8 +374,10 @@ NL answer shown: The average salary in the IT department is 7,456.50.
 - **Test data:** `Show employees by department`  
 - **Expected (AC: No raw intermediate output):** On UI, only the SQL/Excel command is visible. No debug logs, tokens, or backend steps are shown.
 - **Prueba:**
+<img width="1919" height="600" alt="image" src="https://github.com/user-attachments/assets/a4fe9adb-203e-4834-8034-6a445433b771" />
 
 - **Resultado:** 
+<img width="1919" height="600" alt="image" src="https://github.com/user-attachments/assets/845bda9a-fb33-482e-891a-75ea6aeb4a06" />
 
 ---
 #### CP-08-01 — Display results in table format
@@ -382,8 +386,10 @@ NL answer shown: The average salary in the IT department is 7,456.50.
 - **Test data:** `List all employees with their department`  
 - **Expected (AC: Clear and organized display):** A table is shown with headers (`name`, `department`) and rows with the corresponding values. 
 - **Prueba:**
+<img width="1919" height="600" alt="image" src="https://github.com/user-attachments/assets/8c18bf4c-3ba4-42e1-8011-7400838ee540" />
 
 - **Resultado:** 
+<img width="1919" height="600" alt="image" src="https://github.com/user-attachments/assets/edae9dd1-4741-44e0-b747-6077277fcf4f" />
 
 ---
 #### CP-08-02 — Pagination with many results
@@ -392,8 +398,10 @@ NL answer shown: The average salary in the IT department is 7,456.50.
 - **Test data:** `List all employees`  
 - **Expected (AC: Pagination available):** Results are shown in pages (e.g., 50 per page) with navigation controls (Next, Previous, Page numbers).  
 - **Prueba:**
+<img width="1919" height="600" alt="image" src="https://github.com/user-attachments/assets/772892af-8c38-4f1d-a5f5-b9ae235b7a1f" />
 
 - **Resultado:** 
+<img width="1919" height="600" alt="image" src="https://github.com/user-attachments/assets/0ee2c523-798e-407b-8071-29e22058a27d" />
 
 ---
 #### CP-08-03 — Readability/formatting
@@ -401,8 +409,10 @@ NL answer shown: The average salary in the IT department is 7,456.50.
 - **Test data**: Show all employees with salary and hire date
 - **Expected**: salaryright-aligned with two decimals; fecha_ingreso YYYY-MM-DD; responsive table without horizontal overflow.
 - **Prueba:**
+<img width="1919" height="600" alt="image" src="https://github.com/user-attachments/assets/24cf6d3a-6aad-45a6-8205-d0a6f6c80586" />
 
 - **Resultado:** 
+<img width="1919" height="600" alt="image" src="https://github.com/user-attachments/assets/189c0946-67aa-4a74-acae-097b159efa37" />
 
 ---
 #### CP-09-01 — Translate SQL result into natural language
@@ -411,8 +421,10 @@ NL answer shown: The average salary in the IT department is 7,456.50.
 - **Test data:** `How many employees joined in 2025?`  
 - **Expected (AC: Readable answer):** System responds with: *query and total amount*  
 - **Prueba:**
+<img width="1919" height="600" alt="image" src="https://github.com/user-attachments/assets/cc0176ef-eb96-40cd-b40b-7c04223e3cf3" />
 
 - **Resultado:** 
+<img width="1919" height="600" alt="image" src="https://github.com/user-attachments/assets/a688f629-bd2c-4a76-b5c2-086e29b3d160" />
 
 ---
 #### CP-09-02 — NL aggregation by department (IT)
@@ -427,8 +439,10 @@ WHERE d.nombre = 'IT';
 ```
 NL answer shown: The average salary in the IT department is 7,456.50.
 - **Prueba:**
+<img width="1919" height="600" alt="image" src="https://github.com/user-attachments/assets/eb83af5b-d617-45a0-97d4-ac7e7a991aa7" />
 
 - **Resultado:** 
+<img width="1919" height="600" alt="image" src="https://github.com/user-attachments/assets/8b03675e-1069-48b2-9990-caaaf8ce3828" />
 
 ---
 #### CP-09-03 — Handle empty results
@@ -437,8 +451,10 @@ NL answer shown: The average salary in the IT department is 7,456.50.
 - **Test data:** `Show employees hired in 1990`  
 - **Expected (AC: Readable answer):** System responds with: *“No employees were hired in 1990.”*  
 - **Prueba:**
+<img width="1919" height="600" alt="image" src="https://github.com/user-attachments/assets/13b996b5-0758-450a-99e6-1ddc553b6f90" />
 
 - **Resultado:** 
+<img width="1919" height="600" alt="image" src="https://github.com/user-attachments/assets/e33f3999-8cd4-484e-b1ed-736fd1fc5fec" />
 
 ---
 #### CP-13-01 — Prompts guide the user
@@ -446,9 +462,8 @@ NL answer shown: The average salary in the IT department is 7,456.50.
 - **Preconditions:** Prompts visible at the top of chat.  
 - **Test data:** Review prompt text such as *“Show me all employees hired this year”*.  
 - **Expected (AC: Guidance):** Prompts are clear, relevant, and aligned with possible queries the system can handle. 
-- **Prueba:**
-
 - **Resultado:** 
+<img width="1919" height="600" alt="image" src="https://github.com/user-attachments/assets/a1966077-05e0-47fc-9093-51c342946a01" />
 
 ---
 #### CP-13-02 — Prompt execution on click
@@ -456,9 +471,8 @@ NL answer shown: The average salary in the IT department is 7,456.50.
 - **Preconditions:** Prompts displayed.  
 - **Test data:** Click a prompt *“List total sales by region”*.  
 - **Expected (AC: Execution on click):** The system sends the prompt text to the main chat input, executes the query, and displays results as if the user typed it. 
-- **Prueba:**
-
 - **Resultado:** 
+<img width="1919" height="600" alt="image" src="https://github.com/user-attachments/assets/fdef6f88-a5ac-41d4-ae9c-91fe83ace486" />
 
 ---
 #### CP-18-01 — Delete chat history
@@ -467,8 +481,10 @@ NL answer shown: The average salary in the IT department is 7,456.50.
 - **Test data:** Click the delete button.  
 - **Expected (AC: Delete current chat):** All messages disappear, leaving an empty chat window.  
 - **Prueba:**
+<img width="1919" height="600" alt="image" src="https://github.com/user-attachments/assets/6fcbc480-0047-4fb6-86aa-dd7fc5156af5" />
 
 - **Resultado:** 
+<img width="1919" height="600" alt="image" src="https://github.com/user-attachments/assets/7a7d5ad7-79ac-46bb-bd84-cdbcd3b70ed0" />
 
 ---
 #### CP-18-02 — Start new chat after deletion
@@ -477,8 +493,10 @@ NL answer shown: The average salary in the IT department is 7,456.50.
 - **Test data:** After deleting, type a new query.  
 - **Expected (AC: Start new chat):** New conversation starts from scratch, without references to previous messages.  
 - **Prueba:**
+<img width="1919" height="600" alt="image" src="https://github.com/user-attachments/assets/7a7d5ad7-79ac-46bb-bd84-cdbcd3b70ed0" />
 
 - **Resultado:** 
+<img width="1919" height="600" alt="image" src="https://github.com/user-attachments/assets/452caff4-f98d-41c5-988b-4ff1f1984f5e" />
 
 ---
 #### CP-18-03 — Delete available anytime
@@ -487,8 +505,10 @@ NL answer shown: The average salary in the IT department is 7,456.50.
 - **Test data:** Press delete during a conversation.  
 - **Expected (AC: Accessible anytime):** Current chat is removed and a new session starts immediately.  
 - **Prueba:**
+<img width="1919" height="600" alt="image" src="https://github.com/user-attachments/assets/3607818c-c9f8-4bd5-bc2b-671b853840dd" />
 
 - **Resultado:** 
+<img width="1919" height="600" alt="image" src="https://github.com/user-attachments/assets/445e233a-f34a-413e-96c8-3f90f010e78f" />
 
 ---
 
