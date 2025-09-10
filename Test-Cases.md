@@ -282,8 +282,10 @@ NL answer shown: The average salary in the IT department is 7,456.50.
 - **Test data:** `Show employees hired in 2025`  
 - **Expected:** Intent “filter employees by year of hire”; mapping → table `empleados`, fields `nombre`, `fecha_ingreso`; filter `YEAR(fecha_ingreso)=2025` (no join required).
 - **Prueba:**
+<img width="1919" height="1047" alt="image" src="https://github.com/user-attachments/assets/dd797855-b960-46b2-8ed6-37610c0dbc5f" />
 
 - **Resultado:** 
+<img width="1919" height="1049" alt="image" src="https://github.com/user-attachments/assets/3976a810-5ea5-4a85-b8d5-22a06b3b439a" />
 
 ---
 
