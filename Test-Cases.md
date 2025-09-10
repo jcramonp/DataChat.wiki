@@ -272,6 +272,16 @@ NL answer shown: The average salary in the IT department is 7,456.50.
 ---
 
 # Testing and troubleshooting
+### Test Cases
+
+### CP-06-01 — Semantic understanding (hire year)
+- **Objective:** Map NL question to correct fields/filters.  
+- **Preconditions:** Schema loaded.  
+- **Test data:** `Show employees hired in 2025`  
+- **Expected:** Intent “filter employees by year of hire”; mapping → table `empleados`, fields `nombre`, `fecha_ingreso`; filter `YEAR(fecha_ingreso)=2025` (no join required).
+- **Prueba:**
+
+- **Resultado:** 
 
 ---
 
