@@ -104,7 +104,7 @@ The graphical interface where users interact with the chatbot by typing natural 
 
 * * * * *
 
-**Chatbot Controller (Backend API)**
+### **Chatbot Controller (Backend API)**
 Intermediate layer that receives the question from the frontend and sends it to the NLP engine to generate a query.
 -   **Responsibilities**:
     -   Expose the `/chat` endpoint secured with JWT.
@@ -184,7 +184,7 @@ Currently, no history or datasets are stored on the server.
 
 * * * * *
 
-**Component Interaction Flow**
+### **Component Interaction Flow**
 
 1.  User enters a question → **Frontend React**.
 2.  Frontend sends a `POST /chat` request with JWT + datasource + options → **FastAPI Controller**.
