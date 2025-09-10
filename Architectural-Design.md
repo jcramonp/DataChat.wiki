@@ -183,7 +183,7 @@ Actualmente no se guarda historial ni datasets en el servidor.
 
 * * * * *
 
-**Component Interaction Flow (real en la app)**
+## **Component Interaction Flow**
 
 1.  Usuario ingresa pregunta → **Frontend React**.
 2.  Frontend envía request `POST /chat` con JWT + datasource + options → **FastAPI Controller**.
