@@ -346,3 +346,22 @@ Customer benefits:
   *Justification*: Simplifies packaging backend and frontend for testing or production.  
 - **Basic hosting**.  
   *Justification*: Required to make the system accessible to end users.
+
+### 7. Marketing 
+
+### 8. Finances
+
+| RUBROS | Propio (equipo emprendedor) | Otras fuentes (indique cuáles) | TOTAL |
+|--------|------------------------------|--------------------------------|-------|
+| **PERSONAL** | – | 3 fundadores con sueldo simbólico $800/mes × 12 meses = **$28,800** | **$28,800** |
+| **EQUIPOS** | Laptops de los fundadores (sin costo adicional) | Renovación eventual (1 equipo nuevo): **$1,200** | **$1,200** |
+| **SOFTWARE** | - Cloud (VPS + DB): $50/mes × 12 = **$600**<br>- API LLM (GPT-4.1-mini, estimado 1M queries/mes): $200/mes × 12 = **$2,400**<br>- Herramientas (GitHub, Notion, Zoom, etc.): $30/mes × 12 = **$360** | – | **$3,360** |
+| **MATERIALES** | – | – | $0 |
+| **SALIDAS DE CAMPO** | – | – | $0 |
+| **MATERIAL BIBLIOGRÁFICO** | – | – | $0 |
+| **PUBLICACIONES, PATENTES O REGISTRO DE SOFTWARE** | – | Registro de marca/software: **$500** | **$500** |
+| **SERVICIOS TÉCNICOS** | – | Auditoría básica de seguridad/UI: **$1,000** | **$1,000** |
+| **VIAJES** | – | Networking y eventos: **$1,500** | **$1,500** |
+| **TOTAL** | – | – | **≈ $36,360 (primer año)** |
+
+### 9. 
