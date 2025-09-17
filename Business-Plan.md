@@ -351,7 +351,7 @@ Customer benefits:
 
 ### 8. Finances
 
-## Pre-operational Budget
+#### Pre-operational Budget
 
 | RUBROS | Propio (equipo emprendedor) | Otras fuentes (indique cuáles) | TOTAL |
 |--------|------------------------------|--------------------------------|-------|
@@ -367,20 +367,20 @@ Customer benefits:
 | **TOTAL** | – | – | **≈ $36,360 (primer año)** |
 
 
-## Operational Budget
-# Fixed Costs 
+#### Operational Budget
+##### Fixed Costs 
 *(independent of the number of clients, required month by month)*  
 
 | Item | Monthly Value (USD) |
 |------|----------------------|
-| Founders’ salaries (3 × $800) | $2,400 |
+| Founders’ salaries (4 × $800) | $3,200 |
 | Cloud hosting (servers + DB) | $50 |
 | Collaboration tools (GitHub, Notion, Zoom, etc.) | $30 |
 | Legal/accounting (amortized) | $40 |
-| **Total fixed monthly costs** | **$2,520** |
+| **Total fixed monthly costs** | **$3,320** |
 
 
-## Variable Costs  
+##### Variable Costs  
 *(depend on the number of clients or usage volume)*  
 
 | Item | Cost per unit or client |
@@ -389,5 +389,35 @@ Customer benefits:
 | Customer support (extra hours) | $10 per client/month |
 | Extra infrastructure (cloud scaling) | $5 per active client/month |
 | **Estimated variable cost per client** | **≈ $35/month** |
+
+#### First Year of Operation Projection
+##### Product or Service Offered and Unit Price
+| Product/Service | Price per Unit or Client |
+|-----------------|--------------------------|
+| DataChat SaaS Subscription (Pro Plan) | $49 per client/month |
+
+#####  First-Year Monthly Projection (12 months)
+
+| Month | Estimated Clients | Revenues (USD) | Expenses (USD) | Net (USD) |
+|-------|------------------|----------------|----------------|-----------|
+| 1     | 5   | $245   | $2,695  | -$2,450 |
+| 2     | 10  | $490   | $2,870  | -$2,380 |
+| 3     | 20  | $980   | $3,220  | -$2,240 |
+| 4     | 30  | $1,470 | $3,570  | -$2,100 |
+| 5     | 40  | $1,960 | $3,920  | -$1,960 |
+| 6     | 50  | $2,450 | $4,270  | -$1,820 |
+| 7     | 65  | $3,185 | $4,795  | -$1,610 |
+| 8     | 80  | $3,920 | $5,320  | -$1,400 |
+| 9     | 100 | $4,900 | $6,020  | -$1,120 |
+| 10    | 120 | $5,880 | $6,720  | -$840  |
+| 11    | 140 | $6,860 | $7,420  | -$560  |
+| 12    | 160 | $7,840 | $8,120  | -$280  |
+
+## Balance and Break-Even Analysis
+
+<img width="1978" height="980" alt="image" src="https://github.com/user-attachments/assets/063ef0a0-ceea-44bd-be08-7751241c50a0" />
+
+Based on the 24-month projection, DataChat’s break-even point is reached at 180 clients, where monthly revenues of $8,820 fully cover both fixed and variable expenses. By the end of the first year (month 12), the company is still slightly below this threshold, with 160 clients and a small net loss of $280. In month 13, the business achieves balance, and from that point onward every additional client contributes $14 in net margin. This creates a steady path toward profitability: by month 24, with 400 clients, DataChat would generate approximately $19,600 in monthly revenue against $16,520 in expenses, resulting in a monthly profit of about $3,080. This trajectory highlights a near break-even close to the end of year one and a clear shift into sustainable profitability early in year two.
+
 
 ### 9. 
