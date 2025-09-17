@@ -351,6 +351,8 @@ Customer benefits:
 
 ### 8. Finances
 
+## Pre-operational Budget
+
 | RUBROS | Propio (equipo emprendedor) | Otras fuentes (indique cuáles) | TOTAL |
 |--------|------------------------------|--------------------------------|-------|
 | **PERSONAL** | – | 3 fundadores con sueldo simbólico $800/mes × 12 meses = **$28,800** | **$28,800** |
@@ -363,5 +365,29 @@ Customer benefits:
 | **SERVICIOS TÉCNICOS** | – | Auditoría básica de seguridad/UI: **$1,000** | **$1,000** |
 | **VIAJES** | – | Networking y eventos: **$1,500** | **$1,500** |
 | **TOTAL** | – | – | **≈ $36,360 (primer año)** |
+
+
+## Operational Budget
+# Fixed Costs 
+*(independent of the number of clients, required month by month)*  
+
+| Item | Monthly Value (USD) |
+|------|----------------------|
+| Founders’ salaries (3 × $800) | $2,400 |
+| Cloud hosting (servers + DB) | $50 |
+| Collaboration tools (GitHub, Notion, Zoom, etc.) | $30 |
+| Legal/accounting (amortized) | $40 |
+| **Total fixed monthly costs** | **$2,520** |
+
+
+## Variable Costs  
+*(depend on the number of clients or usage volume)*  
+
+| Item | Cost per unit or client |
+|------|--------------------------|
+| LLM API (GPT-4.1-mini) | $0.002 – $0.01 per query (≈ $20/month per medium client) |
+| Customer support (extra hours) | $10 per client/month |
+| Extra infrastructure (cloud scaling) | $5 per active client/month |
+| **Estimated variable cost per client** | **≈ $35/month** |
 
 ### 9. 
