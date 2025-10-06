@@ -347,9 +347,9 @@ Customer benefits:
 - **Basic hosting**.  
   *Justification*: Required to make the system accessible to end users.
 
-### 7. Marketing 
+# 6. Marketing 
 
-#### 7.1 Target Audience Definition and Justification
+## 6.1 Target Audience Definition and Justification
 
 DataChat’s target audience has been clearly defined and is supported by concrete market research data.
 
@@ -371,7 +371,7 @@ DataChat’s target audience has been clearly defined and is supported by concre
 
 * Studies indicate that 40% of data professionals spend half their time preparing data rather than analyzing it, which slows down business decisions.
 
-### **7.2 Promotion Strategy**
+## **6.2 Promotion Strategy**
 
 DataChat’s promotional strategy focuses on low-cost digital channels and community engagement, consistent with the target audience’s habits and the product’s digital nature.
 
@@ -386,7 +386,7 @@ DataChat’s promotional strategy focuses on low-cost digital channels and commu
 **Justification:**  
 These promotional activities are aligned with consumer behavior in digital SaaS markets, where users prefer learning through online content, free trials, and community recommendations. They also reflect DataChat’s mission of accessibility and simplicity.
 
-### **7.3 Sales Channels**
+## **6.3 Sales Channels**
 
 DataChat’s sales approach focuses on direct online sales through its web platform, supported by self-service subscriptions and in-app guidance.
 
@@ -399,9 +399,9 @@ DataChat’s sales approach focuses on direct online sales through its web platf
 
 This model fits current consumer habits: users expect to discover, test, and purchase SaaS tools entirely online.
 
-### 8. Finances
+### 7. Finances
 
-## **8.1 Pre-Operational Budget**
+## **7.1 Pre-Operational Budget**
 
 | Category | Own (Founding Team) | Other Sources (specify) | **TOTAL (USD)** |
 |-----------|--------------------|--------------------------|----------------|
@@ -418,7 +418,7 @@ This model fits current consumer habits: users expect to discover, test, and pur
 | **TOTAL (First Year)** | – | – | **≈ $46,760** |
 
 
-## **8.2 Operational Budget**
+## **7.2 Operational Budget**
 
 ### **Fixed Costs**  
 *(Costs that remain constant regardless of the number of clients)*  
@@ -443,7 +443,7 @@ This model fits current consumer habits: users expect to discover, test, and pur
 | Payment processing & transaction fees | $3 per client/month |
 | **Estimated Variable Cost per Client** | **≈ $38/month** |
 
-## **8.3 First-Year of Operation Projection**
+## **7.3 First-Year of Operation Projection**
 
 ### **Product or Service Offered and Unit Price**
 
@@ -468,7 +468,7 @@ This model fits current consumer habits: users expect to discover, test, and pur
 | 11 | 150 | $7,350 | $7,860 | -$510 |
 | 12 | 170 | $8,330 | $8,560 | -$230 |
 
-## **8.4 Balance and Break-Even Analysis**
+## **7.4 Balance and Break-Even Analysis**
 
 Based on the updated 24-month financial projection and marketing-driven growth, **DataChat reaches its break-even point at approximately 180 clients**, where monthly revenues of **$8,820** cover both fixed and variable costs.  
 
