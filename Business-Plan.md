@@ -399,7 +399,7 @@ DataChat’s sales approach focuses on direct online sales through its web platf
 
 This model fits current consumer habits: users expect to discover, test, and purchase SaaS tools entirely online.
 
-### 7. Finances
+# 7. Finances
 
 ## **7.1 Pre-Operational Budget**
 
