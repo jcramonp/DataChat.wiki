@@ -349,6 +349,69 @@ Customer benefits:
 
 ### 7. Marketing 
 
+#### 7.1 Target Audience Definition and Justification
+
+DataChat’s target audience has been clearly defined and is supported by concrete market research data.
+
+**Primary segments:**
+
+**Small Businesses:**
+
+* Depend mainly on Excel for daily operations.
+
+* Lack dedicated technical staff but need to access data for quick decisions.
+
+* Research shows that 57% of employees have only basic or no Excel skills (Acuity Training, 2025), highlighting the need for simpler data tools.
+
+**Medium-Sized Enterprises:**
+
+* Use both SQL databases and Excel spreadsheets.
+
+* Require faster data reporting and reduced dependency on IT teams.
+
+* Studies indicate that 40% of data professionals spend half their time preparing data rather than analyzing it, which slows down business decisions.
+
+### 7.2 Promotion Strategy
+
+DataChat’s promotional strategy focuses on low-cost digital channels and community engagement, consistent with the target audience’s habits and the product’s digital nature.
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Strategy | Description | Consistency with Consumer Habits
+-- | -- | --
+Website & SEO | Use the landing page to explain the product with visuals, example questions, and demo videos. Optimize for keywords like AI data assistant and no-code SQL. | Audiences usually search online for productivity tools; SEO helps capture this intent.
+Social Media Marketing | Share educational posts and demos on LinkedIn, Instagram, and YouTube. | Professionals and students actively use these networks to discover tools and learning resources.
+Workshops & University Partnerships | Host free sessions or webinars to demonstrate how to “Ask your data with AI.” | Students and professors engage through academic events and free trials.
+Freemium Model | Offer a free plan (limited queries) to attract users, with upgrades to paid plans. | Reflects modern SaaS user behavior—try before subscribing.
+Referral Program | Reward users who invite others (e.g., “Invite 3 friends, get 1 month free”). | Encourages word-of-mouth growth, especially in small teams.
+
+</body></html><!--EndFragment-->
+</body>
+</html>
+
+**Justification:**
+These promotional activities are aligned with consumer behavior in digital SaaS markets, where users prefer learning through online content, free trials, and community recommendations. They also reflect DataChat’s mission of accessibility and simplicity.
+
+### 7.3 Sales Channels
+
+DataChat’s sales approach focuses on direct online sales through its web platform, supported by self-service subscriptions and in-app guidance.
+
+<html>
+<body>
+<!--StartFragment--><html><head></head><body>
+Channel | Description | Alignment with Value Proposition
+-- | -- | --
+Direct Web Sales | Customers sign up and pay through the app interface. | Supports accessibility — no complex installations or sales calls.
+Online Demos & Tutorials | Simple videos showing how to query data in natural language. | Reinforces simplicity and ease of use.
+University and SME Partnerships | Offer pilot programs for academic and business users. | Builds trust and demonstrates value in real environments.
+
+</body></html><!--EndFragment-->
+</body>
+</html>
+
+This model fits current consumer habits: users expect to discover, test, and purchase SaaS tools entirely online.
+
 ### 8. Finances
 
 #### Pre-operational Budget
@@ -419,5 +482,3 @@ Customer benefits:
 
 Based on the 24-month projection, DataChat’s break-even point is reached at 180 clients, where monthly revenues of $8,820 fully cover both fixed and variable expenses. By the end of the first year (month 12), the company is still slightly below this threshold, with 160 clients and a small net loss of $280. In month 13, the business achieves balance, and from that point onward every additional client contributes $14 in net margin. This creates a steady path toward profitability: by month 24, with 400 clients, DataChat would generate approximately $19,600 in monthly revenue against $16,520 in expenses, resulting in a monthly profit of about $3,080. This trajectory highlights a near break-even close to the end of year one and a clear shift into sustainable profitability early in year two.
 
-
-### 9. 
