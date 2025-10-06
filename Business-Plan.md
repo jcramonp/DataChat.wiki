@@ -347,7 +347,7 @@ Customer benefits:
 - **Basic hosting**.  
   *Justification*: Required to make the system accessible to end users.
 
-# 6. Marketing 
+# Section 6. Marketing 
 
 ## 6.1 Target Audience Definition and Justification
 
@@ -399,7 +399,7 @@ DataChat’s sales approach focuses on direct online sales through its web platf
 
 This model fits current consumer habits: users expect to discover, test, and purchase SaaS tools entirely online.
 
-# 7. Finances
+# Section 7. Finances
 
 ## **7.1 Pre-Operational Budget**
 
