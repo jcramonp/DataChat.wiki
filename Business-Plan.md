@@ -371,68 +371,57 @@ DataChat’s target audience has been clearly defined and is supported by concre
 
 * Studies indicate that 40% of data professionals spend half their time preparing data rather than analyzing it, which slows down business decisions.
 
-### 7.2 Promotion Strategy
+### **7.2 Promotion Strategy**
 
 DataChat’s promotional strategy focuses on low-cost digital channels and community engagement, consistent with the target audience’s habits and the product’s digital nature.
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Strategy | Description | Consistency with Consumer Habits
--- | -- | --
-Website & SEO | Use the landing page to explain the product with visuals, example questions, and demo videos. Optimize for keywords like AI data assistant and no-code SQL. | Audiences usually search online for productivity tools; SEO helps capture this intent.
-Social Media Marketing | Share educational posts and demos on LinkedIn, Instagram, and YouTube. | Professionals and students actively use these networks to discover tools and learning resources.
-Workshops & University Partnerships | Host free sessions or webinars to demonstrate how to “Ask your data with AI.” | Students and professors engage through academic events and free trials.
-Freemium Model | Offer a free plan (limited queries) to attract users, with upgrades to paid plans. | Reflects modern SaaS user behavior—try before subscribing.
-Referral Program | Reward users who invite others (e.g., “Invite 3 friends, get 1 month free”). | Encourages word-of-mouth growth, especially in small teams.
+| Strategy | Description | Consistency with Consumer Habits |
+|-----------|--------------|----------------------------------|
+| **Website & SEO** | Use the landing page to explain the product with visuals, example questions, and demo videos. Optimize for keywords like *AI data assistant* and *no-code SQL*. | Audiences usually search online for productivity tools; SEO helps capture this intent. |
+| **Social Media Marketing** | Share educational posts and demos on LinkedIn, Instagram, and YouTube. | Professionals and students actively use these networks to discover tools and learning resources. |
+| **Workshops & University Partnerships** | Host free sessions or webinars to demonstrate how to “Ask your data with AI.” | Students and professors engage through academic events and free trials. |
+| **Freemium Model** | Offer a free plan (limited queries) to attract users, with upgrades to paid plans. | Reflects modern SaaS user behavior — try before subscribing. |
+| **Referral Program** | Reward users who invite others (e.g., “Invite 3 friends, get 1 month free”). | Encourages word-of-mouth growth, especially in small teams. |
 
-</body></html><!--EndFragment-->
-</body>
-</html>
-
-**Justification:**
+**Justification:**  
 These promotional activities are aligned with consumer behavior in digital SaaS markets, where users prefer learning through online content, free trials, and community recommendations. They also reflect DataChat’s mission of accessibility and simplicity.
 
-### 7.3 Sales Channels
+### **7.3 Sales Channels**
 
 DataChat’s sales approach focuses on direct online sales through its web platform, supported by self-service subscriptions and in-app guidance.
 
-<html>
-<body>
-<!--StartFragment--><html><head></head><body>
-Channel | Description | Alignment with Value Proposition
--- | -- | --
-Direct Web Sales | Customers sign up and pay through the app interface. | Supports accessibility — no complex installations or sales calls.
-Online Demos & Tutorials | Simple videos showing how to query data in natural language. | Reinforces simplicity and ease of use.
-University and SME Partnerships | Offer pilot programs for academic and business users. | Builds trust and demonstrates value in real environments.
+| Channel | Description | Alignment with Value Proposition |
+|----------|--------------|----------------------------------|
+| **Direct Web Sales** | Customers sign up and pay through the app interface. | Supports accessibility — no complex installations or sales calls. |
+| **Online Demos & Tutorials** | Simple videos showing how to query data in natural language. | Reinforces simplicity and ease of use. |
+| **University and SME Partnerships** | Offer pilot programs for academic and business users. | Builds trust and demonstrates value in real environments. |
 
-</body></html><!--EndFragment-->
-</body>
-</html>
 
 This model fits current consumer habits: users expect to discover, test, and purchase SaaS tools entirely online.
 
 ### 8. Finances
 
-#### Pre-operational Budget
+## **8.1 Pre-Operational Budget**
 
-| RUBROS | Propio (equipo emprendedor) | Otras fuentes (indique cuáles) | TOTAL |
-|--------|------------------------------|--------------------------------|-------|
-| **PERSONAL** | – | 3 fundadores con sueldo simbólico $800/mes × 12 meses = **$28,800** | **$28,800** |
-| **EQUIPOS** | Laptops de los fundadores (sin costo adicional) | Renovación eventual (1 equipo nuevo): **$1,200** | **$1,200** |
-| **SOFTWARE** | - Cloud (VPS + DB): $50/mes × 12 = **$600**<br>- API LLM (GPT-4.1-mini, estimado 1M queries/mes): $200/mes × 12 = **$2,400**<br>- Herramientas (GitHub, Notion, Zoom, etc.): $30/mes × 12 = **$360** | – | **$3,360** |
-| **MATERIALES** | – | – | $0 |
-| **SALIDAS DE CAMPO** | – | – | $0 |
-| **MATERIAL BIBLIOGRÁFICO** | – | – | $0 |
-| **PUBLICACIONES, PATENTES O REGISTRO DE SOFTWARE** | – | Registro de marca/software: **$500** | **$500** |
-| **SERVICIOS TÉCNICOS** | – | Auditoría básica de seguridad/UI: **$1,000** | **$1,000** |
-| **VIAJES** | – | Networking y eventos: **$1,500** | **$1,500** |
-| **TOTAL** | – | – | **≈ $36,360 (primer año)** |
+| Category | Own (Founding Team) | Other Sources (specify) | **TOTAL (USD)** |
+|-----------|--------------------|--------------------------|----------------|
+| **PERSONNEL** | – | 4 founders with symbolic salaries $800/month × 12 months = **$38,400** | **$38,400** |
+| **EQUIPMENT** | Laptops from founders (no additional cost) | Renewal of one device: **$1,200** | **$1,200** |
+| **SOFTWARE** | - Cloud (VPS + DB): $50/month × 12 = **$600**<br>- OpenAI API (GPT-4.1-mini, average usage 1M queries/month): $200/month × 12 = **$2,400**<br>- Collaboration tools (GitHub, Notion, Zoom): $30/month × 12 = **$360** | – | **$3,360** |
+| **MATERIALS** | – | – | $0 |
+| **FIELD EXPENSES** | – | – | $0 |
+| **BIBLIOGRAPHIC MATERIALS** | – | – | $0 |
+| **PUBLICATIONS / PATENTS / REGISTRATION** | – | Brand and software registration: **$500** | **$500** |
+| **TECHNICAL SERVICES** | – | UI/Security audit and testing: **$1,000** | **$1,000** |
+| **MARKETING PREPARATION** | Website design, promotional materials, and ads setup | **$800** | **$800** |
+| **TRAVEL** | – | Networking events, university outreach: **$1,500** | **$1,500** |
+| **TOTAL (First Year)** | – | – | **≈ $46,760** |
 
 
-#### Operational Budget
-##### Fixed Costs 
-*(independent of the number of clients, required month by month)*  
+## **8.2 Operational Budget**
+
+### **Fixed Costs**  
+*(Costs that remain constant regardless of the number of clients)*  
 
 | Item | Monthly Value (USD) |
 |------|----------------------|
@@ -440,45 +429,59 @@ This model fits current consumer habits: users expect to discover, test, and pur
 | Cloud hosting (servers + DB) | $50 |
 | Collaboration tools (GitHub, Notion, Zoom, etc.) | $30 |
 | Legal/accounting (amortized) | $40 |
-| **Total fixed monthly costs** | **$3,320** |
+| Marketing and Advertising (digital + social) | $100 |
+| **Total Fixed Monthly Costs** | **$3,420** |
 
+### **Variable Costs**  
+*(Depend on number of clients or usage volume)*  
 
-##### Variable Costs  
-*(depend on the number of clients or usage volume)*  
-
-| Item | Cost per unit or client |
+| Item | Cost per Unit or Client |
 |------|--------------------------|
-| LLM API (GPT-4.1-mini) | $0.002 – $0.01 per query (≈ $20/month per medium client) |
+| OpenAI API (GPT-4.1-mini) | $0.002 – $0.01 per query (≈ $20 per average client/month) |
 | Customer support (extra hours) | $10 per client/month |
-| Extra infrastructure (cloud scaling) | $5 per active client/month |
-| **Estimated variable cost per client** | **≈ $35/month** |
+| Extra cloud infrastructure (scaling) | $5 per active client/month |
+| Payment processing & transaction fees | $3 per client/month |
+| **Estimated Variable Cost per Client** | **≈ $38/month** |
 
-#### First Year of Operation Projection
-##### Product or Service Offered and Unit Price
-| Product/Service | Price per Unit or Client |
-|-----------------|--------------------------|
-| DataChat SaaS Subscription (Pro Plan) | $49 per client/month |
+## **8.3 First-Year of Operation Projection**
 
-#####  First-Year Monthly Projection (12 months)
+### **Product or Service Offered and Unit Price**
+
+| Product / Service | Price per Unit or Client |
+|--------------------|--------------------------|
+| **DataChat SaaS Subscription (Pro Plan)** | $49 per client/month |
+
+### **First-Year Monthly Projection (12 Months)**  
 
 | Month | Estimated Clients | Revenues (USD) | Expenses (USD) | Net (USD) |
 |-------|------------------|----------------|----------------|-----------|
-| 1     | 5   | $245   | $2,695  | -$2,450 |
-| 2     | 10  | $490   | $2,870  | -$2,380 |
-| 3     | 20  | $980   | $3,220  | -$2,240 |
-| 4     | 30  | $1,470 | $3,570  | -$2,100 |
-| 5     | 40  | $1,960 | $3,920  | -$1,960 |
-| 6     | 50  | $2,450 | $4,270  | -$1,820 |
-| 7     | 65  | $3,185 | $4,795  | -$1,610 |
-| 8     | 80  | $3,920 | $5,320  | -$1,400 |
-| 9     | 100 | $4,900 | $6,020  | -$1,120 |
-| 10    | 120 | $5,880 | $6,720  | -$840  |
-| 11    | 140 | $6,860 | $7,420  | -$560  |
-| 12    | 160 | $7,840 | $8,120  | -$280  |
+| 1 | 5 | $245 | $2,830 | -$2,585 |
+| 2 | 10 | $490 | $3,000 | -$2,510 |
+| 3 | 20 | $980 | $3,380 | -$2,400 |
+| 4 | 30 | $1,470 | $3,760 | -$2,290 |
+| 5 | 40 | $1,960 | $4,140 | -$2,180 |
+| 6 | 55 | $2,695 | $4,630 | -$1,935 |
+| 7 | 70 | $3,430 | $5,160 | -$1,730 |
+| 8 | 90 | $4,410 | $5,760 | -$1,350 |
+| 9 | 110 | $5,390 | $6,460 | -$1,070 |
+| 10 | 130 | $6,370 | $7,160 | -$790 |
+| 11 | 150 | $7,350 | $7,860 | -$510 |
+| 12 | 170 | $8,330 | $8,560 | -$230 |
 
-## Balance and Break-Even Analysis
+## **8.4 Balance and Break-Even Analysis**
+
+Based on the updated 24-month financial projection and marketing-driven growth, **DataChat reaches its break-even point at approximately 180 clients**, where monthly revenues of **$8,820** cover both fixed and variable costs.  
+
+By the end of the first year (month 12), the company approaches this threshold with **170 clients** and a minor net loss of **$230**, showing strong progress toward operational sustainability.  
+
+In **month 13**, break-even is achieved, and from that point forward, every new client contributes approximately **$11 in net profit per month** (after variable costs).  
+
+By **month 24**, with around **400 clients**, DataChat would generate:  
+- **Revenue:** ~$19,600/month  
+- **Expenses:** ~$16,520/month  
+- **Net Profit:** ≈ **$3,080/month**
+
+This projection confirms that the company becomes profitable early in its **second year of operations**, aligning with the marketing plan’s strategy of steady, organic customer acquisition through digital outreach, university partnerships, and free-to-paid conversions.
 
 <img width="1978" height="980" alt="image" src="https://github.com/user-attachments/assets/063ef0a0-ceea-44bd-be08-7751241c50a0" />
-
-Based on the 24-month projection, DataChat’s break-even point is reached at 180 clients, where monthly revenues of $8,820 fully cover both fixed and variable expenses. By the end of the first year (month 12), the company is still slightly below this threshold, with 160 clients and a small net loss of $280. In month 13, the business achieves balance, and from that point onward every additional client contributes $14 in net margin. This creates a steady path toward profitability: by month 24, with 400 clients, DataChat would generate approximately $19,600 in monthly revenue against $16,520 in expenses, resulting in a monthly profit of about $3,080. This trajectory highlights a near break-even close to the end of year one and a clear shift into sustainable profitability early in year two.
 
