@@ -7,4 +7,5 @@
 4. [Business Plan](Business-Plan)
 5. [Test Cases](Test-Cases)
 6. [Software Quality](Software-Quality)
-7. [Evidence and Documentation](Evidence-and-Documentation)
+7. [Usability Testing Protocol](Usability-Testing-Protocol)
+8. [Evidence and Documentation](Evidence-and-Documentation)
