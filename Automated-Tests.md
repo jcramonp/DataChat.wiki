@@ -39,13 +39,6 @@ All functionalities are covered by at least one automated test, ensuring stabili
 
 ---
 
-**Command to run all tests:**
-```bash
-pytest backend/tests --cov=backend --cov-report=term-missing
-```
-
----
-
 ## Backend Test Summary
 
 | **Test Type** | **Count** | **Purpose** |
@@ -60,6 +53,12 @@ pytest backend/tests --cov=backend --cov-report=term-missing
 - **Unit tests** provide fast feedback and detect logical or security issues in isolated backend components (e.g., connection validation, role permissions).  
 - **Integration tests** confirm that full HTTP flows and database interactions behave correctly and consistently through the FastAPI app.  
 - Together, they ensure both **internal logic** and **system-level endpoints** function as intended, maintaining backend reliability and API quality.
+---
+
+**Command to run all tests:**
+```bash
+pytest backend/tests --cov=backend --cov-report=term-missing
+```
 
 ---
 
