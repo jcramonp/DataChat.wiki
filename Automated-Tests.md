@@ -22,3 +22,19 @@
 * End-to-end tests (Playwright): green across 3 flows.
 * Test suite runs clean locally via `npm run test:all`.
 * No blocking issues detected.
+
+
+## Resumen de pruebas del frontend
+
+| Tipo de prueba | Cantidad | Propósito |
+|----------------|-----------|------------|
+| **Unitarias (Vitest)** | 5 | Validar componentes y lógica de interfaz sin depender del backend. |
+| **End-to-End (Playwright)** | 3 | Simular el flujo real del usuario y verificar que la aplicación funcione de extremo a extremo. |
+
+---
+
+### Por qué se escogieron así
+- Las **unitarias** son rápidas y detectan errores visuales o lógicos en componentes individuales.  
+- Las **E2E** aseguran que los flujos críticos (navegación, consultas, carga de datos) funcionen como el usuario final los experimenta.
+
+---
