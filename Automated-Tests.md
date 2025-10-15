@@ -46,6 +46,23 @@ pytest backend/tests --cov=backend --cov-report=term-missing
 
 ---
 
+## Backend Test Summary
+
+| **Test Type** | **Count** | **Purpose** |
+|----------------|-----------|--------------|
+| **Unit (Pytest)** | 5 | Validate backend logic and access-control rules in isolation, ensuring correctness of connection validation and RBAC modules. |
+| **Integration (Pytest)** | 5 | Verify full API workflows (authentication, admin endpoints, history, and health routes) and their interactions with the FastAPI application. |
+
+---
+
+### Why These Were Chosen
+
+- **Unit tests** provide fast feedback and detect logical or security issues in isolated backend components (e.g., connection validation, role permissions).  
+- **Integration tests** confirm that full HTTP flows and database interactions behave correctly and consistently through the FastAPI app.  
+- Together, they ensure both **internal logic** and **system-level endpoints** function as intended, maintaining backend reliability and API quality.
+
+---
+
 ## Frontend Tests
 
 | Functionality                                                             | Test Type                                                        | Justification                                                                                                                                        |
