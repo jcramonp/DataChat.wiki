@@ -73,17 +73,18 @@ pytest backend/tests --cov=backend --cov-report=term-missing
 * **Test suite runs clean locally via** `npm run test:all`.
 * **No blocking issues detected.**
 
-## Resumen de pruebas del frontend
+## Frontend Test Summary
 
-| Tipo de prueba | Cantidad | Propósito |
-|----------------|-----------|------------|
-| **Unitarias (Vitest)** | 5 | Validar componentes y lógica de interfaz sin depender del backend. |
-| **End-to-End (Playwright)** | 3 | Simular el flujo real del usuario y verificar que la aplicación funcione de extremo a extremo. |
+| Test Type | Count | Purpose |
+|------------|--------|----------|
+| **Unit (Vitest)** | 5 | Validate UI components and logic in isolation, without backend dependency. |
+| **End-to-End (Playwright)** | 3 | Simulate real user flows and verify the app works correctly from end to end. |
+
+---
+
+### Why These Were Chosen
+- **Unit tests** are fast and detect visual or logical issues in individual components.  
+- **E2E tests** ensure that critical flows (navigation, queries, data loading) behave as real users experience them.
 
 ---
 
-### Por qué se escogieron así
-- Las **unitarias** son rápidas y detectan errores visuales o lógicos en componentes individuales.  
-- Las **E2E** aseguran que los flujos críticos (navegación, consultas, carga de datos) funcionen como el usuario final los experimenta.
-
----
