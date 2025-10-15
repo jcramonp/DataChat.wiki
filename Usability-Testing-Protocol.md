@@ -13,8 +13,8 @@ Evaluate the usability of DataChat to ensure an effective, efficient, and satisf
 **Duration:** 25–30 minutes per participant (moderated).
 
 **People:**
-- **Moderator:** guides the session, controls timing, administers SEQ/SUS.
-- **Note-taker:** records success/time/errors/quotes.
+- **Moderator (2):** guides the session, controls timing, administers SEQ/SUS.
+- **Note-taker (2):** records success/time/errors/quotes.
 - **Participants:** 6–8 non-technical users (optionally 1–2 technical users for contrast).
 
 **Equipment:**
@@ -90,7 +90,7 @@ Evaluate the usability of DataChat to ensure an effective, efficient, and satisf
 **Duration:** 30–45 minutes per batch of ~5 base questions.
 
 **People:**
-- **Evaluator:** runs queries, records results, and computes metrics.
+- **Evaluator (4):** runs queries, records results, and computes metrics.
 
 **Equipment:**
 - DataChat running with a **demo dataset** (CSV, MySQL, SQLite, PostgreSQL) containing **ground-truth** values (counts/means).
