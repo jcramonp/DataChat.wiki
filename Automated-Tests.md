@@ -5,7 +5,7 @@ All functionalities are covered by at least one automated test, ensuring stabili
 
 ---
 
-## Backend Testing Summary
+## Backend Tests
 
 | **Functionality** | **Type of Test** | **Justification** |
 |--------------------|------------------|--------------------|
