@@ -64,7 +64,7 @@ pytest backend/tests --cov=backend --cov-report=term-missing
 
 ## Frontend Tests
 
-| Functionality                                                             | Test Type                                                        | Justification                                                                                                                                        |
+| Functionality                                                             | Type of Test                                                        | Justification                                                                                                                                        |
 | ------------------------------------------------------------------------- | ---------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------- |
 | i18n in forms/placeholders (e.g., `ConnectionCard` / `MainPage`)          | **Unit** (Vitest + React Testing Library with `I18nextProvider`) | Verifies translation keys and placeholders switch with language without relying on the backend. Fast, stable, and catches copy regressions.          |
 | FAQ page structure                                                        | **Unit (Snapshot)**                                              | Ensures the visual/DOM structure remains stable; prevents unintended layout/content changes with minimal maintenance.                                |
