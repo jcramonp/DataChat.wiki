@@ -485,3 +485,176 @@ This projection confirms that the company becomes profitable early in its **seco
 
 <img width="1978" height="980" alt="image" src="https://github.com/user-attachments/assets/063ef0a0-ceea-44bd-be08-7751241c50a0" />
 
+# 8. Riesgos y Contingencias
+
+## 8.1 Mapa de riesgos clave
+
+  ---------------------------------------------------------------------------------------------------------------------------------------------------------------
+     Nº Tipo               Riesgo           Causa/Contexto        Prob.   Impacto   Severidad  Responsable      Indicadores de   Respuesta (Prevención +
+                                                                                                                alerta           Contingencia)
+  ----- ------------------ ---------------- -------------------- ------- --------- ----------- ---------------- ---------------- --------------------------------
+     R1 Técnico            Errores en       Ambigüedad del        Media    Alta       Alta     Backend/IA       Aumento de       **Prev.:** validadores de
+                           NL→SQL/Excel que lenguaje natural;                                                   consultas        esquema, tests unitarios de
+                           generen          esquemas                                                            fallidas;        prompts, mostrar siempre la
+                           resultados       heterogéneos                                                        feedback         SQL/expresión generada para
+                           incorrectos                                                                          negativo         auditoría. **Cont.:** fallback
+                                                                                                                                 determinístico
+                                                                                                                                 (`make_plan_rule_based`),
+                                                                                                                                 revisión manual rápida, hotfix
+                                                                                                                                 de few-shots.
+
+     R2 Seguridad          Accesos no       Configuración         Media    Alta       Alta     Seguridad        Alertas de auth, **Prev.:** JWT ya implementado,
+                           autorizados o    inadecuada, tokens                                                  IPs anómalas,    uso de HTTPS, CORS estricto,
+                           exposición de    comprometidos                                                       picos de uso     principio de privilegios mínimos
+                           datos                                                                                                 (admin sube datos; usuarios solo
+                                                                                                                                 lectura). **Cont.:** rotación de
+                                                                                                                                 claves, revocación de tokens,
+                                                                                                                                 bloqueo temporal, auditoría.
+
+     R3 Cumplimiento       Uso de datos     Datos de RR. HH. o    Baja     Alta       Alta     PO / Legal       Solicitudes de   **Prev.:**
+                           personales sin   clientes                                                            borrado,         anonimización/pseudonimización
+                           salvaguardas                                                                         auditorías       en demos, acuerdos de
+                                                                                                                                 procesamiento de datos, logs.
+                                                                                                                                 **Cont.:** retirada inmediata de
+                                                                                                                                 dataset, reporte y plan de
+                                                                                                                                 remediación.
+
+     R4 Costos de IA       Sobrecostos por  Crecimiento de        Alta     Media      Alta     Finanzas/Infra   ARPU ↓,          **Prev.:** límites por plan,
+                           uso del LLM      usuarios/consultas                                                  costo/consulta ↑ cache de respuestas, batching,
+                                                                                                                                 monitor de consumo. **Cont.:**
+                                                                                                                                 degradación graciosa a modelos
+                                                                                                                                 más baratos, cuotas diarias,
+                                                                                                                                 upsell a planes superiores.
+
+     R5 Dependencia de     Cambios/caídas   Políticas, precios o  Media    Alta       Alta     Backend          Tiempos de       **Prev.:** abstracción de
+        terceros           en API (OpenAI)  downtime                                                            respuesta altos; proveedor, variables para
+                                                                                                                errores 5xx      endpoint/modelo. **Cont.:**
+                                                                                                                                 conmutación a alternativos,
+                                                                                                                                 incremento de uso de fallback
+                                                                                                                                 determinístico, cola de
+                                                                                                                                 reintentos.
+
+     R6 Desempeño/Escala   Latencia elevada Consultas complejas;  Media    Media      Media    Infra            T99\>p95         **Prev.:** perfiles de
+                           con más          I/O remoto                                                          objetivo         consultas, índices DB, caching,
+                           concurrencia                                                                                          autoscaling/Docker. **Cont.:**
+                                                                                                                                 rate limiting temporal,
+                                                                                                                                 partición de cargas,
+                                                                                                                                 optimización de endpoints
+                                                                                                                                 críticos.
+
+     R7 Adopción           Baja confianza   "Caja negra" de la    Media    Media      Media    Producto         Baja retención,  **Prev.:** transparencia
+                           de usuarios no   IA                                                                  tickets de dudas (mostrar SQL/Pandas), ejemplos
+                           técnicos                                                                                              iniciales, mensajes de error
+                                                                                                                                 claros. **Cont.:** guías in-app,
+                                                                                                                                 tutoriales, mejoras de
+                                                                                                                                 onboarding y FAQ (US12).
+
+     R8 Calidad de datos   Datos            Orígenes mixtos       Media    Media      Media    Admin de datos   Aumento de       **Prev.:** validaciones al subir
+                           incompletos o    (Excel/SQL)                                                         nulls/errores    Excel, perfiles de calidad.
+                           inconsistentes                                                                                        **Cont.:** marcar columnas
+                                                                                                                                 problemáticas, sugerir limpieza,
+                                                                                                                                 bloquear cargas inválidas.
+
+     R9 Alcance del        Expectativas de  Comparación con       Media    Media      Media    Producto         Solicitudes de   **Prev.:** posicionamiento claro
+        producto           BI avanzado      Power BI/Tableau                                                    features fuera   (NL→consulta, no dashboards
+                                                                                                                de alcance       complejos). **Cont.:** hoja de
+                                                                                                                                 ruta de visualizaciones simples
+                                                                                                                                 y export (US10), integraciones
+                                                                                                                                 futuras.
+
+    R10 Roadmap            Retrasos en      Capacidades del       Media    Media      Media    PM               Desviaciones del **Prev.:** sprints con criterios
+                           épicas US/Epics  equipo/tiempos                                                      cronograma       de "done", priorización por
+                                                                                                                                 valor/riesgo. **Cont.:** recorte
+                                                                                                                                 de alcance, mover nice-to-have a
+                                                                                                                                 backlog, enfocarse en US de
+                                                                                                                                 seguridad/fiabilidad.
+  ---------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+## 8.2 Plan específico por dimensión
+
+-   **Seguridad y cumplimiento:** mantener "seguridad por diseño" (admin
+    gestiona orígenes; usuarios solo lectura), rotación de JWT, métricas
+    de acceso, y playbook de respuesta a incidentes (72h).
+-   **Fiabilidad IA:** suite de pruebas de prompts (golden prompts),
+    auditoría interna de consultas, y modo "siempre mostrar query" para
+    trazabilidad.
+-   **Costos:** tablero de costos por cliente y por consulta; ajuste de
+    precio/plan si el margen \< 20%.
+-   **Escalabilidad:** empaquetado con Docker/Docker-Compose (listo),
+    plan de pasar a orquestador si concurrencia \> N usuarios
+    simultáneos.
+-   **Producto/Adopción:** reforzar onboarding con ejemplos de preguntas
+    (ya presente), mensajes de error accionables (US14), e historial de
+    consultas (US11).
+
+## 8.3 Matriz de riesgo (resumen)
+
+-   **Altos (acción inmediata):** R1, R2, R5, R4\
+-   **Medios (monitoreo activo):** R6, R7, R8, R10\
+-   **Bajos (revisión periódica):** R3, R9
+
+------------------------------------------------------------------------
+
+# 9. Conclusión -- Viabilidad del Proyecto
+
+## 9.1 Viabilidad técnica
+
+-   **Estado actual:** prototipo funcional con **FastAPI (Python)**,
+    **LangChain + LLM**, **Pandas**, **SQLAlchemy**,
+    **React/TypeScript** y componentes propios (Logo, NavBar,
+    DataTable). Conversión **NL→SQL** (MySQL) y **NL→Pandas**
+    (Excel/CSV) con **fallback determinístico** ya implementado.
+-   **Seguridad por diseño:** JWT activo, CORS configurado, separación
+    admin/usuario (uploads vs. solo lectura).
+-   **Roadmap realista:** épicas y US priorizadas (voz, historial,
+    errores, exportación) con cronograma semanal.
+
+**Conclusión técnica:** ✔️ Viable. La arquitectura, el código y el MVP
+demuestran factibilidad y escalabilidad gradual.
+
+## 9.2 Viabilidad económica
+
+-   **Presupuesto pre-operacional:** \~**USD 46.760** primer año (equipo
+    simbólico, infraestructura, API, marketing, legal).
+-   **Estructura de costos:** fijos mensuales \~**USD 3.420**; variables
+    \~**USD 38**/cliente/mes (IA, soporte, infra extra, pagos).
+-   **Ingresos:** plan **SaaS Pro a USD 49/mes** por cliente.
+-   **Punto de equilibrio:** \~**180 clientes**; proyección de llegar
+    cerca al mes 12 (\~170 clientes, pérdida marginal) y ser rentables
+    en mes 13; a 24 meses (\~400 clientes) margen mensual positivo
+    (\~USD 3.080).
+
+**Conclusión económica:** ✔️ Viable con crecimiento sostenido; el plan
+de marketing (SEO, demos, freemium, referrals y alianzas universitarias)
+es coherente con adquisición orgánica y CAC bajo.
+
+## 9.3 Viabilidad operativa
+
+-   **Enfoque en no técnicos:** interfaz conversacional + ejemplos de
+    preguntas; reduce dependencia del equipo técnico.
+-   **Procesos:** roles claros (admin vs. usuario), exportación de
+    resultados prevista, y guía/FAQ para autoservicio.
+-   **Despliegue:** contenedores listos; facilidad de piloto en pymes y
+    departamentos (Finanzas, RR. HH., Marketing, Operaciones).
+
+**Conclusión operativa:** ✔️ Viable. El modelo reduce tiempos de
+respuesta y cuellos de botella internos.
+
+## 9.4 Limitaciones y cómo se gestionan
+
+-   **Visualización avanzada:** no compite con Power BI/Tableau en
+    dashboards; se gestiona con export y visualizaciones simples en
+    roadmap.
+-   **Dependencia de LLM:** mitigada con fallback determinístico y
+    posibilidad de multi-proveedor.
+-   **Calidad de datos:** se mitiga con validaciones y señalización de
+    problemas al usuario.
+
+## 9.5 Juicio final de viabilidad
+
+El proyecto **DataChat** es **viable técnica, económica y
+operativamente**. Existe un **MVP funcional**, un **nicho claro**
+(autonomía de usuarios no técnicos en datos SQL/Excel), y un **camino de
+crecimiento** con riesgos controlados mediante medidas concretas
+(seguridad por diseño, costos monitorizados y transparencia de
+consultas).
