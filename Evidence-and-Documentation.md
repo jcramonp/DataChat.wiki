@@ -23,11 +23,10 @@
 # Meeting 8 (October 7):
 <img width="1307" height="607" alt="image" src="https://github.com/user-attachments/assets/51b9007c-c04d-4aed-a02f-a89cf81bbd56" />
 
-# Meeting 9 (October 21):
+# Meeting 9 (October 28):
+<img width="1031" height="428" alt="image" src="https://github.com/user-attachments/assets/fc9a2588-0588-4d43-adcf-9855cce541de" />
 
-# Meeting 10 (October 28/November 4):
-
-# Last Meeting 11 (before November 12):
+# Meeting 10 (November 6):
 
 # Agreement:
 [Acuerdo 4inp2 softserve-firmado-leon 2.pdf](https://github.com/user-attachments/files/22218085/Acuerdo.4inp2.softserve-firmado-leon.2.pdf)
