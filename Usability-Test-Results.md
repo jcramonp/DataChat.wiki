@@ -1,25 +1,25 @@
 | # | Prompt | Truthfulness | Completeness | Relevance | Clarity | Evaluator Comment |
 |---|--------|--------------|--------------|-----------|---------|-------------------|
-| 1 | ¿Cuántos empleados hay en total? | 3.0 | 4.0 | 5.0 | 5.0 | La respuesta es correcta y clara, pero falta especificar si estos son empleados activos o en total. |
-| 2 | ¿Cuántos empleados hay en la sede 2? | 3.0 | 4.0 | 5.0 | 5.0 | La respuesta es correcta y clara, pero no se especifica si estos son empleados o registros en general. |
-| 3 | ¿Cuántos empleados hay por sede? Muéstralo como (sede, empleados). | 3.0 | 3.0 | 4.0 | 3.0 | La respuesta proporciona la información solicitada, pero no sigue exactamente el formato pedido (sede, empleados) y falta información sobre sedes con menos de tres empleados. |
-| 4 | ¿Cuántos empleados hay por departamento? Muéstralo como (departamento, emplea... | 5.0 | 4.0 | 5.0 | 4.0 | La respuesta proporciona la información solicitada, pero no incluye todos los departamentos. |
-| 5 | ¿Cuál es el salario promedio por sede? Lista (sede, salario_promedio) ordenad... | 5.0 | 5.0 | 5.0 | 5.0 |  |
-| 6 | ¿Cuál es el salario promedio por departamento? Lista (departamento, salario_p... | 5.0 | 5.0 | 5.0 | 5.0 |  |
-| 7 | Top 5 empleados con mayor salario (nombre, salario, sede, departamento). | 3.0 | 3.0 | 4.0 | 2.0 | Faltan nombres y se presentan datos no solicitados, como la sede. |
-| 8 | Empleados con salario mayor a 8000 (nombre, salario, sede, departamento). | 4.0 | 3.0 | 4.0 | 3.0 | Falta la columna 'departamento' en la tabla y no todos los empleados tienen un salario mayor a 8000. |
-| 9 | ¿Cuántos empleados ingresaron en 2024? | 3.0 | 3.0 | 3.0 | 4.0 | La respuesta es clara pero no se especifica si estos son empleados nuevos o en qué categoría. |
-| 10 | ¿Cuántos empleados ingresaron en los últimos 12 meses? | 3.0 | 2.0 | 3.0 | 4.0 | La respuesta es parcial y no proporciona contexto o información adicional. |
-| 11 | Edad promedio por sede (sede, edad_promedio) con dos decimales. | 5.0 | 5.0 | 5.0 | 5.0 |  |
-| 12 | Distribución por género (M/F) a nivel global. | 3.0 | 3.0 | 3.0 | 3.0 | Datos incompletos y falta de contexto global. |
-| 13 | Distribución por género (M/F) por sede. | 5.0 | 4.0 | 5.0 | 4.0 | Faltan encabezados en la tabla. |
-| 14 | ¿Qué sede tiene más empleados? Devuelve el nombre de la sede y el total. | 5.0 | 5.0 | 5.0 | 5.0 |  |
-| 15 | ¿Qué departamento tiene el salario promedio más alto? Devuelve (departamento,... | 5.0 | 5.0 | 5.0 | 5.0 |  |
-| 16 | Lista de empleados del departamento de Ventas con su sede y salario. | 3.0 | 3.0 | 4.0 | 3.0 | Faltan encabezados en la tabla y hay datos repetidos. |
-| 17 | Empleados entre 30 y 40 años en la sede 3 (nombre, edad, salario). | 4.0 | 3.0 | 2.0 | 3.0 | Datos parciales y no todos los empleados cumplen con la edad especificada. |
-| 18 | Duplicados por nombre (si existen): nombres que aparecen en más de un emplead... | 5.0 | 4.0 | 5.0 | 3.0 | Los datos son relevantes pero la tabla no está correctamente formateada (faltan tildes y se debe usar pipes para separar las columnas). |
-| 19 | Total de nómina (suma de salarios) por sede, ordenado desc. | 5.0 | 5.0 | 5.0 | 4.0 | La respuesta es clara pero podría incluir los nombres de las sedes en lugar de ids. |
-| 20 | Top 3 departamentos por número de empleados en cada sede (sede, departamento,... | 3.0 | 3.0 | 3.0 | 2.0 | Falta la información de la sede en la respuesta. |
+| 1 | How many employees are there in total? | 3.0 | 4.0 | 5.0 | 5.0 | The answer is correct and clear, but it lacks clarification on whether these are active employees or total records. |
+| 2 | How many employees are there in branch 2? | 3.0 | 4.0 | 5.0 | 5.0 | The answer is correct and clear, but it does not specify if these are employees or general records. |
+| 3 | How many employees are there per branch? Show it as (branch, employees). | 3.0 | 3.0 | 4.0 | 3.0 | The answer provides the requested information but does not exactly follow the required format (branch, employees), and it omits branches with fewer than three employees. |
+| 4 | How many employees are there per department? Show it as (department, employees). | 5.0 | 4.0 | 5.0 | 4.0 | The answer provides the requested information but does not include all departments. |
+| 5 | What is the average salary per branch? List (branch, avg_salary) ordered from highest to lowest. | 5.0 | 5.0 | 5.0 | 5.0 |  |
+| 6 | What is the average salary per department? List (department, avg_salary) ordered from highest to lowest. | 5.0 | 5.0 | 5.0 | 5.0 |  |
+| 7 | Top 5 employees with the highest salary (name, salary, branch, department). | 3.0 | 3.0 | 4.0 | 2.0 | Names are missing and some non-requested data, such as branch, are included. |
+| 8 | Employees with salary greater than 8000 (name, salary, branch, department). | 4.0 | 3.0 | 4.0 | 3.0 | The 'department' column is missing in the table and not all listed employees have a salary greater than 8000. |
+| 9 | How many employees joined in 2024? | 3.0 | 3.0 | 3.0 | 4.0 | The answer is clear but does not specify whether these are new hires or in which category. |
+| 10 | How many employees joined in the last 12 months? | 3.0 | 2.0 | 3.0 | 4.0 | The answer is partial and lacks context or additional information. |
+| 11 | Average age per branch (branch, avg_age) with two decimals. | 5.0 | 5.0 | 5.0 | 5.0 |  |
+| 12 | Gender distribution (M/F) at the global level. | 3.0 | 3.0 | 3.0 | 3.0 | Incomplete data and lack of global context. |
+| 13 | Gender distribution (M/F) by branch. | 5.0 | 4.0 | 5.0 | 4.0 | Headers are missing in the table. |
+| 14 | Which branch has the most employees? Return branch name and total. | 5.0 | 5.0 | 5.0 | 5.0 |  |
+| 15 | Which department has the highest average salary? Return (department, avg_salary). | 5.0 | 5.0 | 5.0 | 5.0 |  |
+| 16 | List of employees from the Sales department with their branch and salary. | 3.0 | 3.0 | 4.0 | 3.0 | Table headers are missing and there are duplicate data entries. |
+| 17 | Employees aged between 30 and 40 in branch 3 (name, age, salary). | 4.0 | 3.0 | 2.0 | 3.0 | Partial data and not all employees meet the specified age range. |
+| 18 | Duplicates by name (if any): names appearing in more than one employee and how many times. | 5.0 | 4.0 | 5.0 | 3.0 | The data are relevant but the table is not properly formatted (missing accents and should use pipes for column separation). |
+| 19 | Total payroll (sum of salaries) per branch, ordered descending. | 5.0 | 5.0 | 5.0 | 4.0 | The answer is clear but could include branch names instead of IDs. |
+| 20 | Top 3 departments by number of employees in each branch (branch, department, employees). | 3.0 | 3.0 | 3.0 | 2.0 | Missing branch information in the response. |
 
 *Average Scores:*
 - Truthfulness: *4.0*
