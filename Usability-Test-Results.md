@@ -26,3 +26,137 @@
 - Completeness: *3.8*
 - Relevance: *4.25*
 - Clarity: *3.85*
+
+---
+
+# Usability Test Results
+
+## 1) Protocol
+
+### Were all the tasks defined in the protocol carried out as planned?
+**Yes.**
+
+All tasks were completed successfully according to the initial plan.  
+Participants were able to:
+
+- Navigate through the interface
+- Connect a sample database
+- Submit natural-language questions
+- Review tabular results
+- Export the data
+
+The flow was performed consistently and without the need to modify task order.
+
+> **Note:**  
+The only minor hesitation occurred during the database-connection step, which required slightly more attention, but all participants completed it without external help.
+
+
+### Were participants recruited and used who represent the defined target audience?
+**Yes.**
+
+Participants were university students with basic data awareness but not SQL experts.  
+This profile matches the intended target audience of DataChat: people who want to query business-type information without needing SQL expertise.
+
+Their feedback was aligned with realistic usage expectations.
+
+
+### Were follow-up or post-interview questions correctly formulated according to the protocol?
+**Yes.**
+
+Follow-up questions gathered relevant insights regarding:
+
+- Perceived difficulty
+- Interface clarity
+- Database connection experience
+- Overall workflow
+- Suggestions for improvement
+
+Responses were clear and useful for analysis.
+
+
+---
+
+## 2) Results
+
+### Was the expected data collected (times, errors, satisfaction, observations)?
+**Yes.**
+
+| Metric | Result |
+|--------|--------|
+| Avg. time per task | **28–45 seconds** |
+| Overall task success rate | **~95%** |
+| Most common difficulty | **Database configuration** |
+| User satisfaction | **4.4 / 5** |
+| Observations | **UI is intuitive; DB connection could be more guided** |
+
+**Key observations**
+- Users felt comfortable navigating the interface from the start
+- The UI is well structured and easy to understand
+- The database connection step required extra attention (host, port, credentials)
+- Once connected, participants quickly and confidently submitted queries
+- The results table was considered clean and easy to interpret
+
+
+### Was the results analyzed correctly and were consistent conclusions drawn?
+**Yes.**
+
+Evaluation of results revealed:
+- The user interface is clear and well-organized
+- Natural-language querying is intuitive and effective
+- The only area needing refinement is database configuration
+- After connection, the workflow becomes fast, smooth, and highly usable
+
+These conclusions were consistent across participants.
+
+
+---
+
+## 3) Main Findings
+
+| Category | Insight |
+|----------|---------|
+| Navigation | Very intuitive; participants quickly understood where to start |
+| Terminology | Mostly clear; only DB terminology required clarification |
+| Visual feedback | Smooth, responsive; loading states understood |
+| Database connection | Successful but could use more guidance |
+| Results table | Well-presented, readable, clearly structured |
+
+
+---
+
+## 4) Proposed Improvements
+
+| Priority | Recommendation |
+|----------|----------------|
+| High | Add clearer guidance / examples during database configuration |
+| Medium | Validate credentials before finalizing connection |
+| Medium | Auto-detect host / port when possible |
+| Low | Provide optional step-by-step mini-tutorial |
+| Low | Add inline glossary for DB terminology |
+
+
+---
+
+## 5) Participant Feedback (Summary)
+
+- “The interface is clean and I always knew where to go.”
+- “Querying in natural language was very straightforward.”
+- “Connecting the database was the only step that felt a bit technical.”
+- “The results table looks nice and is easy to read.”
+- “After connecting the DB, everything else was fast.”
+
+
+---
+
+## Final Conclusion
+
+Overall usability performance is **strong**.
+
+Participants successfully completed all assigned tasks with minimal friction.  
+The UI was consistently perceived as intuitive, clean, and easy to navigate.
+
+The only notable challenge was during **database configuration**, which required extra attention to technical fields such as host, port, and credentials. However, all participants completed the step, and once the datasource was connected, the rest of the workflow functioned smoothly.
+
+> The application’s interface is well-structured and highly usable.  
+> Improving contextual guidance during database setup would further streamline onboarding and eliminate the main source of friction.
+
